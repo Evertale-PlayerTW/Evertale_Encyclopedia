@@ -3053,7 +3053,7 @@
 			} catch (e) {
 				console.log("Unable to capture relationship data", e);
 				const relationshipDataUrl = "Config/Relationship.json";
-				relationshipData = await fetchCheck(relationshipDataUrl).then((res) => res.json())["Relationship"];
+				relationshipData = (await fetchCheck(relationshipDataUrl).then((res) => res.json()))["Relationship"];
 			}
 
 			for (const [relationID, relationDetail] of Object.entries(relationshipData)) {
