@@ -148357,7 +148357,7 @@
         "Hp_Base": 5870,
         "Speed": 908,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "Also zeig mir, was du drauf hast.",
         "LeaderSkill": {
             "SkillCodename": "AttackUpLifeD",
@@ -148715,5 +148715,425 @@
                 "RelationshipBuff": "ANG+2%"
             }
         }
+    },
+    "RoundTableModern01": {
+        "Name": "Lancelot",
+        "Name2": "Unvergleichlicher Amtsritter",
+        "FullName": "Lancelot - Unvergleichlicher Amtsritter",
+        "Family": "RoundTableModern",
+        "Profile": "Lancelot ist eine junge Projektleiterin in der Planungsabteilung II der Artus Corporation. Auch wenn sie manchmal ein bisschen tollpatschig sein kann, arbeitet sie effizient und ist eine hervorragende Verhandlungsführerin. Außerdem kümmert sie sich gut um ihre Untergebenen und jüngeren Kollegen, und ihre freundliche, zugängliche Art hat ihr im gesamten Unternehmen großen Respekt eingebracht.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Schwert",
+        "forFilter_Element": "Fire",
+        "Element": "Feuer",
+        "Cost": 28,
+        "Atk_Base": 1314,
+        "Hp_Base": 4640,
+        "Speed": 809,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "Wenn ich bei der Arbeit geschimpft werde, stört mich das überhaupt nicht!\nWenn überhaupt, dann liebe ich es... äh... ach, vergiss’s!",
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpFireD",
+            "SkillTitle": "Feuer-ANG hoch",
+            "SkillDescription": "Der Angriff von Feuer-Verbündeten steigt um 15%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackARoundTableModern",
+                "SkillTitle": "Brand-Deadline",
+                "SkillDescription": "500% Schaden an 1 Gegner.\n\nWenn das getroffene Ziel brannte, werden alle Brennen-Status-Effekte von diesem Ziel entfernt und es erhält für 100 ZE den Status-Effekt Sengendes Brennen.\n\nSengendes Brennen verursacht das Vierfache des Schadens von normalem Brennen. Sengendes Brennen überschreibt andere Status-Effekte, kann nicht durch Brennen-Status-Effekte überschrieben werden und lässt sich nicht durch Reinigen entfernen. Jede Einheit, die einer Einheit mit Sengendes Brennen Schaden zufügt oder von dieser Schaden erleidet, erhält den Statuseffekt Brennen.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllBuffARoundTableModern",
+                "SkillTitle": "Feuerdrill",
+                "SkillDescription": "Entzieht dem gegnerischen Team für jeden brennenden Gegner auf dem Schlachtfeld bis zu 1 Geist.\n\nAlle brennenden Verbündeten:\n- Haben ihre aktuelle ZE wird um 50 ZE reduziert.\n- Haben die ZE-Kosten für alle ihre Fertigkeiten werden um 30% reduziert, dies überschreibt die Effekte anderer Hast-Fertigkeiten.\n\nAnschließend werden alle Gegner auf dem Schlachtfeld in Brand gesetzt. Dies überschreibt andere Statuseffekte auf diesen Einheiten.\n\nDiese Fertigkeit ist nach dem Einsatz für 50 ZE gesperrt.",
+                "TU": 10,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigAttackARoundTableModern",
+                "SkillTitle": "Flammenschnitt",
+                "SkillDescription": "1000% Schaden an 1 Gegner. Abzug von 150% Schaden für jeden Gegner auf dem Schlachtfeld, der weder schläft noch brennt (maximal -600%, wenn 4 Gegner weder schlafen noch brennen). Dieser Angriff ignoriert Schadensreduzierungseffekte.\n\nEinsetzbar, wenn ein Verbündeter auf dem Schlachtfeld den Statuseffekt Brennen hat. Dies ist eine Fähigkeit vom Typ Flammen-Explosion.",
+                "TU": 75,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "FieryPassiveARoundTableModern",
+                "SkillTitle": "Ritter des Büros",
+                "SkillDescription": "Diese Einheit tritt mit einem Soforttodschutz und Mega-Heilbrand für 100 ZE in den Kampf ein.\n\nDiese Einheit kann nicht durch Schaden vom Statuseffekt Brennen besiegt werden und kann nicht vom Schlachtfeld zu den Verstärkungen geschickt werden.\n\nDie Angriffe dieser Einheit heilen sie um 100% des insgesamt verursachten Schadens und ignorieren alle Effekte von Nicht-Boss-Gegnern, die verhindern würden, dass Ziele besiegt werden.\n\nWenn diese Einheit einem brennenden Gegner mit einem Angriff Schaden zufügt, erhält sie einen weiteren Zug. Beschädigte Ziele können diesen Effekt erst wieder auslösen, wenn die ZE vorrücken. Effekte, die die ZE-Reihenfolge beeinflussen, können den zusätzlichen Zug unterbrechen (z. B. Betäubungen, die auf das Ziel mit der niedrigsten ZE abzielen).\n\nEin Soforttodschutz verhindert einmalig, dass diese Einheit von einem Nicht-Boss-Gegner sofort und ohne Schaden besiegt wird, dann wird er entfernt. Soforttodschutze können nicht ignoriert werden und sind nicht stapelbar. Eine Einheit mit Mega-Heilbrand heilt nach jedem Zug 20-mal so schnell wie bei Heilbrand. Dies überschreibt andere Statuseffekte, einschließlich Heilbrand beim Anwender, kann nicht durch die Statuseffekte Brennen, Gift oder Schlaf überschrieben werden und lässt sich nicht durch Reinigung aufheben. Jede Einheit, die einer Einheit mit Mega-Heilbrand Schaden zufügt oder von dieser Schaden erleidet, erhält den Statuseffekt Brennen. Eine Einheit mit Mega-Heilbrand erhält Heilbrand für 300 ZE, sobald Mega-Heilbrand abläuft."
+            },
+            {
+                "SkillCodename": "OfficeBattlePassiveARoundTableModern",
+                "SkillTitle": "Süße Süße Flammen",
+                "SkillDescription": "Immer wenn diese Einheit einen nicht beschworenen Gegner mit einem Angriff besiegt, wird der nächste Gegner in der Reihe der feindlichen Verstärkungen durch einen Hochstapler ersetzt.\n\nWenn diese Einheit durch einen feindlichen Angriff oder einen Statuseffekt besiegt werden würde, während sie mehr als 1 LP hat, überlebt sie stattdessen mit 1 LP. n\nImmer wenn diese Einheit an der Reihe ist und ihre aktiven Fertigkeiten nicht deaktiviert sind, können ihre aktiven Fertigkeiten bis zum Ende ihres Zuges nicht deaktiviert werden.\n\nWenn diese Einheit brennt, gilt für sie:\n- Sie kann nicht betäubt werden.\n - Erhält 50% Schadensreduzierung bei Angriffen.\n- Ignoriert Angriffe, die genau 2 Ziele schädigen würden (Angriffe, die alle Verbündeten als Ziel haben, werden nicht ignoriert)."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "LP+ Lv3",
+                "SkillDescription": "Fügt 1200 zu den max. LP dieser Einheit hinzu."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Angriff+ Lv3",
+                "SkillDescription": "Erhöht den Angriffswert dieser Einheit um 300."
+            },
+            {
+                "SkillCodename": "Sleep20TUMinus",
+                "SkillTitle": "Schlaf-Widerst. Lv3",
+                "SkillDescription": "Verringert die Dauer der gegnerischen Schlaf-Effekte auf diese Einheit um 20 ZE."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefAxe",
+                "SkillTitle": "Axt-Meisterschaft",
+                "SkillDescription": "Kann zusätzlich zum bevorzugten Waffentyp auch die Waffenfähigkeiten von Äxten nutzen."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "Axt"
+            }
+        },
+        "Conjures": [
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "Hi, ich bin’s, Lancelot. Die meiste Zeit bin ich einfach nur ein ganz normaler Büroangestellter.\nAber... wenn ich ein Schwert in der Hand halte, dann... dann weiß ich es.\nMeine Zweifel, meine Ängste... sie verschwinden alle. Ich weiß genau, wozu dieses Schwert da ist.\nEs dient nur einem einzigen Zweck... Miss Leidram zu beschützen und ihr zu dienen!"
+            ],
+            "Login": [
+                "Guten Morgen! Zeit, sich an die Arbeit zu machen! Wenn wir unsere Aufgaben noch vor der Überstunde erledigen können, warum gehen wir dann nicht gemeinsam was essen?"
+            ],
+            "Tap": [
+                "Lass mich das alles regeln, du weißt ja, dass ich meine Sache perfekt mache – Whoah!\n......Ich wäre dir dankbar, wenn du meinen kleinen Ausflug dorthin einfach vergessen würdest...",
+                "Ich bin nur ein ganz normaler Büroangestellter, aber wenn ich schon kämpfen muss, dann stelle ich mich ganz vorne hin und führe den Angriff an! Alles, um meinen König zu beschützen... Häh? Du glaubst, ich will einfach nur Schmerzen erleben?... W-Was redest du da? Ich hab keine Ahnung, wovon du sprichst...!",
+                "Merlin ist meine Kollegin und eine liebe Freundin – wir sind ungefähr zur gleichen Zeit ins Unternehmen eingestiegen. Sie ist definitiv ein Genie... aber ich wünschte, sie würde mit ihren fast schon illegalen Spielchen aufhören. Das ist nicht gut für mein Herz..."
+            ],
+            "Idle": [
+                "Oh, schläfst du schon? Na ja, dann sollte ich wohl auch mal ein bisschen schlafen gehen... Die Arbeit kann warten, bis wir wieder ausgeruht sind."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "Kills1": 1.1,
+                "IsBurning": 1.01,
+                "AllEnemiesIsBurning": 1.1
+            },
+            "SkillUse": {
+                "Brand-Deadline": {
+                    "BaseWeight": 1,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "AllEnemiesImposters": 10,
+                        "2EnemiesBurningAndOrSleeping": 0.85
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 1.01,
+                        "IsBlackBurn": 0.5,
+                        "IsBigDamageMinus": 0.85,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                },
+                "Feuerdrill": {
+                    "BaseWeight": 500
+                },
+                "Flammenschnitt": {
+                    "BaseWeight": 1.1,
+                    "Source": {
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
+                    }
+                }
+            }
+        }
+    },
+    "RoundTableModern02": {
+        "Name": "Lancelot",
+        "Name2": "Unvergleichlicher Amtsritter",
+        "FullName": "Lancelot - Unvergleichlicher Amtsritter",
+        "Family": "RoundTableModern",
+        "Profile": "An ihren freien Tagen fühlt sich Lancelot aus unerklärlichen Gründen zu allem hingezogen, was als ultra-scharf oder höllisch scharf bezeichnet wird. Während sie das feurige Essen verschlingt, steigen ihr Tränen in die Augen und ihr Gesicht verzieht sich vor der überwältigenden Schärfe auf ihrer Zunge – doch ihr Gesichtsausdruck zeugt eher von Ekstase als von Qual. Diejenigen, die das miterleben, finden das sehr beunruhigend.",
+        "AscendedId": "RoundTableModern03",
+        "Profile_Ascended": "Zunächst näherte sie sich Artus auf Befehl des Firmenpräsidenten, um ihn zu überprüfen. Doch in dem Moment, als sie Seite an Seite kämpften, strömten ihr Erinnerungen durch den Kopf, die ihr fremd waren – die Erinnerungen einer Ritterin, die ihr Schwert ihrem König verschrieben hatte. Daraufhin schwor Lancelot Artus, dass sie ihrem König folgen werde, wohin er auch gehen möge. Lancelot meinte jedes Wort dieses Eides ernst, mit jeder Faser ihres Wesens.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Schwert",
+        "forFilter_Element": "Fire",
+        "Element": "Feuer",
+        "Cost": 34,
+        "Atk_Base": 1466,
+        "Hp_Base": 7090,
+        "Speed": 809,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpFireD",
+            "SkillTitle": "Feuer-ANG hoch",
+            "SkillDescription": "Der Angriff von Feuer-Verbündeten steigt um 15%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackARoundTableModern",
+                "SkillTitle": "Brand-Deadline",
+                "SkillDescription": "500% Schaden an 1 Gegner.\n\nWenn das getroffene Ziel brannte, werden alle Brennen-Status-Effekte von diesem Ziel entfernt und es erhält für 100 ZE den Status-Effekt Sengendes Brennen.\n\nSengendes Brennen verursacht das Vierfache des Schadens von normalem Brennen. Sengendes Brennen überschreibt andere Status-Effekte, kann nicht durch Brennen-Status-Effekte überschrieben werden und lässt sich nicht durch Reinigen entfernen. Jede Einheit, die einer Einheit mit Sengendes Brennen Schaden zufügt oder von dieser Schaden erleidet, erhält den Statuseffekt Brennen.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllBuffARoundTableModern",
+                "SkillTitle": "Feuerdrill",
+                "SkillDescription": "Entzieht dem gegnerischen Team für jeden brennenden Gegner auf dem Schlachtfeld bis zu 1 Geist.\n\nAlle brennenden Verbündeten:\n- Haben ihre aktuelle ZE wird um 50 ZE reduziert.\n- Haben die ZE-Kosten für alle ihre Fertigkeiten werden um 30% reduziert, dies überschreibt die Effekte anderer Hast-Fertigkeiten.\n\nAnschließend werden alle Gegner auf dem Schlachtfeld in Brand gesetzt. Dies überschreibt andere Statuseffekte auf diesen Einheiten.\n\nDiese Fertigkeit ist nach dem Einsatz für 50 ZE gesperrt.",
+                "TU": 10,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigAttackARoundTableModern",
+                "SkillTitle": "Flammenschnitt",
+                "SkillDescription": "1000% Schaden an 1 Gegner. Abzug von 150% Schaden für jeden Gegner auf dem Schlachtfeld, der weder schläft noch brennt (maximal -600%, wenn 4 Gegner weder schlafen noch brennen). Dieser Angriff ignoriert Schadensreduzierungseffekte.\n\nEinsetzbar, wenn ein Verbündeter auf dem Schlachtfeld den Statuseffekt Brennen hat. Dies ist eine Fähigkeit vom Typ Flammen-Explosion.",
+                "TU": 75,
+                "Spirit": "-2"
+            },
+            {
+                "SkillCodename": "SpecialAttackARoundTableModern",
+                "SkillTitle": "Terminierungsschlag",
+                "SkillDescription": "1100% Schaden an 1 Gegner. Dieser Angriff ignoriert gegnerische Schadensreduzierungseffekt, passive Fähigkeiten des Skins und den Statuseffekt Konterstellung.\n\nWird freigeschaltet, nachdem der Anwender dreimal mit anderen Angriffen zugeschlagen hat. Diese Fertigkeit wird nach jedem Einsatz oder wenn der Anwender das Schlachtfeld verlässt, wieder gesperrt. Kann 5 Mal pro Kampf eingesetzt werden.",
+                "TU": 100,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "FieryPassiveARoundTableModern",
+                "SkillTitle": "Ritter des Büros",
+                "SkillDescription": "Diese Einheit tritt mit einem Soforttodschutz und Mega-Heilbrand für 100 ZE in den Kampf ein.\n\nDiese Einheit kann nicht durch Schaden vom Statuseffekt Brennen besiegt werden und kann nicht vom Schlachtfeld zu den Verstärkungen geschickt werden.\n\nDie Angriffe dieser Einheit heilen sie um 100% des insgesamt verursachten Schadens und ignorieren alle Effekte von Nicht-Boss-Gegnern, die verhindern würden, dass Ziele besiegt werden.\n\nWenn diese Einheit einem brennenden Gegner mit einem Angriff Schaden zufügt, erhält sie einen weiteren Zug. Beschädigte Ziele können diesen Effekt erst wieder auslösen, wenn die ZE vorrücken. Effekte, die die ZE-Reihenfolge beeinflussen, können den zusätzlichen Zug unterbrechen (z. B. Betäubungen, die auf das Ziel mit der niedrigsten ZE abzielen).\n\nEin Soforttodschutz verhindert einmalig, dass diese Einheit von einem Nicht-Boss-Gegner sofort und ohne Schaden besiegt wird, dann wird er entfernt. Soforttodschutze können nicht ignoriert werden und sind nicht stapelbar. Eine Einheit mit Mega-Heilbrand heilt nach jedem Zug 20-mal so schnell wie bei Heilbrand. Dies überschreibt andere Statuseffekte, einschließlich Heilbrand beim Anwender, kann nicht durch die Statuseffekte Brennen, Gift oder Schlaf überschrieben werden und lässt sich nicht durch Reinigung aufheben. Jede Einheit, die einer Einheit mit Mega-Heilbrand Schaden zufügt oder von dieser Schaden erleidet, erhält den Statuseffekt Brennen. Eine Einheit mit Mega-Heilbrand erhält Heilbrand für 300 ZE, sobald Mega-Heilbrand abläuft."
+            },
+            {
+                "SkillCodename": "OfficeBattlePassiveARoundTableModern",
+                "SkillTitle": "Süße Süße Flammen",
+                "SkillDescription": "Immer wenn diese Einheit einen nicht beschworenen Gegner mit einem Angriff besiegt, wird der nächste Gegner in der Reihe der feindlichen Verstärkungen durch einen Hochstapler ersetzt.\n\nWenn diese Einheit durch einen feindlichen Angriff oder einen Statuseffekt besiegt werden würde, während sie mehr als 1 LP hat, überlebt sie stattdessen mit 1 LP. n\nImmer wenn diese Einheit an der Reihe ist und ihre aktiven Fertigkeiten nicht deaktiviert sind, können ihre aktiven Fertigkeiten bis zum Ende ihres Zuges nicht deaktiviert werden.\n\nWenn diese Einheit brennt, gilt für sie:\n- Sie kann nicht betäubt werden.\n - Erhält 50% Schadensreduzierung bei Angriffen.\n- Ignoriert Angriffe, die genau 2 Ziele schädigen würden (Angriffe, die alle Verbündeten als Ziel haben, werden nicht ignoriert)."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "LP+ Lv3",
+                "SkillDescription": "Fügt 1200 zu den max. LP dieser Einheit hinzu."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Angriff+ Lv3",
+                "SkillDescription": "Erhöht den Angriffswert dieser Einheit um 300."
+            },
+            {
+                "SkillCodename": "Sleep20TUMinus",
+                "SkillTitle": "Schlaf-Widerst. Lv3",
+                "SkillDescription": "Verringert die Dauer der gegnerischen Schlaf-Effekte auf diese Einheit um 20 ZE."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefAxe",
+                "SkillTitle": "Axt-Meisterschaft",
+                "SkillDescription": "Kann zusätzlich zum bevorzugten Waffentyp auch die Waffenfähigkeiten von Äxten nutzen."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "Axt"
+            }
+        },
+        "Conjures": [
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "Hi, ich bin’s, Lancelot. Die meiste Zeit bin ich einfach nur ein ganz normaler Büroangestellter.\nAber... wenn ich ein Schwert in der Hand halte, dann... dann weiß ich es.\nMeine Zweifel, meine Ängste... sie verschwinden alle. Ich weiß genau, wozu dieses Schwert da ist.\nEs dient nur einem einzigen Zweck... Miss Leidram zu beschützen und ihr zu dienen!"
+            ],
+            "Login": [
+                "Guten Morgen! Zeit, sich an die Arbeit zu machen! Wenn wir unsere Aufgaben noch vor der Überstunde erledigen können, warum gehen wir dann nicht gemeinsam was essen?"
+            ],
+            "Tap": [
+                "Lass mich das alles regeln, du weißt ja, dass ich meine Sache perfekt mache – Whoah!\n......Ich wäre dir dankbar, wenn du meinen kleinen Ausflug dorthin einfach vergessen würdest...",
+                "Ich bin nur ein ganz normaler Büroangestellter, aber wenn ich schon kämpfen muss, dann stelle ich mich ganz vorne hin und führe den Angriff an! Alles, um meinen König zu beschützen... Häh? Du glaubst, ich will einfach nur Schmerzen erleben?... W-Was redest du da? Ich hab keine Ahnung, wovon du sprichst...!",
+                "Merlin ist meine Kollegin und eine liebe Freundin – wir sind ungefähr zur gleichen Zeit ins Unternehmen eingestiegen. Sie ist definitiv ein Genie... aber ich wünschte, sie würde mit ihren fast schon illegalen Spielchen aufhören. Das ist nicht gut für mein Herz..."
+            ],
+            "Idle": [
+                "Oh, schläfst du schon? Na ja, dann sollte ich wohl auch mal ein bisschen schlafen gehen... Die Arbeit kann warten, bis wir wieder ausgeruht sind."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "Kills1": 1.1,
+                "IsBurning": 1.01,
+                "AllEnemiesIsBurning": 1.1
+            },
+            "SkillUse": {
+                "Brand-Deadline": {
+                    "BaseWeight": 1,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "AllEnemiesImposters": 10,
+                        "2EnemiesBurningAndOrSleeping": 0.85
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 1.01,
+                        "IsBlackBurn": 0.5,
+                        "IsBigDamageMinus": 0.85,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                },
+                "Feuerdrill": {
+                    "BaseWeight": 500
+                },
+                "Flammenschnitt": {
+                    "BaseWeight": 1.1,
+                    "Source": {
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
+                    }
+                },
+                "Terminierungsschlag": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.001,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1
     }
 }

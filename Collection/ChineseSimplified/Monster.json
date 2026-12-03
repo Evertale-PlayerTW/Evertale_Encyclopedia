@@ -148357,7 +148357,7 @@
         "Hp_Base": 5870,
         "Speed": 908,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "就让我看看你的表现吧",
         "LeaderSkill": {
             "SkillCodename": "AttackUpLifeD",
@@ -148715,5 +148715,425 @@
                 "RelationshipBuff": "攻击力+2%"
             }
         }
+    },
+    "RoundTableModern01": {
+        "Name": "兰斯洛特",
+        "Name2": "神速的女白领骑士",
+        "FullName": "兰斯洛特 - 神速的女白领骑士",
+        "Family": "RoundTableModern",
+        "Profile": "兰斯洛特是亚瑟公司第二企划部年轻的项目负责人。虽然偶尔有些迷糊，但工作效率很高，谈判能力也十分出色。她对下属和后辈颇为照顾，凭借随和亲切的性格，在公司内深受众人爱戴。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "单手剑",
+        "forFilter_Element": "Fire",
+        "Element": "火",
+        "Cost": 28,
+        "Atk_Base": 1314,
+        "Hp_Base": 4640,
+        "Speed": 809,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "就算被骂，我也不会气馁！\n倒不如说……不，没什么！",
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpFireD",
+            "SkillTitle": "火属性猛攻",
+            "SkillDescription": "所有火属性队友的攻击力增加15%"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackARoundTableModern",
+                "SkillTitle": "火线赶工",
+                "SkillDescription": "对1个敌人造成500%的伤害，若目标在该回合开始时已经处于燃烧状态，则移除其任何燃烧状态并使其陷入持续100TU的燃烧（苍炎）状态。燃烧（苍炎）所造成的伤害是燃烧的4倍，会覆盖对象身上的其他状态效果，且不会被燃烧效果覆盖或被“净化”类的技能清除。一个单位在给予或受到一个处于燃烧（苍炎）状态的单位伤害后会陷入燃烧状态。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllBuffARoundTableModern",
+                "SkillTitle": "死亡行军",
+                "SkillDescription": "敌方场上每存在1个处于燃烧状态的单位，抽取敌方1点灵气；己方场上所有处于燃烧状态的单位减少50TU且其所有技能TU减少30%；使场上所有敌方单位陷入燃烧状态。此效果会覆盖身上的其他状态效果及先前“加速”类效果。\n此技能使用后必须等50TU后才能再次使用。",
+                "TU": 10,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigAttackARoundTableModern",
+                "SkillTitle": "烈焰斩击",
+                "SkillDescription": "对1个敌人造成1000%的伤害，敌方场上每存在1个不处于睡眠或燃烧状态的单位，伤害降低150%。此技能无视目标的减伤效果。己方场上必须存在处于燃烧状态的单位才可使用。此技能被视为火焰类主动技能。",
+                "TU": 75,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "FieryPassiveARoundTableModern",
+                "SkillTitle": "神速的女白领骑士",
+                "SkillDescription": "此单位进场时获得速败抵抗效果与持续100TU的燃烧（治愈）状态。此单位不会因燃烧状态造成的伤害被击败。此单位无法从场上回到援军队伍。此单位回复所造成伤害100%的生命值。此单位的攻击无视非BOSS单位防止目标被击败的效果或被动技能。\n每当此单位通过攻击对处于燃烧状态的敌人造成伤害后将立即获得下一回合。此效果在同一TU内对同一目标至多触发一次。一些影响TU的技能效果（如眩晕最低TU单位等）可能会改变获得回合的时机。\n速败抵抗会防止一次敌方非BOSS单位无伤害立即击败类效果对该单位的生效，之后速败抵抗会被移除。速败抵抗效果不会被无视，次数无法叠加。处于燃烧（治愈）状态的单位在每个回合结束时以20倍于燃烧造成伤害的量回复生命值。此效果将覆盖身上的其他状态效果且燃烧（治愈）状态能覆盖燃烧（回复）状态而不会被其他燃烧、中毒或睡眠状态所覆盖。一个单位在给予或受到一个处于燃烧（治愈）状态的单位伤害后会陷入燃烧状态。燃烧（治愈）状态无法被净化。当燃烧（治愈）持续时间结束时此单位获得持续300TU的燃烧（回复）状态。"
+            },
+            {
+                "SkillCodename": "OfficeBattlePassiveARoundTableModern",
+                "SkillTitle": "奖金是重辣",
+                "SkillDescription": "若受到超过自己剩余生命值的伤害，会以1点生命值幸存，仅当受到该伤害前的生命值大于1时才会生效。\n每当此单位通过攻击击败非召唤物的敌方单位时，在敌方援军下一个位置召唤1个冒牌货。\n此单位的回合开始时，若其主动技能没有被封锁，则直到该回合结束此单位的主动技能不会被封锁。\n处于燃烧状态的此单位不会被眩晕，无视敌方的双体攻击且受到敌方攻击的伤害减少50%。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "提升生命值Lv3",
+                "SkillDescription": "此单位的最大生命值增加1200。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "提升攻击力Lv3",
+                "SkillDescription": "此单位的攻击力增加300。"
+            },
+            {
+                "SkillCodename": "Sleep20TUMinus",
+                "SkillTitle": "睡眠耐性Lv3",
+                "SkillDescription": "若此单位因为敌方技能效果而陷入睡眠状态，睡眠时间会减少20TU。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefAxe",
+                "SkillTitle": "单手斧大师",
+                "SkillDescription": "若此单位装备单手斧类型武器，武器技能会启用。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "单手斧"
+            }
+        },
+        "Conjures": [
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "我是兰斯洛特。\n平时，我只是一名普普通通的女白领。\n但是——只要握住剑，我就会明白。\n\n迷茫与恐惧都将烟消云散。\n我手中的这把剑究竟为何而存在。\n那便是……为了莱德拉姆大人！"
+            ],
+            "Login": [
+                "早上好！该开始工作了呢。\n争取在下班时间前把工作都做完，然后一起去吃个饭吧！"
+            ],
+            "Tap": [
+                "工作安排就交给我吧，我做事可是滴水不漏的。哇啊！\n……请忘掉我刚才绊了一跤的事。",
+                "虽然我只是个普通的女白领，但既然要战斗，就一定要冲在最前线！为了守护吾王……\n诶？你说是因为我喜欢疼痛？……怎、怎么可能嘛！",
+                "梅林是和我同期入职的同事。她的确是个天才，\n但真希望她别再以游走于法律边缘为乐了。真的，我的心脏可受不了啊……"
+            ],
+            "Idle": [
+                "咦，睡着了吗？\n那我也稍微眯一会儿吧……工作就等睡醒了再做。"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "Kills1": 1.1,
+                "IsBurning": 1.01,
+                "AllEnemiesIsBurning": 1.1
+            },
+            "SkillUse": {
+                "火线赶工": {
+                    "BaseWeight": 1,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "AllEnemiesImposters": 10,
+                        "2EnemiesBurningAndOrSleeping": 0.85
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 1.01,
+                        "IsBlackBurn": 0.5,
+                        "IsBigDamageMinus": 0.85,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                },
+                "死亡行军": {
+                    "BaseWeight": 500
+                },
+                "烈焰斩击": {
+                    "BaseWeight": 1.1,
+                    "Source": {
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
+                    }
+                }
+            }
+        }
+    },
+    "RoundTableModern02": {
+        "Name": "兰斯洛特",
+        "Name2": "神速的女白领骑士",
+        "FullName": "兰斯洛特 - 神速的女白领骑士",
+        "Family": "RoundTableModern",
+        "Profile": "休息日的兰斯洛特，不知为何总是抵挡不住“超辣”“地狱级”之类字眼的诱惑。大口吃着超辣料理的她，被强烈的刺激辣得眼泛泪光，面容因痛苦而扭曲——然而，比起苦楚，她的脸上更多的却是陶醉之色。周围的人都看得直冒冷汗。",
+        "AscendedId": "RoundTableModern03",
+        "Profile_Ascended": "起初，兰斯洛特奉社长之命，为了暗中调查亚瑟而接近了她。然而，就在与她并肩作战的刹那，本不该属于自己的记忆苏醒了。那是一位向王献上佩剑的骑士的记忆。自那以后，兰斯洛特便向亚瑟立下誓言：无论王去往何方，她都必将誓死追随。那份誓言源于她内心深处最真挚的情感，绝无半点虚假。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "单手剑",
+        "forFilter_Element": "Fire",
+        "Element": "火",
+        "Cost": 34,
+        "Atk_Base": 1466,
+        "Hp_Base": 7090,
+        "Speed": 809,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpFireD",
+            "SkillTitle": "火属性猛攻",
+            "SkillDescription": "所有火属性队友的攻击力增加15%"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackARoundTableModern",
+                "SkillTitle": "火线赶工",
+                "SkillDescription": "对1个敌人造成500%的伤害，若目标在该回合开始时已经处于燃烧状态，则移除其任何燃烧状态并使其陷入持续100TU的燃烧（苍炎）状态。燃烧（苍炎）所造成的伤害是燃烧的4倍，会覆盖对象身上的其他状态效果，且不会被燃烧效果覆盖或被“净化”类的技能清除。一个单位在给予或受到一个处于燃烧（苍炎）状态的单位伤害后会陷入燃烧状态。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllBuffARoundTableModern",
+                "SkillTitle": "死亡行军",
+                "SkillDescription": "敌方场上每存在1个处于燃烧状态的单位，抽取敌方1点灵气；己方场上所有处于燃烧状态的单位减少50TU且其所有技能TU减少30%；使场上所有敌方单位陷入燃烧状态。此效果会覆盖身上的其他状态效果及先前“加速”类效果。\n此技能使用后必须等50TU后才能再次使用。",
+                "TU": 10,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigAttackARoundTableModern",
+                "SkillTitle": "烈焰斩击",
+                "SkillDescription": "对1个敌人造成1000%的伤害，敌方场上每存在1个不处于睡眠或燃烧状态的单位，伤害降低150%。此技能无视目标的减伤效果。己方场上必须存在处于燃烧状态的单位才可使用。此技能被视为火焰类主动技能。",
+                "TU": 75,
+                "Spirit": "-2"
+            },
+            {
+                "SkillCodename": "SpecialAttackARoundTableModern",
+                "SkillTitle": "辻镰鼬・烈",
+                "SkillDescription": "对1个敌人造成1100%的伤害。此技能无视目标的减伤效果、反弹被动技能和“反击态势”状态。每当使用者成功用其他主动技能对敌人造成伤害3次后才能发动。在离场或使用一次后需要再度满足发动条件才能第二次发动。",
+                "TU": 100,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "FieryPassiveARoundTableModern",
+                "SkillTitle": "神速的女白领骑士",
+                "SkillDescription": "此单位进场时获得速败抵抗效果与持续100TU的燃烧（治愈）状态。此单位不会因燃烧状态造成的伤害被击败。此单位无法从场上回到援军队伍。此单位回复所造成伤害100%的生命值。此单位的攻击无视非BOSS单位防止目标被击败的效果或被动技能。\n每当此单位通过攻击对处于燃烧状态的敌人造成伤害后将立即获得下一回合。此效果在同一TU内对同一目标至多触发一次。一些影响TU的技能效果（如眩晕最低TU单位等）可能会改变获得回合的时机。\n速败抵抗会防止一次敌方非BOSS单位无伤害立即击败类效果对该单位的生效，之后速败抵抗会被移除。速败抵抗效果不会被无视，次数无法叠加。处于燃烧（治愈）状态的单位在每个回合结束时以20倍于燃烧造成伤害的量回复生命值。此效果将覆盖身上的其他状态效果且燃烧（治愈）状态能覆盖燃烧（回复）状态而不会被其他燃烧、中毒或睡眠状态所覆盖。一个单位在给予或受到一个处于燃烧（治愈）状态的单位伤害后会陷入燃烧状态。燃烧（治愈）状态无法被净化。当燃烧（治愈）持续时间结束时此单位获得持续300TU的燃烧（回复）状态。"
+            },
+            {
+                "SkillCodename": "OfficeBattlePassiveARoundTableModern",
+                "SkillTitle": "奖金是重辣",
+                "SkillDescription": "若受到超过自己剩余生命值的伤害，会以1点生命值幸存，仅当受到该伤害前的生命值大于1时才会生效。\n每当此单位通过攻击击败非召唤物的敌方单位时，在敌方援军下一个位置召唤1个冒牌货。\n此单位的回合开始时，若其主动技能没有被封锁，则直到该回合结束此单位的主动技能不会被封锁。\n处于燃烧状态的此单位不会被眩晕，无视敌方的双体攻击且受到敌方攻击的伤害减少50%。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "提升生命值Lv3",
+                "SkillDescription": "此单位的最大生命值增加1200。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "提升攻击力Lv3",
+                "SkillDescription": "此单位的攻击力增加300。"
+            },
+            {
+                "SkillCodename": "Sleep20TUMinus",
+                "SkillTitle": "睡眠耐性Lv3",
+                "SkillDescription": "若此单位因为敌方技能效果而陷入睡眠状态，睡眠时间会减少20TU。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefAxe",
+                "SkillTitle": "单手斧大师",
+                "SkillDescription": "若此单位装备单手斧类型武器，武器技能会启用。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "单手斧"
+            }
+        },
+        "Conjures": [
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "我是兰斯洛特。\n平时，我只是一名普普通通的女白领。\n但是——只要握住剑，我就会明白。\n\n迷茫与恐惧都将烟消云散。\n我手中的这把剑究竟为何而存在。\n那便是……为了莱德拉姆大人！"
+            ],
+            "Login": [
+                "早上好！该开始工作了呢。\n争取在下班时间前把工作都做完，然后一起去吃个饭吧！"
+            ],
+            "Tap": [
+                "工作安排就交给我吧，我做事可是滴水不漏的。哇啊！\n……请忘掉我刚才绊了一跤的事。",
+                "虽然我只是个普通的女白领，但既然要战斗，就一定要冲在最前线！为了守护吾王……\n诶？你说是因为我喜欢疼痛？……怎、怎么可能嘛！",
+                "梅林是和我同期入职的同事。她的确是个天才，\n但真希望她别再以游走于法律边缘为乐了。真的，我的心脏可受不了啊……"
+            ],
+            "Idle": [
+                "咦，睡着了吗？\n那我也稍微眯一会儿吧……工作就等睡醒了再做。"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "Kills1": 1.1,
+                "IsBurning": 1.01,
+                "AllEnemiesIsBurning": 1.1
+            },
+            "SkillUse": {
+                "火线赶工": {
+                    "BaseWeight": 1,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "AllEnemiesImposters": 10,
+                        "2EnemiesBurningAndOrSleeping": 0.85
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 1.01,
+                        "IsBlackBurn": 0.5,
+                        "IsBigDamageMinus": 0.85,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                },
+                "死亡行军": {
+                    "BaseWeight": 500
+                },
+                "烈焰斩击": {
+                    "BaseWeight": 1.1,
+                    "Source": {
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
+                    }
+                },
+                "辻镰鼬・烈": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.001,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1
     }
 }

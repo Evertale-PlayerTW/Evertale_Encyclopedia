@@ -148359,7 +148359,7 @@
         "Hp_Base": 5870,
         "Speed": 908,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "貴方の働き、見せてもらおう",
         "LeaderSkill": {
             "SkillCodename": "AttackUpLifeD",
@@ -148717,5 +148717,425 @@
                 "RelationshipBuff": "攻撃力+2%"
             }
         }
+    },
+    "RoundTableModern01": {
+        "Name": "ランスロット",
+        "Name2": "神速のOL騎士",
+        "FullName": "ランスロット - 神速のOL騎士",
+        "Family": "RoundTableModern",
+        "Profile": "アーサーコーポレーション第2企画部の若きプロジェクトリーダー、ランスロット。少し抜けたところはあるものの仕事は早く、交渉能力にも優れている。部下や後輩の面倒見もよく、その気さくな人柄から社内での人望も厚い。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "剣",
+        "forFilter_Element": "Fire",
+        "Element": "火",
+        "Cost": 28,
+        "Atk_Base": 1314,
+        "Hp_Base": 4640,
+        "Speed": 809,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "叱られてもめげません！\nむしろ……いえっ、何でも！",
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpFireD",
+            "SkillTitle": "攻撃力アップ（火）",
+            "SkillDescription": "火属性の味方の攻撃力を15%増加させる。"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackARoundTableModern",
+                "SkillTitle": "ブレイズランナー",
+                "SkillDescription": "敵1体に500%ダメージ。\n\nその後、攻撃を受けた対象が（そのターンの開始時点で）燃焼状態であれば、対象の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「燃焼(蒼炎)」(100TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n-燃焼(蒼炎)のキャラは、ターン経過で通常の燃焼状態の4倍のダメージを受ける。燃焼(蒼炎)状態は燃焼状態によって上書きされず、またクリア系の効果で解除されない。燃焼(蒼炎)状態のキャラにダメージを与えたキャラ、および燃焼(蒼炎)状態のキャラからダメージを受けたキャラは通常の燃焼状態になる。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllBuffARoundTableModern",
+                "SkillTitle": "デスマーチ",
+                "SkillDescription": "敵のスピリットを、場にいる燃焼状態の敵1体につき1ずつ減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。\n\n場にいる燃焼状態の味方全員に、以下の効果が発動する。\n-TUが50TU減少する。\n-使用するスキルのTUが30%減少する。この効果は他のクイック系スキルの効果を上書きする。\n\nその後、場にいる敵全員に状態変化「燃焼」を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルは使用後、50TUの間ロックされる。",
+                "TU": 10,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigAttackARoundTableModern",
+                "SkillTitle": "FIREスラッシュ",
+                "SkillDescription": "敵1体に1000%ダメージ。この攻撃のダメージ量は、場にいる眠り状態でも燃焼状態でもない敵1体につき150%ずつ減少する。この攻撃は対象のダメージ減少効果を無視する。\n\n燃焼状態の味方が場に1体以上いる時のみ使用可能。このスキルは、バーンストライク系のスキルとみなされる。",
+                "TU": 75,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "FieryPassiveARoundTableModern",
+                "SkillTitle": "神速のOL騎士",
+                "SkillDescription": "・このキャラは場に出た時、自身に「ワンタイムアンチ即死」および状態変化「燃焼(20倍回復)」(100TU持続)を付与する。既存の状態変化は上書きされる。\n\n・このキャラは、燃焼によるダメージで戦闘不能にならない。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-与えたダメージと同量分、自身のHPが回復する。\n-対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n・このキャラは、自身の攻撃で燃焼状態の敵にダメージを与えた時、自身のTUを0にして次のターンを得る。この効果は発動後、1TU以上経過するまでは同じ敵（TUが0になる効果が発動した攻撃でダメージを受けていた敵）を攻撃しても発動しない。また、この効果は、TUに影響する効果（「最もTUが低いキャラをスタンさせる」など）によって中断されることもある。\n\n-ワンタイムアンチ即死は、（ボスを除く）敵による、ダメージを伴わず対象を戦闘不能にする効果の対象になった時にそれを一度だけ無効化し、その後解除される。この効果は無視されない。ワンタイムアンチ即死状態は重複しない。\n-燃焼(20倍回復)状態のキャラは、ターンが経過するたびに、燃焼(回復)状態の20倍の回復量でHPが回復する。燃焼(20倍回復)状態はクリア系の効果で解除されず、また燃焼状態、毒状態、眠り状態によって上書きされない。燃焼(20倍回復)状態のキャラにダメージを与えたキャラ、および燃焼(20倍回復)状態のキャラからダメージを受けたキャラは通常の燃焼状態になる。燃焼(20倍回復)状態がTUの経過によって解除された場合、そのキャラは300TUの間、状態変化「燃焼(回復)」になる。"
+            },
+            {
+                "SkillCodename": "OfficeBattlePassiveARoundTableModern",
+                "SkillTitle": "ご褒美は激辛で",
+                "SkillDescription": "・このキャラが攻撃で敵（このバトル中にスキルの効果で召喚されたキャラを除く）を倒すたびに、敵の次の控えにインポスターを1体追加する。\n\n・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・麻痺していない状態でこのキャラにターンが回った時、そのターンが終わるまで、このキャラは麻痺されない。\n\n・このキャラは、自身が燃焼状態の時、以下の効果が発動する。\n-スタンの効果を受けない。\n-敵の攻撃で受けるダメージが50%減少する。\n-ちょうど2体を対象にする攻撃を受けない（場に味方が2体のみいる場合の全体攻撃などは、「2体を対象とする攻撃」に含まれない）。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "最大HPアップLv3",
+                "SkillDescription": "最大HP1200増加。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "攻撃力アップLv3",
+                "SkillDescription": "攻撃力300増加。"
+            },
+            {
+                "SkillCodename": "Sleep20TUMinus",
+                "SkillTitle": "眠り耐性Lv3",
+                "SkillDescription": "自分が受ける眠り状態の持続時間を20TU減少。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefAxe",
+                "SkillTitle": "免許皆伝:斧",
+                "SkillDescription": "斧も得意武器として扱うことができる。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "斧"
+            }
+        },
+        "Conjures": [
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "ランスロットです。\n普段は、ごく普通のOLです。\nでも――剣を握ると、わかるんです。\n\n迷いも、怖さも消えていく。\nこの剣が何のためにあるのか。\nそれはただ…レイドラム様のため！"
+            ],
+            "Login": [
+                "おはようございます"
+            ],
+            "Tap": [
+                "段取りなら",
+                "普通のOLです",
+                "マーリンは同期です"
+            ],
+            "Idle": [
+                "あれ、寝ちゃいました？"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "Kills1": 1.1,
+                "IsBurning": 1.01,
+                "AllEnemiesIsBurning": 1.1
+            },
+            "SkillUse": {
+                "ブレイズランナー": {
+                    "BaseWeight": 1,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "AllEnemiesImposters": 10,
+                        "2EnemiesBurningAndOrSleeping": 0.85
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 1.01,
+                        "IsBlackBurn": 0.5,
+                        "IsBigDamageMinus": 0.85,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                },
+                "デスマーチ": {
+                    "BaseWeight": 500
+                },
+                "FIREスラッシュ": {
+                    "BaseWeight": 1.1,
+                    "Source": {
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
+                    }
+                }
+            }
+        }
+    },
+    "RoundTableModern02": {
+        "Name": "ランスロット",
+        "Name2": "神速のOL騎士",
+        "FullName": "ランスロット - 神速のOL騎士",
+        "Family": "RoundTableModern",
+        "Profile": "休日のランスロットは、なぜか「超激辛」「地獄級」の文字に弱い。激辛料理を頬張る彼女はあまりの刺激に涙を浮かべ、苦痛に顔を歪める――だが、その表情には苦悶よりも恍惚の色が浮かんでいた。周りは引いていた。",
+        "AscendedId": "RoundTableModern03",
+        "Profile_Ascended": "はじめは社長の命を受け、アーサーを探るために近づいた。しかし彼女と共闘した刹那、知らないはずの記憶が蘇った。王に剣を捧げたひとりの騎士の記憶。それ以来、ランスロットはアーサーに誓った。王がどこへ行こうとも、必ずついていくと。その誓いは彼女の心の底から湧き上がった、偽りのない想いだった。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "剣",
+        "forFilter_Element": "Fire",
+        "Element": "火",
+        "Cost": 34,
+        "Atk_Base": 1466,
+        "Hp_Base": 7090,
+        "Speed": 809,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpFireD",
+            "SkillTitle": "攻撃力アップ（火）",
+            "SkillDescription": "火属性の味方の攻撃力を15%増加させる。"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackARoundTableModern",
+                "SkillTitle": "ブレイズランナー",
+                "SkillDescription": "敵1体に500%ダメージ。\n\nその後、攻撃を受けた対象が（そのターンの開始時点で）燃焼状態であれば、対象の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「燃焼(蒼炎)」(100TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n-燃焼(蒼炎)のキャラは、ターン経過で通常の燃焼状態の4倍のダメージを受ける。燃焼(蒼炎)状態は燃焼状態によって上書きされず、またクリア系の効果で解除されない。燃焼(蒼炎)状態のキャラにダメージを与えたキャラ、および燃焼(蒼炎)状態のキャラからダメージを受けたキャラは通常の燃焼状態になる。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllBuffARoundTableModern",
+                "SkillTitle": "デスマーチ",
+                "SkillDescription": "敵のスピリットを、場にいる燃焼状態の敵1体につき1ずつ減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。\n\n場にいる燃焼状態の味方全員に、以下の効果が発動する。\n-TUが50TU減少する。\n-使用するスキルのTUが30%減少する。この効果は他のクイック系スキルの効果を上書きする。\n\nその後、場にいる敵全員に状態変化「燃焼」を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルは使用後、50TUの間ロックされる。",
+                "TU": 10,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigAttackARoundTableModern",
+                "SkillTitle": "FIREスラッシュ",
+                "SkillDescription": "敵1体に1000%ダメージ。この攻撃のダメージ量は、場にいる眠り状態でも燃焼状態でもない敵1体につき150%ずつ減少する。この攻撃は対象のダメージ減少効果を無視する。\n\n燃焼状態の味方が場に1体以上いる時のみ使用可能。このスキルは、バーンストライク系のスキルとみなされる。",
+                "TU": 75,
+                "Spirit": "-2"
+            },
+            {
+                "SkillCodename": "SpecialAttackARoundTableModern",
+                "SkillTitle": "辻鎌鼬・烈",
+                "SkillDescription": "敵1体に1100%ダメージ。この攻撃は、対象のダメージ減少効果、スキン系のパッシブスキルの効果、およびカウンター状態の効果を無視する。\n\nこのスキルは場に出た時にロックされ、使用するたびに再度ロックされる。ロックは、このキャラが「辻鎌鼬・烈」以外のスキルで3回敵に攻撃すると解除される。1回のバトルにつき5回まで使用可能。",
+                "TU": 100,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "FieryPassiveARoundTableModern",
+                "SkillTitle": "神速のOL騎士",
+                "SkillDescription": "・このキャラは場に出た時、自身に「ワンタイムアンチ即死」および状態変化「燃焼(20倍回復)」(100TU持続)を付与する。既存の状態変化は上書きされる。\n\n・このキャラは、燃焼によるダメージで戦闘不能にならない。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-与えたダメージと同量分、自身のHPが回復する。\n-対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n・このキャラは、自身の攻撃で燃焼状態の敵にダメージを与えた時、自身のTUを0にして次のターンを得る。この効果は発動後、1TU以上経過するまでは同じ敵（TUが0になる効果が発動した攻撃でダメージを受けていた敵）を攻撃しても発動しない。また、この効果は、TUに影響する効果（「最もTUが低いキャラをスタンさせる」など）によって中断されることもある。\n\n-ワンタイムアンチ即死は、（ボスを除く）敵による、ダメージを伴わず対象を戦闘不能にする効果の対象になった時にそれを一度だけ無効化し、その後解除される。この効果は無視されない。ワンタイムアンチ即死状態は重複しない。\n-燃焼(20倍回復)状態のキャラは、ターンが経過するたびに、燃焼(回復)状態の20倍の回復量でHPが回復する。燃焼(20倍回復)状態はクリア系の効果で解除されず、また燃焼状態、毒状態、眠り状態によって上書きされない。燃焼(20倍回復)状態のキャラにダメージを与えたキャラ、および燃焼(20倍回復)状態のキャラからダメージを受けたキャラは通常の燃焼状態になる。燃焼(20倍回復)状態がTUの経過によって解除された場合、そのキャラは300TUの間、状態変化「燃焼(回復)」になる。"
+            },
+            {
+                "SkillCodename": "OfficeBattlePassiveARoundTableModern",
+                "SkillTitle": "ご褒美は激辛で",
+                "SkillDescription": "・このキャラが攻撃で敵（このバトル中にスキルの効果で召喚されたキャラを除く）を倒すたびに、敵の次の控えにインポスターを1体追加する。\n\n・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・麻痺していない状態でこのキャラにターンが回った時、そのターンが終わるまで、このキャラは麻痺されない。\n\n・このキャラは、自身が燃焼状態の時、以下の効果が発動する。\n-スタンの効果を受けない。\n-敵の攻撃で受けるダメージが50%減少する。\n-ちょうど2体を対象にする攻撃を受けない（場に味方が2体のみいる場合の全体攻撃などは、「2体を対象とする攻撃」に含まれない）。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "最大HPアップLv3",
+                "SkillDescription": "最大HP1200増加。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "攻撃力アップLv3",
+                "SkillDescription": "攻撃力300増加。"
+            },
+            {
+                "SkillCodename": "Sleep20TUMinus",
+                "SkillTitle": "眠り耐性Lv3",
+                "SkillDescription": "自分が受ける眠り状態の持続時間を20TU減少。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefAxe",
+                "SkillTitle": "免許皆伝:斧",
+                "SkillDescription": "斧も得意武器として扱うことができる。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "斧"
+            }
+        },
+        "Conjures": [
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "ランスロットです。\n普段は、ごく普通のOLです。\nでも――剣を握ると、わかるんです。\n\n迷いも、怖さも消えていく。\nこの剣が何のためにあるのか。\nそれはただ…レイドラム様のため！"
+            ],
+            "Login": [
+                "おはようございます"
+            ],
+            "Tap": [
+                "段取りなら",
+                "普通のOLです",
+                "マーリンは同期です"
+            ],
+            "Idle": [
+                "あれ、寝ちゃいました？"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "Kills1": 1.1,
+                "IsBurning": 1.01,
+                "AllEnemiesIsBurning": 1.1
+            },
+            "SkillUse": {
+                "ブレイズランナー": {
+                    "BaseWeight": 1,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "AllEnemiesImposters": 10,
+                        "2EnemiesBurningAndOrSleeping": 0.85
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 1.01,
+                        "IsBlackBurn": 0.5,
+                        "IsBigDamageMinus": 0.85,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                },
+                "デスマーチ": {
+                    "BaseWeight": 500
+                },
+                "FIREスラッシュ": {
+                    "BaseWeight": 1.1,
+                    "Source": {
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
+                    }
+                },
+                "辻鎌鼬・烈": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "NoEnemyIsBurningOrSleeping": 10,
+                        "2EnemiesBurningAndOrSleeping": 1.15
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.001,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurningNotHitAlreadyOrImposterRTModern": 2,
+                        "IsBurningNotHitAlreadyOrProtectedOrImposterRTModern": 4,
+                        "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 20
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1
     }
 }
