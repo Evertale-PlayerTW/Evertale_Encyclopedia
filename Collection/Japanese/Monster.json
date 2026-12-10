@@ -15331,6 +15331,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
             }
         }
     },
@@ -15729,6 +15740,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
             }
         }
     },
@@ -19262,6 +19284,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
             }
         }
     },
@@ -19682,6 +19715,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
             }
         }
     },
@@ -54552,6 +54596,17 @@
                     "FloatingMage01"
                 ],
                 "RelationshipBuff": "攻撃力+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
             }
         }
     },
@@ -54813,6 +54868,17 @@
                     "RibbonStudent01",
                     "RedHairKnight01",
                     "FloatingMage01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
                 ],
                 "RelationshipBuff": "攻撃力+2%"
             }
@@ -148736,7 +148802,7 @@
         "Hp_Base": 4640,
         "Speed": 809,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "叱られてもめげません！\nむしろ……いえっ、何でも！",
         "LeaderSkill": {
             "SkillCodename": "AttackUpFireD",
@@ -148905,6 +148971,19 @@
                         "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
                     }
                 }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
             }
         }
     },
@@ -149136,6 +149215,413 @@
                 }
             }
         },
-        "ExtraEvoInitialCount": 1
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
+            }
+        }
+    },
+    "MerlinModern01": {
+        "Name": "マーリン",
+        "Name2": "電脳トリックスター",
+        "FullName": "マーリン - 電脳トリックスター",
+        "Family": "MerlinModern",
+        "Profile": "マーリンにとって、プログラミングは仕事というより遊びに近い。誰も解けなかった不具合を昼休みの間に直し、ついでに新機能まで追加してしまうことも。周囲が驚くたび、本人は「これくらい普通でしょ？」と不思議そうに笑う。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "杖",
+        "forFilter_Element": "Fire",
+        "Element": "火",
+        "Cost": 28,
+        "Atk_Base": 1145,
+        "Hp_Base": 5485,
+        "Speed": 605,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "この天才を呼ぶなんて\nなかなか見る目ありますね♪",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "攻撃力&HPアップ（火）",
+            "SkillDescription": "火属性の味方の攻撃力を10%増加、最大HPを7%増加させる。"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "点火パッチ",
+                "SkillDescription": "敵1体を選択。対象の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「燃焼(蒼炎)」(100TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルを使用後、「ファイアウォール」のロックが解除される。\nこのスキルは使用後ロックされ、このキャラが場を離れるか、「オーバーヒート」を使用するまで解除されない。\n\n-燃焼(蒼炎)状態のキャラは、ターン経過で通常の燃焼状態の4倍のダメージを受ける。燃焼(蒼炎)状態は燃焼状態によって上書きされず、またクリア系の効果で解除されない。燃焼(蒼炎)状態のキャラにダメージを与えたキャラ、および燃焼(蒼炎)状態のキャラからダメージを受けたキャラは通常の燃焼状態になる。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "ファイアウォール",
+                "SkillDescription": "場にいる味方全員に状態変化「燃焼」および「バーンシールド」を付与する。対象の既存の状態変化は上書きされる。\n\n場にいる燃焼(蒼炎)状態の敵全員を30TUの間麻痺させる。この効果はボスに対しては発動しない。場にいる燃焼(蒼炎)状態でない敵全員に状態変化「燃焼」および「怯え」を付与する。対象の既存の状態変化、および「アンガー」系、「怯え」系の効果は上書きされる。\n\nこのスキルを使用後、「オーバーヒート」のロックが解除される。\nこのスキルは場に出た時にロックされ、使用するたびに再度ロックされる。ロックは、このキャラが「点火パッチ」を使用すると解除される。\n\n-バーンシールドを持つキャラは、自身が燃焼状態のとき、次に付与された状態変化（燃焼状態を除く）に燃焼状態が上書きされるのを一度だけ無効化する。\n-怯え状態のキャラは次のターンの攻撃力が0.75倍され、その後怯え状態は解除される。他の効果によって攻撃力が増加している場合、怯えによる効果は減少することがある。\n-麻痺しているキャラにターンが回った時、そのターンは眠り状態の時のようにスキップされる。麻痺は状態変化ではなく、クリア系の効果で解除できない。そのキャラを麻痺させたキャラが戦闘不能になった時、麻痺は解除される。",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "オーバーヒート",
+                "SkillDescription": "敵1体に400%ダメージ。この攻撃のダメージ量は、場にいる燃焼状態のキャラ（敵味方問わず）1体につき150%ずつ増加する（最大600%増加）。\n\nこの攻撃のダメージで対象が戦闘不能にならなかった場合、使用者以外の場にいるランダムな味方2体のTUを50TU減少させる。\n\nこのスキルを使用後、「点火パッチ」のロックが解除される。\nこのスキルは場に出た時にロックされ、使用するたびに再度ロックされる。ロックは、このキャラが「ファイアウォール」を使用すると解除される。",
+                "TU": 30,
+                "Spirit": "+3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "電脳トリックスター",
+                "SkillDescription": "・このキャラは場に出た時、自身に状態変化「燃焼(20倍回復)」(100TU持続)を付与する。既存の状態変化は上書きされる。\n\n・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・このキャラは、燃焼によるダメージで戦闘不能にならない。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラは、自身が燃焼状態の時、敵（ボスを除く）による、ダメージを伴わず対象を戦闘不能にする効果で戦闘不能にならない。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-与えたダメージと同量分、自身のHPが回復する。\n-対象のダメージ減少効果を無視する。\n-対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n・このキャラは、燃焼(蒼炎)状態の敵にターンが回るたびに、そのターンの終了後、20%の確率で自身のTUを0にする。この効果が発動する確率はこのキャラの覚醒数が1上がるごとに20%上昇し、4覚醒だと100%になる。この効果が10TU以内に3回発動した場合、その後この効果は50TUの間ロックされる。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。\n\n-燃焼(20倍回復)状態のキャラは、ターンが経過するたびに、燃焼(回復)状態の20倍の回復量でHPが回復する。燃焼(20倍回復)状態はクリア系の効果で解除されず、また燃焼状態、毒状態、眠り状態によって上書きされない。燃焼(20倍回復)状態のキャラにダメージを与えたキャラ、および燃焼(20倍回復)状態のキャラからダメージを受けたキャラは通常の燃焼状態になる。燃焼(20倍回復)状態がTUの経過によって解除された場合、そのキャラは300TUの間、状態変化「燃焼(回復)」になる。"
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "アストラルハッカー",
+                "SkillDescription": "・このキャラは、スタンの効果を受けない。\n\n・麻痺していない状態でこのキャラにターンが回った時、そのターンが終わるまで、このキャラは麻痺されない。\n\n・このキャラが敵の攻撃で受けるダメージは50%減少する。\n\n・このキャラにターンが回るたびに、燃焼状態の味方全員のHPをそれぞれの最大値の25%分回復する。\n\n・このキャラが燃焼状態の敵に攻撃を当てた時、麻痺状態かつ燃焼状態であるランダムな味方1体の（敵のスキルの効果で付与された）麻痺を全て解除する。\n\n・このキャラは、自身が敵の攻撃でダメージを受け、そのターンの後まで生き残った時、以下の効果が発動する。\n-場に燃焼(蒼炎)状態の敵がいなければ、ランダムな敵1体の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「燃焼(蒼炎)」(100TU持続)を付与する。対象の既存の状態変化は上書きされる。\n-その攻撃が雷属性でない敵によるものだった場合、自身の（敵のスキルの効果で付与された）麻痺を全て解除する。この効果では「タイムストップ」の効果による麻痺は解除できない。\n\n・このキャラは、自身にターンが回った時、そのターンの終了後に自身がパワーチャージ状態であれば、味方全員のHPを最大まで回復し、「アンガー」を付与する。その後、パワーチャージは解除される。対象の既存の「怯え」系及び「アンガー」系の効果は上書きされる。そのターンの終了後に自身がパワーチャージ状態でなければ、自身にパワーチャージを付与する。\n\n-アンガー状態のキャラは次の自分のターンの攻撃力が1.5倍され、その後アンガー状態は解除される。\n-パワーチャージは特定のスキルの使用条件や効果の発動条件などに影響する。パワーチャージは重複せず、場から離れると解除される。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "攻撃力アップLv3",
+                "SkillDescription": "攻撃力300増加。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "最大HPアップLv3",
+                "SkillDescription": "最大HP1200増加。"
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "水耐性Lv3",
+                "SkillDescription": "水属性のキャラの攻撃で受けるダメージ量を10%減少。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "免許皆伝:剣",
+                "SkillDescription": "剣も得意武器として扱うことができる。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "剣"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "どーも、天才プログラマーのマーリンです♪\nハッキング？　人聞きが悪いなあ。\nセキュリティの穴を教えてるだけ。\n\nまあ、悪い子にはお返しもするけどね♡\n困った時はマーリンちゃんにお任せあれ！"
+            ],
+            "Login": [
+                "おっ、ログインしましたね"
+            ],
+            "Tap": [
+                "うちのサーバーは",
+                "AIマーリンちゃん",
+                "欲しいな～"
+            ],
+            "Idle": [
+                "放置ですか？"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "点火パッチ": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "ファイアウォール": {
+                    "BaseWeight": 2
+                },
+                "オーバーヒート": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
+            }
+        }
+    },
+    "MerlinModern02": {
+        "Name": "マーリン",
+        "Name2": "電脳トリックスター",
+        "FullName": "マーリン - 電脳トリックスター",
+        "Family": "MerlinModern",
+        "Profile": "社長のパソコンを猫だらけにした。全社員の端末に謎の占いアプリを入れた。自販機を一日だけ全部当たりにした――社内には、マーリンの仕業とされる怪事件が山ほどある。しかし本人に尋ねても、「さあ～、誰でしょうね？」と笑うだけだった。",
+        "AscendedId": "MerlinModern03",
+        "Profile_Ascended": "ランスロットと出かける日は、マーリンにしては珍しく仕事用の端末を家に置いていく。本人は「たまにはデジタルデトックス」と笑うけれど、本当は画面を見るより、隣でころころ表情を変える友人を眺めている方が面白いらしい。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "杖",
+        "forFilter_Element": "Fire",
+        "Element": "火",
+        "Cost": 34,
+        "Atk_Base": 1388,
+        "Hp_Base": 7480,
+        "Speed": 605,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "攻撃力&HPアップ（火）",
+            "SkillDescription": "火属性の味方の攻撃力を10%増加、最大HPを7%増加させる。"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "点火パッチ",
+                "SkillDescription": "敵1体を選択。対象の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「燃焼(蒼炎)」(100TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルを使用後、「ファイアウォール」のロックが解除される。\nこのスキルは使用後ロックされ、このキャラが場を離れるか、「オーバーヒート」を使用するまで解除されない。\n\n-燃焼(蒼炎)状態のキャラは、ターン経過で通常の燃焼状態の4倍のダメージを受ける。燃焼(蒼炎)状態は燃焼状態によって上書きされず、またクリア系の効果で解除されない。燃焼(蒼炎)状態のキャラにダメージを与えたキャラ、および燃焼(蒼炎)状態のキャラからダメージを受けたキャラは通常の燃焼状態になる。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "ファイアウォール",
+                "SkillDescription": "場にいる味方全員に状態変化「燃焼」および「バーンシールド」を付与する。対象の既存の状態変化は上書きされる。\n\n場にいる燃焼(蒼炎)状態の敵全員を30TUの間麻痺させる。この効果はボスに対しては発動しない。場にいる燃焼(蒼炎)状態でない敵全員に状態変化「燃焼」および「怯え」を付与する。対象の既存の状態変化、および「アンガー」系、「怯え」系の効果は上書きされる。\n\nこのスキルを使用後、「オーバーヒート」のロックが解除される。\nこのスキルは場に出た時にロックされ、使用するたびに再度ロックされる。ロックは、このキャラが「点火パッチ」を使用すると解除される。\n\n-バーンシールドを持つキャラは、自身が燃焼状態のとき、次に付与された状態変化（燃焼状態を除く）に燃焼状態が上書きされるのを一度だけ無効化する。\n-怯え状態のキャラは次のターンの攻撃力が0.75倍され、その後怯え状態は解除される。他の効果によって攻撃力が増加している場合、怯えによる効果は減少することがある。\n-麻痺しているキャラにターンが回った時、そのターンは眠り状態の時のようにスキップされる。麻痺は状態変化ではなく、クリア系の効果で解除できない。そのキャラを麻痺させたキャラが戦闘不能になった時、麻痺は解除される。",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "オーバーヒート",
+                "SkillDescription": "敵1体に400%ダメージ。この攻撃のダメージ量は、場にいる燃焼状態のキャラ（敵味方問わず）1体につき150%ずつ増加する（最大600%増加）。\n\nこの攻撃のダメージで対象が戦闘不能にならなかった場合、使用者以外の場にいるランダムな味方2体のTUを50TU減少させる。\n\nこのスキルを使用後、「点火パッチ」のロックが解除される。\nこのスキルは場に出た時にロックされ、使用するたびに再度ロックされる。ロックは、このキャラが「ファイアウォール」を使用すると解除される。",
+                "TU": 30,
+                "Spirit": "+3"
+            },
+            {
+                "SkillCodename": "SpecialAttackAMerlinModern",
+                "SkillTitle": "シャットダウン",
+                "SkillDescription": "敵1体に1100%ダメージ。\n\nこの攻撃のダメージで対象が戦闘不能にならなかった場合、場にいる味方全員のTUを50TU減少させる。\n\n場に燃焼(蒼炎)状態の敵が2体以上いる時のみ使用可能。このスキルは使用後、50TUの間ロックされる。",
+                "TU": 40,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "電脳トリックスター",
+                "SkillDescription": "・このキャラは場に出た時、自身に状態変化「燃焼(20倍回復)」(100TU持続)を付与する。既存の状態変化は上書きされる。\n\n・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・このキャラは、燃焼によるダメージで戦闘不能にならない。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラは、自身が燃焼状態の時、敵（ボスを除く）による、ダメージを伴わず対象を戦闘不能にする効果で戦闘不能にならない。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-与えたダメージと同量分、自身のHPが回復する。\n-対象のダメージ減少効果を無視する。\n-対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n・このキャラは、燃焼(蒼炎)状態の敵にターンが回るたびに、そのターンの終了後、20%の確率で自身のTUを0にする。この効果が発動する確率はこのキャラの覚醒数が1上がるごとに20%上昇し、4覚醒だと100%になる。この効果が10TU以内に3回発動した場合、その後この効果は50TUの間ロックされる。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。\n\n-燃焼(20倍回復)状態のキャラは、ターンが経過するたびに、燃焼(回復)状態の20倍の回復量でHPが回復する。燃焼(20倍回復)状態はクリア系の効果で解除されず、また燃焼状態、毒状態、眠り状態によって上書きされない。燃焼(20倍回復)状態のキャラにダメージを与えたキャラ、および燃焼(20倍回復)状態のキャラからダメージを受けたキャラは通常の燃焼状態になる。燃焼(20倍回復)状態がTUの経過によって解除された場合、そのキャラは300TUの間、状態変化「燃焼(回復)」になる。"
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "アストラルハッカー",
+                "SkillDescription": "・このキャラは、スタンの効果を受けない。\n\n・麻痺していない状態でこのキャラにターンが回った時、そのターンが終わるまで、このキャラは麻痺されない。\n\n・このキャラが敵の攻撃で受けるダメージは50%減少する。\n\n・このキャラにターンが回るたびに、燃焼状態の味方全員のHPをそれぞれの最大値の25%分回復する。\n\n・このキャラが燃焼状態の敵に攻撃を当てた時、麻痺状態かつ燃焼状態であるランダムな味方1体の（敵のスキルの効果で付与された）麻痺を全て解除する。\n\n・このキャラは、自身が敵の攻撃でダメージを受け、そのターンの後まで生き残った時、以下の効果が発動する。\n-場に燃焼(蒼炎)状態の敵がいなければ、ランダムな敵1体の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「燃焼(蒼炎)」(100TU持続)を付与する。対象の既存の状態変化は上書きされる。\n-その攻撃が雷属性でない敵によるものだった場合、自身の（敵のスキルの効果で付与された）麻痺を全て解除する。この効果では「タイムストップ」の効果による麻痺は解除できない。\n\n・このキャラは、自身にターンが回った時、そのターンの終了後に自身がパワーチャージ状態であれば、味方全員のHPを最大まで回復し、「アンガー」を付与する。その後、パワーチャージは解除される。対象の既存の「怯え」系及び「アンガー」系の効果は上書きされる。そのターンの終了後に自身がパワーチャージ状態でなければ、自身にパワーチャージを付与する。\n\n-アンガー状態のキャラは次の自分のターンの攻撃力が1.5倍され、その後アンガー状態は解除される。\n-パワーチャージは特定のスキルの使用条件や効果の発動条件などに影響する。パワーチャージは重複せず、場から離れると解除される。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "攻撃力アップLv3",
+                "SkillDescription": "攻撃力300増加。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "最大HPアップLv3",
+                "SkillDescription": "最大HP1200増加。"
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "水耐性Lv3",
+                "SkillDescription": "水属性のキャラの攻撃で受けるダメージ量を10%減少。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "免許皆伝:剣",
+                "SkillDescription": "剣も得意武器として扱うことができる。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "剣"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "どーも、天才プログラマーのマーリンです♪\nハッキング？　人聞きが悪いなあ。\nセキュリティの穴を教えてるだけ。\n\nまあ、悪い子にはお返しもするけどね♡\n困った時はマーリンちゃんにお任せあれ！"
+            ],
+            "Login": [
+                "おっ、ログインしましたね"
+            ],
+            "Tap": [
+                "うちのサーバーは",
+                "AIマーリンちゃん",
+                "欲しいな～"
+            ],
+            "Idle": [
+                "放置ですか？"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "点火パッチ": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "ファイアウォール": {
+                    "BaseWeight": 2
+                },
+                "オーバーヒート": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                },
+                "シャットダウン": {
+                    "BaseWeight": 5,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "今は遠きキャメロット",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻撃力+2%"
+            }
+        }
     }
 }

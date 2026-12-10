@@ -15329,6 +15329,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
             }
         }
     },
@@ -15727,6 +15738,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
             }
         }
     },
@@ -19260,6 +19282,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
             }
         }
     },
@@ -19680,6 +19713,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
             }
         }
     },
@@ -54550,6 +54594,17 @@
                     "FloatingMage01"
                 ],
                 "RelationshipBuff": "ATQ+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
             }
         }
     },
@@ -54811,6 +54866,17 @@
                     "RibbonStudent01",
                     "RedHairKnight01",
                     "FloatingMage01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
                 ],
                 "RelationshipBuff": "ATQ+2%"
             }
@@ -148734,7 +148800,7 @@
         "Hp_Base": 4640,
         "Speed": 809,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "Me faire gronder au travail ne me dérange\npas du tout ! En fait, j'ado... Euh... Peu importe !",
         "LeaderSkill": {
             "SkillCodename": "AttackUpFireD",
@@ -148903,6 +148969,19 @@
                         "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
                     }
                 }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
             }
         }
     },
@@ -149134,6 +149213,413 @@
                 }
             }
         },
-        "ExtraEvoInitialCount": 1
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
+            }
+        }
+    },
+    "MerlinModern01": {
+        "Name": "Merlin",
+        "Name2": "Farceuse du Cyberespace",
+        "FullName": "Merlin - Farceuse du Cyberespace",
+        "Family": "MerlinModern",
+        "Profile": "Pour Merlin, le codage est plus comme un jeu que comme du travail. En une seule pause déjeuner, elle pourrait être capable de non seulement corriger un bug bloquant tout le monde, mais d'ajouter aussi une ou deux nouvelles fonctionnalités tout en faisant cela. À chaque fois que ceux autour d'elle réagissent avec émerveillement, elle sourit simplement, confuse, et dit : « Oh, allons, n'importe qui peut faire ça. »",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Bâton",
+        "forFilter_Element": "Fire",
+        "Element": "Feu",
+        "Cost": 28,
+        "Atk_Base": 1145,
+        "Hp_Base": 5485,
+        "Speed": 605,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "Tu as appelé une vraie génie, tu sais !\nJe suppose que qui se ressemble s'assemble ♪",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "Feu ATT & PV+",
+            "SkillDescription": "Les alliés Feu voient leur Attaque augmenter de 10% et leurs PV Max de 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "Allume-feu",
+                "SkillDescription": "Cible 1 ennemi. Les effets de statuts de Brûlure de cet ennemi seront retirés, puis il gagnera la Brûlure Torride pendant 100TU. Cette compétence déverrouille Protocole Firewall lorsqu'elle est utilisée et se verrouille après son utilisation jusqu'à ce que le lanceur utilise Protocole Feu d'Enfer ou quitte le champ de bataille.\n\nLa Brûlure Torride inflige 4 fois plus de dégâts que la Brûlure normale. La Brûlure Torride remplacera les autres effets de statut, ne peut être remplacée par les effets de statut de Brûlure, et ne peut être Purifiée. Toute unité infligeant des dégâts à une unité avec Brûlure Torride ou subissant des dégâts provenant d'une unité avec Brûlure Torride gagnera l'effet de statut de Brûlure.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "Protocole Firewall",
+                "SkillDescription": "Brûle tous les alliés du champ de bataille et leur donne un Bouclier Brûlure.\n\nLes Compétences Actives de chaque ennemi du champ de bataille possédant l'effet de statut de Brûlure Torride seront désactivées pendant 30TU. Tous les autres ennemis gagneront l'effet de statut de Brûlure et seront Affaiblis. L'Attaque des unités Affaiblies est réduite de 25% jusqu'à la fin de leurs prochains tours. L'effet d'Affaiblissement peut être réduit si l'Attaque des unités affectées est augmentée par d'autres effets et peut être remplacé par les effets d'Enragé.\n\nCette compétence est verrouillée jusqu'à ce qu'Allume-feu soit utilisé, et elle déverrouille Protocole Feu d'Enfer lors de son utilisation. Cette compétence se verrouille à nouveau après chaque utilisation ou si le lanceur quitte le champ de bataille.\n\nLa Brûlure remplacera tout autre effet de statut sur ces unités. Les Boucliers Brûlure empêchent l'application du prochain effet de statut autre que la Brûlure qu'une unité gagnerait tout en étant Brûlée. Lorsque les Compétences Actives d'une unité sont désactivées et qu'elle prend son tour, elle perdra ce tour comme si elle était endormie. Cet effet ne peut affecter les unités boss, ne peut être purifié et prendra fin si l'utilisateur est vaincu.",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "Protocole Feu d'Enfer",
+                "SkillDescription": "400% de dégâts à 1 ennemi, et 150% de plus par le nombre d'unités brûlées sur le champ de bataille (maximum de 1000% de dégâts totaux si 4 unités voire davantage du champ de bataille sont brûlées).\n\nSi ces dégâts ne vainquent pas la cible, les TU actuels de 2 autres alliés aléatoires du champ de bataille seront réduits de 50TU.\n\nCette compétence est verrouillée jusqu'à ce que Protocole Firewall soit utilisé, et déverrouille Allume-feu lors de son utilisation. Cette compétence se verrouille à nouveau après chaque utilisation ou si le lanceur quitte le champ de bataille.",
+                "TU": 30,
+                "Spirit": "+3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "Cyber-Farceuse",
+                "SkillDescription": "Cette unité entre en bataille avec la Méga Brûlure Soin pendant 100TU.\n\nCette unité survit avec 1PV au lieu d'être vaincue par une attaque ou un effet de statut ennemi si elle possède plus de 1PV.\n\nCette unité ne peut être vaincue par les dégâts provenant des effets de statut de Brûlure, et ne peut être renvoyée vers les renforts depuis le champ de bataille. Cette unité ne peut être immédiatement vaincue sans dégâts par un ennemi non-boss si elle est Brûlée.\n\nLes attaques de cette unité la soignent d'une valeur de 100% des dégâts totaux infligés, ignorent les effets de réduction de dégâts ennemis, et tout effet d'ennemis non-boss qui empêcherait les cibles d'être vaincues.\n\nÀ chaque fois qu'un ennemi ayant la Brûlure Torride prend son tour, cette unité bénéficie d'une chance de 20% par Éveil (jusqu'à 100% de chance si cette unité possède 4 Éveils) que ses TU soient réduits à 0 après la fin du tour. Cette réduction de TU ne peut être déclenchée à nouveau pendant 50TU si elle est déclenchée 3 fois durant 10TU. Cette réduction de TU peut être déclenchée avant ou après d'autres effets ajustant l'ordre des tours.\n\nUne unité avec Méga Brûlure Soin sera soignée après chaque tour, 20 fois plus rapidement qu'avec Brûlure Soin. Ceci remplacera les autres effets de statut y compris la Brûlure Soin, et ne peut être remplacé par les effets de statut de Brûlure, Poison ou Sommeil, et ne peut être Purifié. Toute unité qui inflige des dégâts à une unité avec Méga Brûlure Soin ou en subit des dégâts sera également brûlée. Une unité avec Méga Brûlure Soin gagnera l'effet de statut de Brûlure Soin pendant 300TU lorsque Méga Brûlure Soin s'expirera."
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "Tunneling Arcane",
+                "SkillDescription": "Cette unité n'est pas affectée par les effets d'Étourdissement. À chaque fois que cette unité prend son tour et si ses Compétences Actives ne sont pas désactivées, les Compétences Actives de cette unité ne peuvent être désactivées jusqu'à la fin de son tour.\n\nCette unité bénéficie d'une réduction de 50% des dégâts provenant des attaques. À chaque fois que cette unité prend son tour, tous les alliés brûlés seront soignés de 25% de leurs PV max.\n\nLorsque cette unité touche un ennemi brûlé avec une attaque, tout effet ennemi désactivant actuellement les Compétences Actives d'un allié brûlé aléatoire prendra fin.\n\nÀ chaque fois que cette unité subit des dégâts provenant d'une attaque et survit jusqu'à la fin du tour :\n- Tout effet de statut de Brûlure d'un ennemi aléatoire lui sera retiré, puis il gagnera l'effet de statut de Brûlure Torride pendant 100TU si aucun ennemi ne possède la Brûlure Torride.\n- Tout effet ennemi désactivant actuellement les Compétences Actives de cette unité prendra fin si cette attaque provient d'un ennemi de type non-Tempête. Ceci n'arrêtera pas les effets d'Arrêt de Temps.\n\nAprès la fin de chacun des tours de cette unité et si elle possède une Charge de Force, elle consommera cette Charge de Force pour soigner tous les alliés de 100% de leurs PV max et les Enrager. Si elle ne possède pas de Charge de Force, elle en gagnera une. Ceci remplacera les effets d'autres compétences d'Enragé sur ces unités. L'Attaque des unités Enragées est augmentée de 150% jusqu'à la fin de leur prochain tour. Certaines compétences peuvent consommer des Charges de Force pour activer ou accroître leurs effets. Les Charges de Force ne peuvent être empilées et seront retirées d'une unité qui quitte le champ de bataille."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attaque + LV3",
+                "SkillDescription": "Ajoute 300 à l'Attaque de cette unité."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "PV+ LV3",
+                "SkillDescription": "Ajoute 1200 au maximum PV de cette unité."
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "Résist. Eau LV3",
+                "SkillDescription": "10% de dégâts en moins des attaques des unités de type Eau."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "Maîtrise Épée",
+                "SkillDescription": "Peut utiliser les talents d'arme des Épées en plus de leur type d'arme préféré."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Épée"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Saluuuut, c'est moi, votre sympathique programmeuse génie de quartier, Merlin ♪\nQuoi ? Une hackeuse ? Moi ? Oh, s'il vous plaît, on croirait que je suis une criminelle ! Je ne fais que montrer aux gens où sont les failles dans leurs systèmes de sécurité.\nBien sûr, lorsqu'il s'agît de mauvaises personnes, ce n'est pas tout ce que je fais\nSi tu rencontres un jour des ennuis, appelle simplement ton amie Merlin !"
+            ],
+            "Login": [
+                "Oh, je vois que tu t'es connecté. Très bien. Vérifions tous les systèmes et mettons-les en marche !"
+            ],
+            "Tap": [
+                "Nos serveurs sont mes adorables bébés. Si une racaille ne fait même que les toucher... Cette personne va passer un mauvais moment. Un très mauvais moment.",
+                "Cette Merlin IA n'est-elle pas tellement mignonne? J'ai réussi à lui donner des réactions très naturelles. Je comprends totalement la raison pour laquelle Lancelot aime tant la piquer du doigt.",
+                "Je veux vraiment, vraiment, vraiment le tout dernier ordinateur quantique... Je me demande si je pourrais convaincre Arthur de m'en acheter un ? Ça coûterait autant que le budget public d'un petit pays... Mais hé, ça serait un investissement pour notre futur ♪ Je suis sûre que ça porterait ses fruits ! ... Éventuellement."
+            ],
+            "Idle": [
+                "Hmm ? Hé, m'as-tu oubliée ?\nBon, alors je suppose que ça ne te dérangerait pas que j'emprunte ton appareil pendant un moment... Ne t'en fais pas, je ne ferai rien de mauvais... Probablement. Héhéhéhé, voyons-voir combien de privilèges je vais réussir à débloquer ♪"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "Allume-feu": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "Protocole Firewall": {
+                    "BaseWeight": 2
+                },
+                "Protocole Feu d'Enfer": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
+            }
+        }
+    },
+    "MerlinModern02": {
+        "Name": "Merlin",
+        "Name2": "Farceuse du Cyberespace",
+        "FullName": "Merlin - Farceuse du Cyberespace",
+        "Family": "MerlinModern",
+        "Profile": "Elle remplit entièrement l'ordinateur du président de la compagnie d'images de chats. Elle installa une mystérieuse appli de divination sur les appareils de tous les employés. Elle trafiqua même les distributeurs automatiques pour qu'ils donnent des boissons gratuites pendant une journée entière. La compagnie ne manque pas d'incidents bizarres attribués à Merlin, mais à chaque fois que quiconque l'interroge à ce propos, elle ne fait que sourire et dit : « Hmm... Je me demande qui donc aurait pu faire quelque chose de pareil ? »",
+        "AscendedId": "MerlinModern03",
+        "Profile_Ascended": "À chaque fois que Merlin s'en va avec Lancelot, elle laisse son appareil de travail chez elle; quelque chose de très rare pour elle. Elle prend la chose avec humour et dit : « Je dois regarder autre chose qu'un écran; Au moins de temps en temps. » Mais en vérité, il semblerait juste qu'elle aime regarder l'amie expressive à ses côtés plutôt que de regarder un écran.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Bâton",
+        "forFilter_Element": "Fire",
+        "Element": "Feu",
+        "Cost": 34,
+        "Atk_Base": 1388,
+        "Hp_Base": 7480,
+        "Speed": 605,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "Feu ATT & PV+",
+            "SkillDescription": "Les alliés Feu voient leur Attaque augmenter de 10% et leurs PV Max de 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "Allume-feu",
+                "SkillDescription": "Cible 1 ennemi. Les effets de statuts de Brûlure de cet ennemi seront retirés, puis il gagnera la Brûlure Torride pendant 100TU. Cette compétence déverrouille Protocole Firewall lorsqu'elle est utilisée et se verrouille après son utilisation jusqu'à ce que le lanceur utilise Protocole Feu d'Enfer ou quitte le champ de bataille.\n\nLa Brûlure Torride inflige 4 fois plus de dégâts que la Brûlure normale. La Brûlure Torride remplacera les autres effets de statut, ne peut être remplacée par les effets de statut de Brûlure, et ne peut être Purifiée. Toute unité infligeant des dégâts à une unité avec Brûlure Torride ou subissant des dégâts provenant d'une unité avec Brûlure Torride gagnera l'effet de statut de Brûlure.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "Protocole Firewall",
+                "SkillDescription": "Brûle tous les alliés du champ de bataille et leur donne un Bouclier Brûlure.\n\nLes Compétences Actives de chaque ennemi du champ de bataille possédant l'effet de statut de Brûlure Torride seront désactivées pendant 30TU. Tous les autres ennemis gagneront l'effet de statut de Brûlure et seront Affaiblis. L'Attaque des unités Affaiblies est réduite de 25% jusqu'à la fin de leurs prochains tours. L'effet d'Affaiblissement peut être réduit si l'Attaque des unités affectées est augmentée par d'autres effets et peut être remplacé par les effets d'Enragé.\n\nCette compétence est verrouillée jusqu'à ce qu'Allume-feu soit utilisé, et elle déverrouille Protocole Feu d'Enfer lors de son utilisation. Cette compétence se verrouille à nouveau après chaque utilisation ou si le lanceur quitte le champ de bataille.\n\nLa Brûlure remplacera tout autre effet de statut sur ces unités. Les Boucliers Brûlure empêchent l'application du prochain effet de statut autre que la Brûlure qu'une unité gagnerait tout en étant Brûlée. Lorsque les Compétences Actives d'une unité sont désactivées et qu'elle prend son tour, elle perdra ce tour comme si elle était endormie. Cet effet ne peut affecter les unités boss, ne peut être purifié et prendra fin si l'utilisateur est vaincu.",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "Protocole Feu d'Enfer",
+                "SkillDescription": "400% de dégâts à 1 ennemi, et 150% de plus par le nombre d'unités brûlées sur le champ de bataille (maximum de 1000% de dégâts totaux si 4 unités voire davantage du champ de bataille sont brûlées).\n\nSi ces dégâts ne vainquent pas la cible, les TU actuels de 2 autres alliés aléatoires du champ de bataille seront réduits de 50TU.\n\nCette compétence est verrouillée jusqu'à ce que Protocole Firewall soit utilisé, et déverrouille Allume-feu lors de son utilisation. Cette compétence se verrouille à nouveau après chaque utilisation ou si le lanceur quitte le champ de bataille.",
+                "TU": 30,
+                "Spirit": "+3"
+            },
+            {
+                "SkillCodename": "SpecialAttackAMerlinModern",
+                "SkillTitle": "Oblivion Arcane",
+                "SkillDescription": "1100% de dégâts à 1 ennemi.\n\nSi ces dégâts ne vainquent pas la cible, les TU actuels de tous les alliés du champ de bataille seront réduits de 50TU.\n\nUtilisable seulement si 2+ ennemis du champ de bataille possèdent l'effet de statut de Brûlure Torride. Cette compétence se verrouille pendant 50TU après son utilisation.",
+                "TU": 40,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "Cyber-Farceuse",
+                "SkillDescription": "Cette unité entre en bataille avec la Méga Brûlure Soin pendant 100TU.\n\nCette unité survit avec 1PV au lieu d'être vaincue par une attaque ou un effet de statut ennemi si elle possède plus de 1PV.\n\nCette unité ne peut être vaincue par les dégâts provenant des effets de statut de Brûlure, et ne peut être renvoyée vers les renforts depuis le champ de bataille. Cette unité ne peut être immédiatement vaincue sans dégâts par un ennemi non-boss si elle est Brûlée.\n\nLes attaques de cette unité la soignent d'une valeur de 100% des dégâts totaux infligés, ignorent les effets de réduction de dégâts ennemis, et tout effet d'ennemis non-boss qui empêcherait les cibles d'être vaincues.\n\nÀ chaque fois qu'un ennemi ayant la Brûlure Torride prend son tour, cette unité bénéficie d'une chance de 20% par Éveil (jusqu'à 100% de chance si cette unité possède 4 Éveils) que ses TU soient réduits à 0 après la fin du tour. Cette réduction de TU ne peut être déclenchée à nouveau pendant 50TU si elle est déclenchée 3 fois durant 10TU. Cette réduction de TU peut être déclenchée avant ou après d'autres effets ajustant l'ordre des tours.\n\nUne unité avec Méga Brûlure Soin sera soignée après chaque tour, 20 fois plus rapidement qu'avec Brûlure Soin. Ceci remplacera les autres effets de statut y compris la Brûlure Soin, et ne peut être remplacé par les effets de statut de Brûlure, Poison ou Sommeil, et ne peut être Purifié. Toute unité qui inflige des dégâts à une unité avec Méga Brûlure Soin ou en subit des dégâts sera également brûlée. Une unité avec Méga Brûlure Soin gagnera l'effet de statut de Brûlure Soin pendant 300TU lorsque Méga Brûlure Soin s'expirera."
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "Tunneling Arcane",
+                "SkillDescription": "Cette unité n'est pas affectée par les effets d'Étourdissement. À chaque fois que cette unité prend son tour et si ses Compétences Actives ne sont pas désactivées, les Compétences Actives de cette unité ne peuvent être désactivées jusqu'à la fin de son tour.\n\nCette unité bénéficie d'une réduction de 50% des dégâts provenant des attaques. À chaque fois que cette unité prend son tour, tous les alliés brûlés seront soignés de 25% de leurs PV max.\n\nLorsque cette unité touche un ennemi brûlé avec une attaque, tout effet ennemi désactivant actuellement les Compétences Actives d'un allié brûlé aléatoire prendra fin.\n\nÀ chaque fois que cette unité subit des dégâts provenant d'une attaque et survit jusqu'à la fin du tour :\n- Tout effet de statut de Brûlure d'un ennemi aléatoire lui sera retiré, puis il gagnera l'effet de statut de Brûlure Torride pendant 100TU si aucun ennemi ne possède la Brûlure Torride.\n- Tout effet ennemi désactivant actuellement les Compétences Actives de cette unité prendra fin si cette attaque provient d'un ennemi de type non-Tempête. Ceci n'arrêtera pas les effets d'Arrêt de Temps.\n\nAprès la fin de chacun des tours de cette unité et si elle possède une Charge de Force, elle consommera cette Charge de Force pour soigner tous les alliés de 100% de leurs PV max et les Enrager. Si elle ne possède pas de Charge de Force, elle en gagnera une. Ceci remplacera les effets d'autres compétences d'Enragé sur ces unités. L'Attaque des unités Enragées est augmentée de 150% jusqu'à la fin de leur prochain tour. Certaines compétences peuvent consommer des Charges de Force pour activer ou accroître leurs effets. Les Charges de Force ne peuvent être empilées et seront retirées d'une unité qui quitte le champ de bataille."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attaque + LV3",
+                "SkillDescription": "Ajoute 300 à l'Attaque de cette unité."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "PV+ LV3",
+                "SkillDescription": "Ajoute 1200 au maximum PV de cette unité."
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "Résist. Eau LV3",
+                "SkillDescription": "10% de dégâts en moins des attaques des unités de type Eau."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "Maîtrise Épée",
+                "SkillDescription": "Peut utiliser les talents d'arme des Épées en plus de leur type d'arme préféré."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Épée"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Saluuuut, c'est moi, votre sympathique programmeuse génie de quartier, Merlin ♪\nQuoi ? Une hackeuse ? Moi ? Oh, s'il vous plaît, on croirait que je suis une criminelle ! Je ne fais que montrer aux gens où sont les failles dans leurs systèmes de sécurité.\nBien sûr, lorsqu'il s'agît de mauvaises personnes, ce n'est pas tout ce que je fais\nSi tu rencontres un jour des ennuis, appelle simplement ton amie Merlin !"
+            ],
+            "Login": [
+                "Oh, je vois que tu t'es connecté. Très bien. Vérifions tous les systèmes et mettons-les en marche !"
+            ],
+            "Tap": [
+                "Nos serveurs sont mes adorables bébés. Si une racaille ne fait même que les toucher... Cette personne va passer un mauvais moment. Un très mauvais moment.",
+                "Cette Merlin IA n'est-elle pas tellement mignonne? J'ai réussi à lui donner des réactions très naturelles. Je comprends totalement la raison pour laquelle Lancelot aime tant la piquer du doigt.",
+                "Je veux vraiment, vraiment, vraiment le tout dernier ordinateur quantique... Je me demande si je pourrais convaincre Arthur de m'en acheter un ? Ça coûterait autant que le budget public d'un petit pays... Mais hé, ça serait un investissement pour notre futur ♪ Je suis sûre que ça porterait ses fruits ! ... Éventuellement."
+            ],
+            "Idle": [
+                "Hmm ? Hé, m'as-tu oubliée ?\nBon, alors je suppose que ça ne te dérangerait pas que j'emprunte ton appareil pendant un moment... Ne t'en fais pas, je ne ferai rien de mauvais... Probablement. Héhéhéhé, voyons-voir combien de privilèges je vais réussir à débloquer ♪"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "Allume-feu": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "Protocole Firewall": {
+                    "BaseWeight": 2
+                },
+                "Protocole Feu d'Enfer": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                },
+                "Oblivion Arcane": {
+                    "BaseWeight": 5,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Loin de Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATQ+2%"
+            }
+        }
     }
 }

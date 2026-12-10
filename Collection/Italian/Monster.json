@@ -15329,6 +15329,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
             }
         }
     },
@@ -15727,6 +15738,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
             }
         }
     },
@@ -19260,6 +19282,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
             }
         }
     },
@@ -19680,6 +19713,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
             }
         }
     },
@@ -54550,6 +54594,17 @@
                     "FloatingMage01"
                 ],
                 "RelationshipBuff": "ATT+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
             }
         }
     },
@@ -54811,6 +54866,17 @@
                     "RibbonStudent01",
                     "RedHairKnight01",
                     "FloatingMage01"
+                ],
+                "RelationshipBuff": "ATT+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
                 ],
                 "RelationshipBuff": "ATT+2%"
             }
@@ -148734,7 +148800,7 @@
         "Hp_Base": 4640,
         "Speed": 809,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "Essere sgridata al lavoro non mi dà fastidio!\nAnzi, io ado... ehm... Lascia stare!",
         "LeaderSkill": {
             "SkillCodename": "AttackUpFireD",
@@ -148903,6 +148969,19 @@
                         "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
                     }
                 }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
             }
         }
     },
@@ -149134,6 +149213,413 @@
                 }
             }
         },
-        "ExtraEvoInitialCount": 1
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
+            }
+        }
+    },
+    "MerlinModern01": {
+        "Name": "Merlino",
+        "Name2": "Diavoletta del Cyberspazio",
+        "FullName": "Merlino - Diavoletta del Cyberspazio",
+        "Family": "MerlinModern",
+        "Profile": "Per Merlino, programmare è più un gioco che un lavoro. In una sola pausa pranzo può non solo risolvere un bug che aveva mandato in crisi il resto dell'ufficio, ma aggiungere anche una o due funzioni nuove già che c'è. Quando chi le sta intorno reagisce con stupore, lei sorride perplessa e dice semplicemente: \"Ma dai, lo saprebbe fare chiunque.\"",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Bastone",
+        "forFilter_Element": "Fire",
+        "Element": "Fuoco",
+        "Cost": 28,
+        "Atk_Base": 1145,
+        "Hp_Base": 5485,
+        "Speed": 605,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "Hai chiamato un vero genio, sai!\nE tra geni ci si riconosce ♪",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "ATT+ HP+ (Fuoco)",
+            "SkillDescription": "Nelle unità alleate di tipo Fuoco l'attacco aumenta del 10% e gli HP massimi del 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "Accendifuoco",
+                "SkillDescription": "Colpisce 1 nemico. Rimuove Ustione dal bersaglio e gli infligge Ustione Rovente per 100TU. Questa abilità sblocca Protocollo Firewall dopo l'uso ed è bloccata dopo l'uso finché l'unità non usa Protocollo di Fuoco o abbandona il campo.\n\nUstione Rovente infligge 4 volte il danno della normale Ustione. Ustione Rovente sostituisce altri effetti di stato, non può essere sostituita da Ustione e non può essere purificata. Tutte le unità che attaccano o sono attaccate da un'unità con Ustione Rovente ottengono l'effetto di stato Ustione.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "Protocollo Firewall",
+                "SkillDescription": "Ustiona tutti gli alleati in campo e fornisce loro Scudo Ustione.\n\nDisattiva le abilità attive di ogni nemico con Ustione Rovente in campo per 30TU. Ustiona e indebolisce tutti gli altri nemici. L'attacco delle unità indebolite è ridotto allo 0,75x fino alla fine del loro turno successivo. Debolezza risulta meno efficace se l'unità colpita ha l'attacco aumentato da altri effetti e può essere sostituito da effetti di Provocazione.\n\nQuesta abilità è bloccata finché non viene sbloccata da Accendifuoco e sblocca Protocollo di Fuoco dopo l'uso. Dopo l'utilizzo o se l'unità abbandona il campo, l'abilità torna bloccata.\n\nUstione sostituisce altri effetti di stato. Scudo Ustione impedisce un'applicazione di un effetto di stato non di tipo Ustione sull'unità ustionata. Quando un'unità con le abilità disattivate ottiene il turno, perde il turno come se fosse addormentata. L'effetto non ha effetto sulle unità boss, non può essere purificato e termina se l'unità viene sconfitta.",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "Protocollo di Fuoco",
+                "SkillDescription": "400% di danno a 1 nemico, più il 150% di danno per ogni unità ustionata in campo (fino al 1000% di danno totale se ci sono 4 o più unità ustionate in campo).\n\nSe il danno non sconfigge il bersaglio, altri due alleati casuali in campo riducono i TU attuali di 50TU.\n\nQuesta abilità è bloccata finché non viene sbloccata da Protocollo Firewall e sblocca Accendifuoco dopo l'uso. Dopo l'utilizzo o se l'unità abbandona il campo, l'abilità torna bloccata.",
+                "TU": 30,
+                "Spirit": "+3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "Cybergiullare",
+                "SkillDescription": "L'unità entra in battaglia con Mega Ustione Curativa per 100TU.\n\nSe questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere sconfitta subendo danno dall'effetto di stato Ustione e non può essere mandata tra i rinforzi dal campo. Se è ustionata, l'unità non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n\nGli attacchi dell'unità curano l'unità del 100% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nOgni volta che un nemico con Ustione Rovente ottiene il turno, alla fine del turno, l'unità ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di azzerare i TU. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU.\n\nUn'unità con Mega Ustione Curativa si cura a ogni turno di 20 volte le cure della normale Ustione Curativa. Sostituisce altri effetti di stato, tra cui Ustione Curativa, e non può essere sostituito da Ustione, Veleno o Sonno, né può essere purificato. Tutte le unità che attaccano o sono attaccate da un'unità con Mega Ustione Curativa ottengono l'effetto di stato Ustione. Un'unità con Mega Ustione Curativa ottiene Ustione Curativa per 300TU al termine di Mega Ustione Curativa."
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "Canale Arcano",
+                "SkillDescription": "L'unità è immune a Stordimento. Ogni volta che l'unità ottiene il turno, se le abilità attive dell'unità non sono disattivate, l'unità non può farsi disattivare le abilità attive fino alla fine del suo turno.\n\nL'unità ha una riduzione danni del 50% dagli attacchi ricevuti. Ogni volta che l'unità ottiene il turno, tutti gli alleati ustionati recuperano il 25% degli HP massimi.\n\nQuando l'unità colpisce un nemico ustionato con un attacco, un alleato ustionato casuale con le abilità attive disattivate mette fine agli effetti nemici che stanno disattivando le sue abilità attive.\n\nOgni volta che subisce danno da un attacco e sopravvive fino alla fine del turno:\n- Se non ci sono nemici con Ustione Rovente, rimuove Ustione da un nemico casuale e gli infligge Ustione Rovente per 100TU.\n- Se l'aggressore è un nemico di tipo non Vento, l'unità mette fine agli effetti nemici che stanno disattivando le sue abilità attive. Non può mettere fine agli effetti di Tempo Immobile.\n\nAlla fine di ogni turno dell'unità, se ha una Carica di Potere, l'unità consuma la Carica di Potere per curare tutti gli alleati per il 100% degli HP massimi e fornire loro Provocazione. Se l'unità ha una Carica di Potere. Sostituisce altri effetti di Provocazione delle unità. Le unità provocate hanno l'attacco aumentato a 1,5x fino alla fine del loro turno successivo. Le Cariche di Potere possono essere consumate per attivare o potenziare certe abilità. Le Cariche di Potere non si accumulano e vengono rimosse quando l'unità abbandona il campo."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attacco+ Lv3",
+                "SkillDescription": "Aumenta di 300 l'Attacco di questa unità."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Lv3",
+                "SkillDescription": "Aumenta di 1200 gli HP di questa unità."
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "Resist. Acqua Lv3",
+                "SkillDescription": "10% di danno in meno dagli attacchi delle unità di tipo Acqua."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "Maestria Spada",
+                "SkillDescription": "Può usare le abilità delle Spade oltre a quelle del suo tipo di arma."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Spada"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Ciaooo, sono io, la tua simpatica programmatrice geniale di quartiere, Merlino ♪\nCosa? Un'hacker? Io? Ma dai, mi fai sembrare una criminale! Mi limito a mostrare alla gente dove sono i buchi nella sicurezza.\nNaturalmente, con i cattivi faccio anche altro\nSe mai ti troverai nei guai, chiama la tua amica Merlino!"
+            ],
+            "Login": [
+                "Oh, hai fatto l'accesso. Bene, controlliamo tutti i sistemi e iniziamo!"
+            ],
+            "Tap": [
+                "I server sono i miei adorabili bimbi. Se un disgraziato osa sfiorarli anche solo con un dito... passerà un brutto quarto d'ora. Un pessimo quarto d'ora.",
+                "Non è carinissima questa Merlino IA? Le ho dato reazioni molto naturali. Capisco perché Lancillotto ama punzecchiarla.",
+                "Voglio tanto, tanto, tanto il computer quantistico di ultimo modello... Chissà se posso convincere Artù a comprarmelo? Costerebbe quanto il bilancio di una piccola nazione... Ma ehi, è un investimento nel nostro futuro ♪ Ne varrà la pena, ne sono sicura!\n...prima o poi."
+            ],
+            "Idle": [
+                "Mmm? Ehi, ti sei dimenticato di me?\nBeh, allora non ti dispiacerà se prendo in prestito il tuo dispositivo per un po'... Non preoccuparti, non farò nulla di male... forse. Eheheheh, vediamo quanti privilegi riesco a sbloccare ♪"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "Accendifuoco": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "Protocollo Firewall": {
+                    "BaseWeight": 2
+                },
+                "Protocollo di Fuoco": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
+            }
+        }
+    },
+    "MerlinModern02": {
+        "Name": "Merlino",
+        "Name2": "Diavoletta del Cyberspazio",
+        "FullName": "Merlino - Diavoletta del Cyberspazio",
+        "Family": "MerlinModern",
+        "Profile": "Ha riempito fino all'orlo il computer del presidente dell'azienda di immagini di gatti. Ha installato un'enigmatica app di cartomanzia sui dispositivi di ogni dipendente. Ha persino manomesso tutti i distributori automatici per dare bevande gratis per un'intera giornata. In azienda non mancano episodi bizzarri attribuiti a Merlino, ma ogni volta che qualcuno glielo chiede, lei si limita a sogghignare e dire: \"Mmm... Chissà chi potrebbe mai aver fatto una cosa del genere?\"",
+        "AscendedId": "MerlinModern03",
+        "Profile_Ascended": "Quando Merlino esce con Lancillotto, lascia a casa il dispositivo di lavoro, cosa molto insolita per lei. Liquida la cosa ridendo con un \"ogni tanto bisogna staccare gli occhi dallo schermo\", ma in realtà sembra semplicemente preferire guardare la sua amica così espressiva che uno schermo.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Bastone",
+        "forFilter_Element": "Fire",
+        "Element": "Fuoco",
+        "Cost": 34,
+        "Atk_Base": 1388,
+        "Hp_Base": 7480,
+        "Speed": 605,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "ATT+ HP+ (Fuoco)",
+            "SkillDescription": "Nelle unità alleate di tipo Fuoco l'attacco aumenta del 10% e gli HP massimi del 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "Accendifuoco",
+                "SkillDescription": "Colpisce 1 nemico. Rimuove Ustione dal bersaglio e gli infligge Ustione Rovente per 100TU. Questa abilità sblocca Protocollo Firewall dopo l'uso ed è bloccata dopo l'uso finché l'unità non usa Protocollo di Fuoco o abbandona il campo.\n\nUstione Rovente infligge 4 volte il danno della normale Ustione. Ustione Rovente sostituisce altri effetti di stato, non può essere sostituita da Ustione e non può essere purificata. Tutte le unità che attaccano o sono attaccate da un'unità con Ustione Rovente ottengono l'effetto di stato Ustione.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "Protocollo Firewall",
+                "SkillDescription": "Ustiona tutti gli alleati in campo e fornisce loro Scudo Ustione.\n\nDisattiva le abilità attive di ogni nemico con Ustione Rovente in campo per 30TU. Ustiona e indebolisce tutti gli altri nemici. L'attacco delle unità indebolite è ridotto allo 0,75x fino alla fine del loro turno successivo. Debolezza risulta meno efficace se l'unità colpita ha l'attacco aumentato da altri effetti e può essere sostituito da effetti di Provocazione.\n\nQuesta abilità è bloccata finché non viene sbloccata da Accendifuoco e sblocca Protocollo di Fuoco dopo l'uso. Dopo l'utilizzo o se l'unità abbandona il campo, l'abilità torna bloccata.\n\nUstione sostituisce altri effetti di stato. Scudo Ustione impedisce un'applicazione di un effetto di stato non di tipo Ustione sull'unità ustionata. Quando un'unità con le abilità disattivate ottiene il turno, perde il turno come se fosse addormentata. L'effetto non ha effetto sulle unità boss, non può essere purificato e termina se l'unità viene sconfitta.",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "Protocollo di Fuoco",
+                "SkillDescription": "400% di danno a 1 nemico, più il 150% di danno per ogni unità ustionata in campo (fino al 1000% di danno totale se ci sono 4 o più unità ustionate in campo).\n\nSe il danno non sconfigge il bersaglio, altri due alleati casuali in campo riducono i TU attuali di 50TU.\n\nQuesta abilità è bloccata finché non viene sbloccata da Protocollo Firewall e sblocca Accendifuoco dopo l'uso. Dopo l'utilizzo o se l'unità abbandona il campo, l'abilità torna bloccata.",
+                "TU": 30,
+                "Spirit": "+3"
+            },
+            {
+                "SkillCodename": "SpecialAttackAMerlinModern",
+                "SkillTitle": "Oblio Arcano",
+                "SkillDescription": "1100% di danno a 1 nemico.\n\nSe il danno non sconfigge il bersaglio, tutti gli alleati in campo riducono i TU attuali di 50TU.\n\nUtilizzabile se ci sono almeno 2 nemici in campo con Ustione Rovente. Questa abilità è bloccata per 50TU dopo l'uso.",
+                "TU": 40,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "Cybergiullare",
+                "SkillDescription": "L'unità entra in battaglia con Mega Ustione Curativa per 100TU.\n\nSe questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere sconfitta subendo danno dall'effetto di stato Ustione e non può essere mandata tra i rinforzi dal campo. Se è ustionata, l'unità non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n\nGli attacchi dell'unità curano l'unità del 100% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nOgni volta che un nemico con Ustione Rovente ottiene il turno, alla fine del turno, l'unità ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di azzerare i TU. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU.\n\nUn'unità con Mega Ustione Curativa si cura a ogni turno di 20 volte le cure della normale Ustione Curativa. Sostituisce altri effetti di stato, tra cui Ustione Curativa, e non può essere sostituito da Ustione, Veleno o Sonno, né può essere purificato. Tutte le unità che attaccano o sono attaccate da un'unità con Mega Ustione Curativa ottengono l'effetto di stato Ustione. Un'unità con Mega Ustione Curativa ottiene Ustione Curativa per 300TU al termine di Mega Ustione Curativa."
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "Canale Arcano",
+                "SkillDescription": "L'unità è immune a Stordimento. Ogni volta che l'unità ottiene il turno, se le abilità attive dell'unità non sono disattivate, l'unità non può farsi disattivare le abilità attive fino alla fine del suo turno.\n\nL'unità ha una riduzione danni del 50% dagli attacchi ricevuti. Ogni volta che l'unità ottiene il turno, tutti gli alleati ustionati recuperano il 25% degli HP massimi.\n\nQuando l'unità colpisce un nemico ustionato con un attacco, un alleato ustionato casuale con le abilità attive disattivate mette fine agli effetti nemici che stanno disattivando le sue abilità attive.\n\nOgni volta che subisce danno da un attacco e sopravvive fino alla fine del turno:\n- Se non ci sono nemici con Ustione Rovente, rimuove Ustione da un nemico casuale e gli infligge Ustione Rovente per 100TU.\n- Se l'aggressore è un nemico di tipo non Vento, l'unità mette fine agli effetti nemici che stanno disattivando le sue abilità attive. Non può mettere fine agli effetti di Tempo Immobile.\n\nAlla fine di ogni turno dell'unità, se ha una Carica di Potere, l'unità consuma la Carica di Potere per curare tutti gli alleati per il 100% degli HP massimi e fornire loro Provocazione. Se l'unità ha una Carica di Potere. Sostituisce altri effetti di Provocazione delle unità. Le unità provocate hanno l'attacco aumentato a 1,5x fino alla fine del loro turno successivo. Le Cariche di Potere possono essere consumate per attivare o potenziare certe abilità. Le Cariche di Potere non si accumulano e vengono rimosse quando l'unità abbandona il campo."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attacco+ Lv3",
+                "SkillDescription": "Aumenta di 300 l'Attacco di questa unità."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Lv3",
+                "SkillDescription": "Aumenta di 1200 gli HP di questa unità."
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "Resist. Acqua Lv3",
+                "SkillDescription": "10% di danno in meno dagli attacchi delle unità di tipo Acqua."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "Maestria Spada",
+                "SkillDescription": "Può usare le abilità delle Spade oltre a quelle del suo tipo di arma."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Spada"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Ciaooo, sono io, la tua simpatica programmatrice geniale di quartiere, Merlino ♪\nCosa? Un'hacker? Io? Ma dai, mi fai sembrare una criminale! Mi limito a mostrare alla gente dove sono i buchi nella sicurezza.\nNaturalmente, con i cattivi faccio anche altro\nSe mai ti troverai nei guai, chiama la tua amica Merlino!"
+            ],
+            "Login": [
+                "Oh, hai fatto l'accesso. Bene, controlliamo tutti i sistemi e iniziamo!"
+            ],
+            "Tap": [
+                "I server sono i miei adorabili bimbi. Se un disgraziato osa sfiorarli anche solo con un dito... passerà un brutto quarto d'ora. Un pessimo quarto d'ora.",
+                "Non è carinissima questa Merlino IA? Le ho dato reazioni molto naturali. Capisco perché Lancillotto ama punzecchiarla.",
+                "Voglio tanto, tanto, tanto il computer quantistico di ultimo modello... Chissà se posso convincere Artù a comprarmelo? Costerebbe quanto il bilancio di una piccola nazione... Ma ehi, è un investimento nel nostro futuro ♪ Ne varrà la pena, ne sono sicura!\n...prima o poi."
+            ],
+            "Idle": [
+                "Mmm? Ehi, ti sei dimenticato di me?\nBeh, allora non ti dispiacerà se prendo in prestito il tuo dispositivo per un po'... Non preoccuparti, non farò nulla di male... forse. Eheheheh, vediamo quanti privilegi riesco a sbloccare ♪"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "Accendifuoco": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "Protocollo Firewall": {
+                    "BaseWeight": 2
+                },
+                "Protocollo di Fuoco": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                },
+                "Oblio Arcano": {
+                    "BaseWeight": 5,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Lontananza da Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATT+2%"
+            }
+        }
     }
 }

@@ -15329,6 +15329,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "生命值+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
             }
         }
     },
@@ -15727,6 +15738,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "生命值+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
             }
         }
     },
@@ -19260,6 +19282,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "生命值+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
             }
         }
     },
@@ -19680,6 +19713,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "生命值+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
             }
         }
     },
@@ -54550,6 +54594,17 @@
                     "FloatingMage01"
                 ],
                 "RelationshipBuff": "攻击力+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
             }
         }
     },
@@ -54811,6 +54866,17 @@
                     "RibbonStudent01",
                     "RedHairKnight01",
                     "FloatingMage01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
                 ],
                 "RelationshipBuff": "攻击力+2%"
             }
@@ -148734,7 +148800,7 @@
         "Hp_Base": 4640,
         "Speed": 809,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "就算被骂，我也不会气馁！\n倒不如说……不，没什么！",
         "LeaderSkill": {
             "SkillCodename": "AttackUpFireD",
@@ -148903,6 +148969,19 @@
                         "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
                     }
                 }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
             }
         }
     },
@@ -149134,6 +149213,413 @@
                 }
             }
         },
-        "ExtraEvoInitialCount": 1
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
+            }
+        }
+    },
+    "MerlinModern01": {
+        "Name": "梅林",
+        "Name2": "网络诡术师",
+        "FullName": "梅林 - 网络诡术师",
+        "Family": "MerlinModern",
+        "Profile": "对梅林而言，编程与其说是工作，不如说是一种娱乐。无人能够解决的程序故障，她仅凭午休时间就能修复，有时甚至还会顺手添加几个新功能。每当周围的人惊叹不已时，她总会一脸不解地笑着说道：“这种程度不是很普通吗？”",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "法杖",
+        "forFilter_Element": "Fire",
+        "Element": "火",
+        "Cost": 28,
+        "Atk_Base": 1145,
+        "Hp_Base": 5485,
+        "Speed": 605,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "居然知道请本天才出马，\n你还挺有眼光的嘛♪",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "火属性强化",
+            "SkillDescription": "所有火属性队友的攻击力增加10%且最大生命值增加7%"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "点火补丁",
+                "SkillDescription": "移除1个敌方单位的任何燃烧状态并使其陷入持续100TU的燃烧（苍炎）状态。使用后解锁“防火墙”技能。每次使用后必须先用“过热”技能或离场后才能再次使用。\n燃烧（苍炎）所造成的伤害是燃烧的4倍，会覆盖对象身上的其他状态效果，且不会被燃烧效果覆盖或被“净化”类的技能清除。一个单位在给予或受到一个处于燃烧（苍炎）状态的单位伤害后会陷入燃烧状态。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "防火墙",
+                "SkillDescription": "场上所有己方单位获得燃烧状态与燃烧护盾效果；封锁敌方场上所有处于燃烧（苍炎）状态的单位主动技能30TU，所有其他敌方单位陷入燃烧状态且其攻击力降低为0.75倍直到其下个回合结束。此效果会覆盖先前的“狂热”或“虚弱”效果。虚弱的效果可能会因其他提升攻击力的效果而减弱。\n此技能需通过“点火补丁”的效果解锁后才可使用一次，且每次使用后解锁“过热”技能。在离场或使用一次后需要再度满足发动条件才能第二次发动。\n燃烧将覆盖身上的其他状态效果。燃烧护盾效果将防止此后一次该单位的燃烧状态被其他状态效果覆盖。当一个单位在主动技能被封锁期间获得回合时会失去该回合（类似睡眠状态）。此封锁效果无法对BOSS类单位生效，无法被净化，在此单位被击败后失效。",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "过热",
+                "SkillDescription": "对1个敌人造成400%的伤害，场上每有1个处于燃烧状态的单位，造成的伤害增加150%，至多上升为1000%。若此次攻击未能击败目标，己方场上其他随机2个单位减少50TU。\n此技能需通过“防火墙”的效果解锁后才可使用一次，且每次使用后解锁“点火补丁”技能。在离场或使用一次后需要再度满足发动条件才能第二次发动。",
+                "TU": 30,
+                "Spirit": "+3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "网络诡术师",
+                "SkillDescription": "此单位进场时获得持续100TU的燃烧（治愈）状态。若受到超过自己剩余生命值的伤害，会以1点生命值幸存，仅当受到该伤害前的生命值大于1时才会生效。此单位不会因燃烧状态造成的伤害被击败。此单位无法从场上回到援军队伍。此单位处于燃烧状态时无法被非BOSS单位以无伤害的方式立即击败。此单位回复所造成伤害100%的生命值。此单位的攻击无视目标的减伤效果与非BOSS单位防止目标被击败的效果或被动技能。\n每当一个处于燃烧（苍炎）状态的敌方单位获得回合并在该回合结束时仍存活时，此单位有20％概率TU归零立即获得下一个回合。此单位每觉醒一次，此效果触发概率增加20%。若此效果在10TU内触发了3次，则在接下来的50TU内此效果无法再次触发。一些影响TU的技能效果可能会改变此TU减少效果发动的时机。\n处于燃烧（治愈）状态的单位在每个回合结束时以20倍于燃烧造成伤害的量回复生命值。此效果将覆盖身上的其他状态效果且燃烧（治愈）状态能覆盖燃烧（回复）状态而不会被其他燃烧、中毒或睡眠状态所覆盖。一个单位在给予或受到一个处于燃烧（治愈）状态的单位伤害后会陷入燃烧状态。燃烧（治愈）状态无法被净化。当燃烧（治愈）持续时间结束时此单位获得持续300TU的燃烧（回复）状态。"
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "星界黑客",
+                "SkillDescription": "此单位不会被眩晕。此单位的回合开始时，若其主动技能没有被封锁，则直到该回合结束此单位的主动技能不会被封锁。此单位受到敌方攻击的伤害减少50%。每当此单位回合开始时，己方场上所有处于燃烧状态的单位回复最大生命值的25%。每当此单位通过攻击对处于燃烧状态的敌方单位造成伤害，终止敌方效果对随机1个主动技能被封锁且处于燃烧状态的己方单位主动技能的封锁。\n如果此单位受到一次攻击伤害并在当前回合结束之后仍然存活，若敌方场上没有处于燃烧（苍炎）状态的单位，则随机移除1个敌方单位的任何燃烧状态并使其陷入持续100TU的燃烧（苍炎）状态；且若该伤害由非雷属性敌方单位造成，则终止敌方效果对此单位主动技能的封锁。此效果无法终止时间停止效果。\n每当此单位的回合结束时，若此单位没有蓄能则获得蓄能；若此单位有蓄能，则消耗蓄能回复场上所有己方单位最大生命值的100%并使其攻击力增加为1.5倍直到其下个回合结束。此效果会覆盖先前的“狂热”类效果。蓄能可用于触发或加强特定技能。蓄能无法叠加且单位离场时其蓄能将被移除。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "提升攻击力Lv3",
+                "SkillDescription": "此单位的攻击力增加300。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "提升生命值Lv3",
+                "SkillDescription": "此单位的最大生命值增加1200。"
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "水系耐性Lv3",
+                "SkillDescription": "若此单位受到水属性的敌人攻击，所受到的伤害会减少10%。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "单手剑大师",
+                "SkillDescription": "若此单位装备单手剑类型武器，武器技能会启用。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "单手剑"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "嗨～我是天才程序员梅林♪\n黑客入侵？别说得那么难听嘛。\n我只是在帮他们指出安全漏洞而已。\n\n不过嘛，遇到坏孩子，我也会稍微回敬一下哦\n遇到麻烦就尽管交给梅林酱吧！"
+            ],
+            "Login": [
+                "哦，你上线啦～今天也让系统活力满满地运转起来吧！"
+            ],
+            "Tap": [
+                "我们的服务器可是个小可爱哦。要是有坏孩子敢对它出手？\n当然要温柔地回敬一下啦。就双倍奉还吧♡",
+                "AI梅林酱，很可爱吧？连反应都很自然哦～\n难怪兰斯洛特总想戳戳她呢。",
+                "好想要最新款的量子计算机啊～亚瑟会不会买给我呢？\n国家预算级别的价格？没事没事，就当是对未来的投资嘛♪"
+            ],
+            "Idle": [
+                "嗯？挂机了吗？那就借你的终端用一下喽～\n放心啦，我什么都不会做的。……大概吧。嘿嘿嘿，让我看看能取得多少权限呢～♪"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "点火补丁": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "防火墙": {
+                    "BaseWeight": 2
+                },
+                "过热": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
+            }
+        }
+    },
+    "MerlinModern02": {
+        "Name": "梅林",
+        "Name2": "网络诡术师",
+        "FullName": "梅林 - 网络诡术师",
+        "Family": "MerlinModern",
+        "Profile": "让社长的电脑里到处都是猫咪，给全体员工的终端装上神秘的占卜应用，让自动售货机一整天次次中奖——公司内被认为是梅林所为的离奇事件数不胜数。然而，即便当面询问她，她也只会笑着回答：“谁知道呢～究竟是谁干的呀？”",
+        "AscendedId": "MerlinModern03",
+        "Profile_Ascended": "与兰斯洛特一同出门的日子，梅林总会难得地将工作用的终端留在家中。她笑称：“偶尔也要来一次数字排毒嘛。”但实际上，比起盯着屏幕，欣赏身旁好友那变化多端的表情，似乎更能让她感到有趣。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "法杖",
+        "forFilter_Element": "Fire",
+        "Element": "火",
+        "Cost": 34,
+        "Atk_Base": 1388,
+        "Hp_Base": 7480,
+        "Speed": 605,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "火属性强化",
+            "SkillDescription": "所有火属性队友的攻击力增加10%且最大生命值增加7%"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "点火补丁",
+                "SkillDescription": "移除1个敌方单位的任何燃烧状态并使其陷入持续100TU的燃烧（苍炎）状态。使用后解锁“防火墙”技能。每次使用后必须先用“过热”技能或离场后才能再次使用。\n燃烧（苍炎）所造成的伤害是燃烧的4倍，会覆盖对象身上的其他状态效果，且不会被燃烧效果覆盖或被“净化”类的技能清除。一个单位在给予或受到一个处于燃烧（苍炎）状态的单位伤害后会陷入燃烧状态。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "防火墙",
+                "SkillDescription": "场上所有己方单位获得燃烧状态与燃烧护盾效果；封锁敌方场上所有处于燃烧（苍炎）状态的单位主动技能30TU，所有其他敌方单位陷入燃烧状态且其攻击力降低为0.75倍直到其下个回合结束。此效果会覆盖先前的“狂热”或“虚弱”效果。虚弱的效果可能会因其他提升攻击力的效果而减弱。\n此技能需通过“点火补丁”的效果解锁后才可使用一次，且每次使用后解锁“过热”技能。在离场或使用一次后需要再度满足发动条件才能第二次发动。\n燃烧将覆盖身上的其他状态效果。燃烧护盾效果将防止此后一次该单位的燃烧状态被其他状态效果覆盖。当一个单位在主动技能被封锁期间获得回合时会失去该回合（类似睡眠状态）。此封锁效果无法对BOSS类单位生效，无法被净化，在此单位被击败后失效。",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "过热",
+                "SkillDescription": "对1个敌人造成400%的伤害，场上每有1个处于燃烧状态的单位，造成的伤害增加150%，至多上升为1000%。若此次攻击未能击败目标，己方场上其他随机2个单位减少50TU。\n此技能需通过“防火墙”的效果解锁后才可使用一次，且每次使用后解锁“点火补丁”技能。在离场或使用一次后需要再度满足发动条件才能第二次发动。",
+                "TU": 30,
+                "Spirit": "+3"
+            },
+            {
+                "SkillCodename": "SpecialAttackAMerlinModern",
+                "SkillTitle": "系统关机",
+                "SkillDescription": "对1个敌人造成1100%的伤害。若此次攻击未能击败目标，己方场上所有单位减少50TU。仅当敌方场上至少2个单位处于燃烧（苍炎）状态时可以使用。此技能使用后必须等50TU后才能再次使用。",
+                "TU": 40,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "网络诡术师",
+                "SkillDescription": "此单位进场时获得持续100TU的燃烧（治愈）状态。若受到超过自己剩余生命值的伤害，会以1点生命值幸存，仅当受到该伤害前的生命值大于1时才会生效。此单位不会因燃烧状态造成的伤害被击败。此单位无法从场上回到援军队伍。此单位处于燃烧状态时无法被非BOSS单位以无伤害的方式立即击败。此单位回复所造成伤害100%的生命值。此单位的攻击无视目标的减伤效果与非BOSS单位防止目标被击败的效果或被动技能。\n每当一个处于燃烧（苍炎）状态的敌方单位获得回合并在该回合结束时仍存活时，此单位有20％概率TU归零立即获得下一个回合。此单位每觉醒一次，此效果触发概率增加20%。若此效果在10TU内触发了3次，则在接下来的50TU内此效果无法再次触发。一些影响TU的技能效果可能会改变此TU减少效果发动的时机。\n处于燃烧（治愈）状态的单位在每个回合结束时以20倍于燃烧造成伤害的量回复生命值。此效果将覆盖身上的其他状态效果且燃烧（治愈）状态能覆盖燃烧（回复）状态而不会被其他燃烧、中毒或睡眠状态所覆盖。一个单位在给予或受到一个处于燃烧（治愈）状态的单位伤害后会陷入燃烧状态。燃烧（治愈）状态无法被净化。当燃烧（治愈）持续时间结束时此单位获得持续300TU的燃烧（回复）状态。"
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "星界黑客",
+                "SkillDescription": "此单位不会被眩晕。此单位的回合开始时，若其主动技能没有被封锁，则直到该回合结束此单位的主动技能不会被封锁。此单位受到敌方攻击的伤害减少50%。每当此单位回合开始时，己方场上所有处于燃烧状态的单位回复最大生命值的25%。每当此单位通过攻击对处于燃烧状态的敌方单位造成伤害，终止敌方效果对随机1个主动技能被封锁且处于燃烧状态的己方单位主动技能的封锁。\n如果此单位受到一次攻击伤害并在当前回合结束之后仍然存活，若敌方场上没有处于燃烧（苍炎）状态的单位，则随机移除1个敌方单位的任何燃烧状态并使其陷入持续100TU的燃烧（苍炎）状态；且若该伤害由非雷属性敌方单位造成，则终止敌方效果对此单位主动技能的封锁。此效果无法终止时间停止效果。\n每当此单位的回合结束时，若此单位没有蓄能则获得蓄能；若此单位有蓄能，则消耗蓄能回复场上所有己方单位最大生命值的100%并使其攻击力增加为1.5倍直到其下个回合结束。此效果会覆盖先前的“狂热”类效果。蓄能可用于触发或加强特定技能。蓄能无法叠加且单位离场时其蓄能将被移除。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "提升攻击力Lv3",
+                "SkillDescription": "此单位的攻击力增加300。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "提升生命值Lv3",
+                "SkillDescription": "此单位的最大生命值增加1200。"
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "水系耐性Lv3",
+                "SkillDescription": "若此单位受到水属性的敌人攻击，所受到的伤害会减少10%。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "单手剑大师",
+                "SkillDescription": "若此单位装备单手剑类型武器，武器技能会启用。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "单手剑"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "嗨～我是天才程序员梅林♪\n黑客入侵？别说得那么难听嘛。\n我只是在帮他们指出安全漏洞而已。\n\n不过嘛，遇到坏孩子，我也会稍微回敬一下哦\n遇到麻烦就尽管交给梅林酱吧！"
+            ],
+            "Login": [
+                "哦，你上线啦～今天也让系统活力满满地运转起来吧！"
+            ],
+            "Tap": [
+                "我们的服务器可是个小可爱哦。要是有坏孩子敢对它出手？\n当然要温柔地回敬一下啦。就双倍奉还吧♡",
+                "AI梅林酱，很可爱吧？连反应都很自然哦～\n难怪兰斯洛特总想戳戳她呢。",
+                "好想要最新款的量子计算机啊～亚瑟会不会买给我呢？\n国家预算级别的价格？没事没事，就当是对未来的投资嘛♪"
+            ],
+            "Idle": [
+                "嗯？挂机了吗？那就借你的终端用一下喽～\n放心啦，我什么都不会做的。……大概吧。嘿嘿嘿，让我看看能取得多少权限呢～♪"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "点火补丁": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "防火墙": {
+                    "BaseWeight": 2
+                },
+                "过热": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                },
+                "系统关机": {
+                    "BaseWeight": 5,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "遥远的卡美洛",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "攻击力+2%"
+            }
+        }
     }
 }

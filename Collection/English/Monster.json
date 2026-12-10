@@ -15329,6 +15329,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
             }
         }
     },
@@ -15727,6 +15738,17 @@
                     "ElfBattleMage01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
             }
         }
     },
@@ -19260,6 +19282,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
             }
         }
     },
@@ -19680,6 +19713,17 @@
                     "PinkHairWitch01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
             }
         }
     },
@@ -54550,6 +54594,17 @@
                     "FloatingMage01"
                 ],
                 "RelationshipBuff": "ATK+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
             }
         }
     },
@@ -54811,6 +54866,17 @@
                     "RibbonStudent01",
                     "RedHairKnight01",
                     "FloatingMage01"
+                ],
+                "RelationshipBuff": "ATK+2%"
+            },
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
                 ],
                 "RelationshipBuff": "ATK+2%"
             }
@@ -148734,7 +148800,7 @@
         "Hp_Base": 4640,
         "Speed": 809,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "Getting scolded at the job doesn't bother me at all!\nIf anything, I lov...uh...never mind!",
         "LeaderSkill": {
             "SkillCodename": "AttackUpFireD",
@@ -148903,6 +148969,19 @@
                         "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
                     }
                 }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
             }
         }
     },
@@ -149134,6 +149213,413 @@
                 }
             }
         },
-        "ExtraEvoInitialCount": 1
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
+            }
+        }
+    },
+    "MerlinModern01": {
+        "Name": "Merlin",
+        "Name2": "Cyberspace Trickster",
+        "FullName": "Merlin - Cyberspace Trickster",
+        "Family": "MerlinModern",
+        "Profile": "To Merlin, programming feels more like play than work. In a single lunch break, she might not only fix a bug that had everyone else stumped, but add a brand new feature or two while working on it. Whenever those around her react in amazement, she simply smiles in confusion and says, \"Oh come on, anyone can do this.\"",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Staff",
+        "forFilter_Element": "Fire",
+        "Element": "Fire",
+        "Cost": 28,
+        "Atk_Base": 1145,
+        "Hp_Base": 5485,
+        "Speed": 605,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "You've called upon a real genius, you know!\nI guess it takes one to know one ♪",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "Fire ATK & HP Up",
+            "SkillDescription": "Allied Fire element units have their Attack increased by 10% and max HP increased by 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "Firestarter",
+                "SkillDescription": "Targets 1 enemy. That enemy will have any Burn status effects removed, then be granted Searing Burn for 100TU. This skill unlocks Firewall Protocol upon use, and becomes locked after use until the user uses Firestorm Protocol or leaves the battlefield.\n\nSearing Burn deals 4 times the damage of normal Burn. Searing Burn will overwrite other status effects, cannot be overwritten by Burn status effects, and cannot be Purified. Any unit that deals damage to or is dealt damage by a unit with Searing Burn will gain the Burn status effect.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "Firewall Protocol",
+                "SkillDescription": "Burns all allies on the battlefield, and grants them a Burn Shield.\n\nEach enemy on the battlefield with the Searing Burn status effect will have their Active Skills disabled for 30TU. All other enemies will be granted the Burn status effect, and be Weakened. Weakened units have their Attack reduced to 0.75x until the end of their next turn. The effect of Weakening may be diminished if the affected unit's Attack is increased by other effects and it can be overwritten by Enrage effects.\n\nThis skill is locked until it becomes unlocked by Firestarter, and unlocks Firestorm Protocol upon use. This skill is locked again after each use or if the user leaves the battlefield.\n\nBurn will overwrite other status effects on those units. Burn Shields prevent the next non-burn status effect a unit would gain while Burning from applying. When a unit's Active Skills are disabled and they get the turn, they will lose the turn as if they were sleeping. This effect cannot affect boss units, cannot be purified, and will end if the user is defeated.",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "Firestorm Protocol",
+                "SkillDescription": "400% damage to 1 enemy, plus 150% for each burning unit on the battlefield (max of 1000% total damage if 4 or more units on the battlefield are burning).\n\nIf this damage does not defeat the target, two other random allies on the battlefield have their current TU reduced by 50TU.\n\nThis skill is locked until it becomes unlocked by Firewall Protocol, and unlocks Firestarter upon use. This skill is locked again after each use or if the user leaves the battlefield.",
+                "TU": 30,
+                "Spirit": "+3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "Cyberspace Trickster",
+                "SkillDescription": "This unit enters battle with Mega Healing Burn for 100TU.\n\nIf this unit would be defeated by an enemy attack or a status effect while having more than 1 HP, it instead survives with 1 HP.\n\nThis unit cannot be defeated by damage from Burn status effects, and cannot be sent to the reinforcements from the battlefield. If this unit is burning, this unit cannot be immediately defeated without damage by a non-boss enemy.\n\nThis unit's attacks heal this unit for 100% of total damage dealt, ignore damage reduction effects, and any effects of non-boss enemies that would prevent targets from being defeated.\n\nWhenever a Searing Burned enemy gets the turn, after the end of the turn, this unit has a 20% chance, plus 20% per Awakening (up to 100% chance if this unit has 4 Awakenings) to have its TU reduced to 0. If this TU reduction is triggered 3 times within 10TU, it cannot trigger again for 50TU. This TU reduction may trigger before or after other effects that adjust the turn order.\n\nA unit with Mega Healing Burn will heal after each turn at 20 times the rate as Healing Burn. This will overwrite other status effects including Healing Burn on the user, cannot be overwritten by Burn, Poison or Sleep status effects, and cannot be Purified. Any unit that deals damage to or is dealt damage by a unit with Mega Healing Burn will gain the Burn status effect. A unit with Mega Healing Burn will be granted Healing Burn for 300TU when Mega Healing Burn expires."
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "Arcane Tunneling",
+                "SkillDescription": "This unit is not affected by stun effects. Whenever this unit gets the turn, if this unit's Active Skills are not disabled, this unit can't have its Active Skills disabled until the end of its turn.\n\nThis unit has 50% damage reduction from attacks. Each time this unit gets the turn, all burning allies will heal for 25% of their max HP.\n\nWhen this unit hits a burning enemy with an attack, a random burning ally that has their Active Skills disabled will have any enemy effects that are currently disabling their Active Skills end.\n\nEach time this unit takes damage from an attack and survives until after the end of the turn:\n- if no enemy has Searing Burn, a random enemy will have any Burn status effects removed, then be granted the Searing Burn status effect for 100TU.\n- if that attack was from a non-Storm enemy, this unit will have any enemy effects that are currently disabling their Active Skills end. This cannot end Time Stop effects.\n\nAfter the end of each of this unit's turns, if this unit has a Power Charge, this unit will consume the Power Charge to heal all allies for 100% of max HP and Enrage them. Otherwise, this unit will gain a Power Charge. This will overwrite the effects of other Enrage skills on those units. Enraged units have their Attack increased to 1.5x until the end of their next turn. Power Charges can be consumed by certain skills to activate or enhance their effects. Power Charges cannot stack and will be removed when this unit leaves the battlefield."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attack Up Lv3",
+                "SkillDescription": "Adds 300 to this unit's Attack."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP Up Lv3",
+                "SkillDescription": "Adds 1200 to this unit's max HP."
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "Water Resist Lv3",
+                "SkillDescription": "10% less damage from attacks by Water units."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "Sword Mastery",
+                "SkillDescription": "Can use weapon skills of Swords in addition to their original preferred weapon type."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Sword"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Hiiii, it's me, your friendly neighborhood genius programmer, Merlin ♪\nWhat? A hacker? Me? Oh please, that makes me sound like a criminal! I'm just showing folks where the holes in their security are.\nOf course, when it comes to bad folks, that's not all I do\nIf you ever run into any trouble, just give your pal Merlin a call!"
+            ],
+            "Login": [
+                "Oh, I see you've logged in. Alright, let's get all systems checked and running!"
+            ],
+            "Tap": [
+                "Our servers are my adorable babies. If some punk lays even a single finger on them... That person is going to have a bad time. A very bad time.",
+                "Isn't this AI Merlin so cute? I managed to give her very natural reactions. I totally get why Lancelot loves to poke her.",
+                "I really, really, really want the latest quantum computer... I wonder if I can get Arthur to buy one for me? It would cost as much as the national budget of a small country...but hey, it would be investing in our future ♪ I'm sure it'll pay off! ...Eventually."
+            ],
+            "Idle": [
+                "Hmm? Hey, have you forgotten about me?\nWell, then I guess you wouldn't mind if I borrowed your device for a while... Don't worry, I won't do anything bad...probably. Hehehehe, let's see how many priviledges I can unlock ♪"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "Firestarter": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "Firewall Protocol": {
+                    "BaseWeight": 2
+                },
+                "Firestorm Protocol": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
+            }
+        }
+    },
+    "MerlinModern02": {
+        "Name": "Merlin",
+        "Name2": "Cyberspace Trickster",
+        "FullName": "Merlin - Cyberspace Trickster",
+        "Family": "MerlinModern",
+        "Profile": "She filled the company president's computer to the brim with images of cats. She installed a mysterious fortune-telling app on every employee's device. She even rigged all the vending machines to give out free drinks for an entire day. The company has no shortage of bizarre incidents attributed to Merlin, but whenever anyone asks her about them, she merely grins and says, \"Hmm... I wonder who in the world could've done something like that?\"",
+        "AscendedId": "MerlinModern03",
+        "Profile_Ascended": "Whenever Merlin goes out with Lancelot, she leaves her work device at home, which is very unusual for her. She laughs it off as \"got to get my eyes off a screen at least occasionally,\" but in truth, she just seems to enjoy watching her expressive friend by her side more than looking at a screen.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Staff",
+        "forFilter_Element": "Fire",
+        "Element": "Fire",
+        "Cost": 34,
+        "Atk_Base": 1388,
+        "Hp_Base": 7480,
+        "Speed": 605,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Fire",
+            "SkillTitle": "Fire ATK & HP Up",
+            "SkillDescription": "Allied Fire element units have their Attack increased by 10% and max HP increased by 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "EnemyBuffAMerlinModern",
+                "SkillTitle": "Firestarter",
+                "SkillDescription": "Targets 1 enemy. That enemy will have any Burn status effects removed, then be granted Searing Burn for 100TU. This skill unlocks Firewall Protocol upon use, and becomes locked after use until the user uses Firestorm Protocol or leaves the battlefield.\n\nSearing Burn deals 4 times the damage of normal Burn. Searing Burn will overwrite other status effects, cannot be overwritten by Burn status effects, and cannot be Purified. Any unit that deals damage to or is dealt damage by a unit with Searing Burn will gain the Burn status effect.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "AllBuffAMerlinModern",
+                "SkillTitle": "Firewall Protocol",
+                "SkillDescription": "Burns all allies on the battlefield, and grants them a Burn Shield.\n\nEach enemy on the battlefield with the Searing Burn status effect will have their Active Skills disabled for 30TU. All other enemies will be granted the Burn status effect, and be Weakened. Weakened units have their Attack reduced to 0.75x until the end of their next turn. The effect of Weakening may be diminished if the affected unit's Attack is increased by other effects and it can be overwritten by Enrage effects.\n\nThis skill is locked until it becomes unlocked by Firestarter, and unlocks Firestorm Protocol upon use. This skill is locked again after each use or if the user leaves the battlefield.\n\nBurn will overwrite other status effects on those units. Burn Shields prevent the next non-burn status effect a unit would gain while Burning from applying. When a unit's Active Skills are disabled and they get the turn, they will lose the turn as if they were sleeping. This effect cannot affect boss units, cannot be purified, and will end if the user is defeated.",
+                "TU": 20,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SingleAttackAMerlinModern",
+                "SkillTitle": "Firestorm Protocol",
+                "SkillDescription": "400% damage to 1 enemy, plus 150% for each burning unit on the battlefield (max of 1000% total damage if 4 or more units on the battlefield are burning).\n\nIf this damage does not defeat the target, two other random allies on the battlefield have their current TU reduced by 50TU.\n\nThis skill is locked until it becomes unlocked by Firewall Protocol, and unlocks Firestarter upon use. This skill is locked again after each use or if the user leaves the battlefield.",
+                "TU": 30,
+                "Spirit": "+3"
+            },
+            {
+                "SkillCodename": "SpecialAttackAMerlinModern",
+                "SkillTitle": "Arcane Oblivion",
+                "SkillDescription": "1100% damage to 1 enemy.\n\nIf this damage does not defeat the target, all allies on the battlefield have their current TU reduced by 50TU.\n\nUsable if 2+ enemies on the battlefield have the Searing Burn status effect. This skill is locked for 50TU after use.",
+                "TU": 40,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "ImAWizardPassiveAMerlinModern",
+                "SkillTitle": "Cyberspace Trickster",
+                "SkillDescription": "This unit enters battle with Mega Healing Burn for 100TU.\n\nIf this unit would be defeated by an enemy attack or a status effect while having more than 1 HP, it instead survives with 1 HP.\n\nThis unit cannot be defeated by damage from Burn status effects, and cannot be sent to the reinforcements from the battlefield. If this unit is burning, this unit cannot be immediately defeated without damage by a non-boss enemy.\n\nThis unit's attacks heal this unit for 100% of total damage dealt, ignore damage reduction effects, and any effects of non-boss enemies that would prevent targets from being defeated.\n\nWhenever a Searing Burned enemy gets the turn, after the end of the turn, this unit has a 20% chance, plus 20% per Awakening (up to 100% chance if this unit has 4 Awakenings) to have its TU reduced to 0. If this TU reduction is triggered 3 times within 10TU, it cannot trigger again for 50TU. This TU reduction may trigger before or after other effects that adjust the turn order.\n\nA unit with Mega Healing Burn will heal after each turn at 20 times the rate as Healing Burn. This will overwrite other status effects including Healing Burn on the user, cannot be overwritten by Burn, Poison or Sleep status effects, and cannot be Purified. Any unit that deals damage to or is dealt damage by a unit with Mega Healing Burn will gain the Burn status effect. A unit with Mega Healing Burn will be granted Healing Burn for 300TU when Mega Healing Burn expires."
+            },
+            {
+                "SkillCodename": "PowerToUsPassiveAMerlinModern",
+                "SkillTitle": "Arcane Tunneling",
+                "SkillDescription": "This unit is not affected by stun effects. Whenever this unit gets the turn, if this unit's Active Skills are not disabled, this unit can't have its Active Skills disabled until the end of its turn.\n\nThis unit has 50% damage reduction from attacks. Each time this unit gets the turn, all burning allies will heal for 25% of their max HP.\n\nWhen this unit hits a burning enemy with an attack, a random burning ally that has their Active Skills disabled will have any enemy effects that are currently disabling their Active Skills end.\n\nEach time this unit takes damage from an attack and survives until after the end of the turn:\n- if no enemy has Searing Burn, a random enemy will have any Burn status effects removed, then be granted the Searing Burn status effect for 100TU.\n- if that attack was from a non-Storm enemy, this unit will have any enemy effects that are currently disabling their Active Skills end. This cannot end Time Stop effects.\n\nAfter the end of each of this unit's turns, if this unit has a Power Charge, this unit will consume the Power Charge to heal all allies for 100% of max HP and Enrage them. Otherwise, this unit will gain a Power Charge. This will overwrite the effects of other Enrage skills on those units. Enraged units have their Attack increased to 1.5x until the end of their next turn. Power Charges can be consumed by certain skills to activate or enhance their effects. Power Charges cannot stack and will be removed when this unit leaves the battlefield."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attack Up Lv3",
+                "SkillDescription": "Adds 300 to this unit's Attack."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP Up Lv3",
+                "SkillDescription": "Adds 1200 to this unit's max HP."
+            },
+            {
+                "SkillCodename": "WaterMinusDamageLv3",
+                "SkillTitle": "Water Resist Lv3",
+                "SkillDescription": "10% less damage from attacks by Water units."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefSword",
+                "SkillTitle": "Sword Mastery",
+                "SkillDescription": "Can use weapon skills of Swords in addition to their original preferred weapon type."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Sword"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Hiiii, it's me, your friendly neighborhood genius programmer, Merlin ♪\nWhat? A hacker? Me? Oh please, that makes me sound like a criminal! I'm just showing folks where the holes in their security are.\nOf course, when it comes to bad folks, that's not all I do\nIf you ever run into any trouble, just give your pal Merlin a call!"
+            ],
+            "Login": [
+                "Oh, I see you've logged in. Alright, let's get all systems checked and running!"
+            ],
+            "Tap": [
+                "Our servers are my adorable babies. If some punk lays even a single finger on them... That person is going to have a bad time. A very bad time.",
+                "Isn't this AI Merlin so cute? I managed to give her very natural reactions. I totally get why Lancelot loves to poke her.",
+                "I really, really, really want the latest quantum computer... I wonder if I can get Arthur to buy one for me? It would cost as much as the national budget of a small country...but hey, it would be investing in our future ♪ I'm sure it'll pay off! ...Eventually."
+            ],
+            "Idle": [
+                "Hmm? Hey, have you forgotten about me?\nWell, then I guess you wouldn't mind if I borrowed your device for a while... Don't worry, I won't do anything bad...probably. Hehehehe, let's see how many priviledges I can unlock ♪"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "IsBurning": 1.01,
+                "AllUnitsInBattleBurning": 1.1,
+                "2EnemiesIsBlackBurn": 1.15
+            },
+            "SkillUse": {
+                "Firestarter": {
+                    "BaseWeight": 250,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1.1,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBurning": 0.85,
+                        "IsMegaHealingBurn": 1.25,
+                        "IsBlackBurn": 0.25,
+                        "IsBurnImmune": 0.1
+                    }
+                },
+                "Firewall Protocol": {
+                    "BaseWeight": 2
+                },
+                "Firestorm Protocol": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.75
+                    }
+                },
+                "Arcane Oblivion": {
+                    "BaseWeight": 5,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsBlackBurn": 0.5
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentAtkB87": {
+                "RelationshipName": "Far From Camelot",
+                "RelationshipFamily": [
+                    "RoundTableModern01",
+                    "MerlinModern01",
+                    "RibbonStudent01",
+                    "ElfBattleMage01",
+                    "RoseElf01"
+                ],
+                "RelationshipBuff": "ATK+2%"
+            }
+        }
     }
 }
