@@ -957,7 +957,8 @@
 			width: min-content;
 		}
 
-		#exportDropdown {
+		#exportDropdown,
+		#openDirectory {
 			display: flex;
 			justify-content: center;
 			align-items: center;
@@ -1028,6 +1029,45 @@
 		#exportMenuConfig label {
 			display: inline-flex;
 			align-items: center;
+		}
+
+		#displayDirectory {
+			position: fixed;
+			bottom: 0;
+			/* left: 0; */
+			margin-left: -0.5rem;
+			z-index: 99;
+			display: grid;
+			grid-template-columns: 2em max-content;
+			align-items: end;
+		}
+
+		#openDirectory {
+			/* color: gray; */
+			/* border-color: gray; */
+			background-color: white;
+			opacity: 0.75;
+		}
+
+		#directoryList {
+			border: 1px solid black;
+			background-color: lightgray;
+			padding: 0.5em;
+			border-radius: 10px;
+			margin: 0;
+		}
+
+		#directoryList ul {
+			margin: 0;
+			padding-inline-start: 1.25em;
+		}
+
+		#directoryList li {
+			cursor: pointer;
+		}
+
+		#directoryList li:hover {
+			text-decoration: underline;
 		}
 	</style>
 </head>
@@ -1922,6 +1962,21 @@
 					<div id="imageContent">
 					</div>
 				</div>
+			</div>
+		</div>
+
+		<div id="displayDirectory">
+			<div>
+				<button id="openDirectory" onclick="toggleDirectory()">
+					<svg id="downloadIcon" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="1 1 18 18"
+						width="1em" fill="currentColor">
+						<path
+							d="M7.53,15.11V13.39h9.63v1.73H7.53Zm0-4.25V9.14h9.63v1.73H7.53Zm0-4.25V4.89h9.63V6.61H7.53ZM4.42,15.85q-0.66,0-1.13-0.47T2.83,14.24T3.3,13.11t1.14-0.47t1.13,0.47t0.47,1.14T5.56,15.39T4.42,15.85Zm0-4.25q-0.66,0-1.13-0.47T2.83,9.99T3.3,8.86T4.44,8.4T5.57,8.87t0.47,1.14T5.56,11.14T4.42,11.6ZM3.29,6.88Q2.83,6.41 2.83,5.74T3.3,4.61T4.44,4.15T5.57,4.62T6.03,5.76T5.56,6.89T4.42,7.35T3.29,6.88Z" />
+					</svg>
+				</button>
+			</div>
+			<div id="directoryList" class="hidden">
+				<ul></ul>
 			</div>
 		</div>
 	</div>
@@ -3459,6 +3514,7 @@
 			initStatsInput(id);
 			setFullImage(id);
 			setModelPreview(id);
+			setDirectory();
 
 			document.getElementById("mainBlock").classList.remove("hidden");
 			document.getElementById("mainBlock").scrollIntoView();
@@ -4238,6 +4294,41 @@
 			}
 		}
 
+		function setDirectory() {
+			document.getElementById("directoryList").classList.add("hidden");
+			const viewContent = document.getElementById("viewContent");
+			const dirList = document.createElement("ul");
+
+			for (const contentArea of viewContent.children) {
+				if (contentArea.classList.contains("hidden")) continue;
+
+				const li = document.createElement("li");
+
+				if (contentArea.id === "generalStatsArea") {
+					li.textContent = getLocalizationText("Directory_Top");
+					li.onclick = () => scrollToTarget("nameDisplay");
+				}
+				else {
+					const title = contentArea.querySelector(".areaTitle");
+					if (!title) continue;
+					li.textContent = title.textContent;
+					li.onclick = () => scrollToTarget(contentArea.id);
+				}
+				dirList.append(li);
+			}
+
+			document.getElementById("directoryList").replaceChildren(dirList);
+		}
+
+		function toggleDirectory() {
+			document.getElementById("directoryList").classList.toggle("hidden");
+		}
+
+		function scrollToTarget(targetId) {
+			document.getElementById(targetId).scrollIntoView({ behavior: "smooth" });
+			toggleDirectory();
+		}
+
 		function checkFamilyHasInfo(id, dataField) {
 			return sameFamilyIds.slice(0, sameFamilyIds.indexOf(id) + 1).reverse().find(
 				familyOtherId => wholeData[currentDisplayCategory][familyOtherId][dataField]
@@ -4888,12 +4979,19 @@
 		}
 
 		document.addEventListener("click", function (event) {
-			const menuButton = document.getElementById("exportDropdown");
-			const menu = document.getElementById("exportMenu");
+			const menus = [
+				{ button: "exportDropdown", menuDetail: "exportMenu" },
+				{ button: "openDirectory", menuDetail: "directoryList" }
+			];
 
-			if (!menu.contains(event.target) && !menuButton.contains(event.target)) {
-				menu.classList.add("hidden");
-			}
+			menus.forEach(menu => {
+				const button = document.getElementById(menu.button);
+				const menuDetail = document.getElementById(menu.menuDetail);
+
+				if (!button.contains(event.target) && !menuDetail.contains(event.target)) {
+					menuDetail.classList.add("hidden");
+				}
+			});
 		});
 
 		let loadingTaskCount = 0;
@@ -5022,6 +5120,7 @@
 				const captureDom = await snapdom(targetContent, {
 					embedFonts: true,
 					backgroundColor: getBackgroundColor(targetContent),
+					exclude: "#displayDirectory",
 				});
 				//還原頁面
 				document.body.classList.remove("pageFitContent");
