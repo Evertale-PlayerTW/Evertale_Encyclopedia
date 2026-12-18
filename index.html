@@ -315,8 +315,7 @@
 			object-position: center;
 		}
 
-		#headshot_General,
-		#headshot_Cosmo {
+		#headshotZone .headshotBox {
 			border-radius: 10%;
 		}
 
@@ -378,11 +377,7 @@
 			box-sizing: border-box;
 		}
 
-		#hasAscended {
-			margin-top: 1.5em;
-		}
-
-		#profileAscendedTitle {
+		.profileUnitTitle {
 			border: 1px solid black;
 			font-size: 1.2em;
 			width: 50%;
@@ -391,16 +386,21 @@
 			margin: 0.5em auto;
 		}
 
-		html:lang(zh) #profileAscendedTitle,
-		html:lang(ja) #profileAscendedTitle {
+		html:lang(zh) #ascendedProfile .profileUnitTitle,
+		html:lang(ja) #ascendedProfile .profileUnitTitle {
 			text-align: justify;
 			text-align-last: justify;
 		}
 
-		#profileAscendedTitle::before,
-		#profileAscendedTitle::after {
+		#ascendedProfile .profileUnitTitle::before,
+		#ascendedProfile .profileUnitTitle::after {
 			content: "";
 			display: inline-block;
+		}
+
+		#profileContent {
+			display: grid;
+			gap: 1em;
 		}
 
 		#leaderSkillName,
@@ -463,7 +463,8 @@
 		}
 
 		#summonableMonstersContent img,
-		#relationshipContent img {
+		#relationshipContent img,
+		#familyContent img {
 			vertical-align: middle;
 			height: 2em;
 			margin-right: 0.5em;
@@ -513,7 +514,8 @@
 			line-height: 1.1;
 		}
 
-		.relationshipAGroup ul {
+		.relationshipAGroup ul,
+		#familyContent ul {
 			margin: 0.5em 1em;
 			padding-left: 0.5em;
 		}
@@ -564,7 +566,7 @@
 		#siteSetting {
 			font-size: 0.8em;
 			display: grid;
-			grid-template-columns: 1fr auto;
+			/* grid-template-columns: 1fr auto; */
 			align-items: center;
 		}
 
@@ -584,6 +586,11 @@
 			user-select: none;
 			height: 1px;
 			overflow: hidden
+		}
+
+		#dataLoadWay {
+			display: grid;
+			grid-template-columns: 1fr auto;
 		}
 
 		#chooseMode {
@@ -617,6 +624,16 @@
 			background-color: FloralWhite;
 			padding: 0.5px 0.5em;
 			white-space: pre;
+		}
+
+		#objectIfCollapsed {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			place-items: center;
+			border: 1px solid black;
+			margin: 5px 0;
+			padding: 3px;
+			border-radius: 2em;
 		}
 
 		#inputCacheAge>.tooltip-text,
@@ -1042,36 +1059,38 @@
 				<span lang="es">Español (ES)</span>
 			</div>
 		</div>
-		<div id="chooseMode" class="hidden">
-			<div>
-				<label>
-					<input id="chooseFastMode" type="radio" name="dataMode" value="fastMode" onchange="selectDataMode()"
-						checked />
-					<span data-i18n="Setting_FastMode"></span>
-				</label>
-				<button class="tooltip-icon">ⓘ</button>
-				<span class="tooltip-text" data-i18n="Setting_FastModeHint"></span>
+		<div id="dataLoadWay">
+			<div id="chooseMode" class="hidden">
+				<div>
+					<label>
+						<input id="chooseFastMode" type="radio" name="dataMode" value="fastMode"
+							onchange="selectDataMode()" checked />
+						<span data-i18n="Setting_FastMode"></span>
+					</label>
+					<button class="tooltip-icon">ⓘ</button>
+					<span class="tooltip-text" data-i18n="Setting_FastModeHint"></span>
+				</div>
+				<div>
+					<label>
+						<input id="chooseRawMode" type="radio" name="dataMode" value="rawMode"
+							onchange="selectDataMode()" />
+						<span data-i18n="Setting_RawMode"></span>
+					</label>
+					<button class="tooltip-icon">ⓘ</button>
+					<span class="tooltip-text" data-i18n="Setting_RawModeHint"></span>
+				</div>
 			</div>
-			<div>
-				<label>
-					<input id="chooseRawMode" type="radio" name="dataMode" value="rawMode"
-						onchange="selectDataMode()" />
-					<span data-i18n="Setting_RawMode"></span>
-				</label>
-				<button class="tooltip-icon">ⓘ</button>
-				<span class="tooltip-text" data-i18n="Setting_RawModeHint"></span>
-			</div>
-		</div>
-		<div id="modeInfo" class="hidden">
-			<div id="showLastUpdateTime" class="hidden">
-				<div data-i18n="Setting_LastUpdate"></div>
-				<div id="lastUpdateTime"></div>
-			</div>
-			<div id="inputCacheAge" class="hidden">
-				<div data-i18n="Setting_CacheAge"></div>
-				<input id="cacheAge" type="number" min="0" value="60" style="width: 3.5em"
-					onchange="changeCacheExpiryTime(this.value)" />
-				<div class="tooltip-text" data-i18n="Setting_CacheAgeHint"></div>
+			<div id="modeInfo" class="hidden">
+				<div id="showLastUpdateTime" class="hidden">
+					<div data-i18n="Setting_LastUpdate"></div>
+					<div id="lastUpdateTime"></div>
+				</div>
+				<div id="inputCacheAge" class="hidden">
+					<div data-i18n="Setting_CacheAge"></div>
+					<input id="cacheAge" type="number" min="0" value="60" style="width: 3.5em"
+						onchange="changeCacheExpiryTime(this.value)" />
+					<div class="tooltip-text" data-i18n="Setting_CacheAgeHint"></div>
+				</div>
 			</div>
 		</div>
 	</div>
@@ -1125,6 +1144,18 @@
 			<label>
 				<input type="radio" name="unit_category" value="Boss" onchange="changeCategory()" />
 				<span data-i18n="Boss"></span>
+			</label>
+		</div>
+
+		<div id="objectIfCollapsed">
+			<label>
+				<input type="radio" id="objectIndividual" name="objCollapsed" onchange="changeObjectIfCollapsed()"
+					checked />
+				<span data-i18n="Object_Individual"></span>
+			</label>
+			<label>
+				<input type="radio" id="objectMerged" name="objCollapsed" onchange="changeObjectIfCollapsed()" />
+				<span data-i18n="Object_Merged"></span>
 			</label>
 		</div>
 
@@ -1490,6 +1521,7 @@
 			</table>
 		</div>
 		<hr style="margin: 1em -0.5em auto" />
+
 	</div>
 	<div id="exportActions" class="hidden">
 		<button id="exportDropdown" onclick="toggleExportMenu()">
@@ -1771,6 +1803,15 @@
 				</div>
 			</div>
 
+			<div class="hidden" id="familyArea">
+				<hr />
+				<div class="areaTitle" id="familyTitle" data-i18n="Lineage"></div>
+				<div class="contentBox">
+					<button class="collapseButton" onclick="collapseContent(this)">⊖</button>
+					<div id="familyContent"></div>
+				</div>
+			</div>
+
 			<div class="hidden" id="powerCalculatorArea">
 				<hr />
 				<div class="areaTitle" id="powerCalculatorTitle" data-i18n="PowerCalculator"></div>
@@ -1885,12 +1926,19 @@
 		</div>
 	</div>
 
-	<template id="template-hasAscended">
+	<template id="template-profile">
+		<div class="profileUnit">
+			<div class="profileUnitTitle"></div>
+			<div class="profileUnitText"></div>
+		</div>
+	</template>
+
+	<!-- <template id="template-hasAscended">
 		<div id="hasAscended">
 			<div id="profileAscendedTitle" data-i18n="AscendedPart"></div>
 			<div id="profileAscendedText"></div>
 		</div>
-	</template>
+	</template> -->
 
 	<template id="template-activeSkill">
 		<div class="activeSkillDetail">
@@ -2018,7 +2066,7 @@
 			initSelectOptionContent = document.getElementById("targetSelect").options[0].outerHTML;
 			localStorage.setItem(cacheKey_Lang, specifiedLang);
 			await restoreLastMode();
-			if ((currentDisplayID, currentDisplayCategory)) displayData(currentDisplayID, currentDisplayCategory);
+			if ((currentDisplayID, currentDisplayCategory)) displayData(currentDisplayID, currentDisplayCategory, currentDisplayIsMerged);
 			document.getElementById("languagePick").disabled = false;
 		}
 
@@ -2034,6 +2082,7 @@
 	<script>
 		let unit_category = document.querySelector('input[name="unit_category"]:checked').value;
 		let wholeData = {};
+		let familyList = {};
 
 		async function restoreLastMode() {
 			const allowVal_fast = ["fastmode", "fast"];
@@ -2081,6 +2130,7 @@
 				}) : "???";
 			}
 			localStorage.setItem(cacheKey_Mode, dataMode);
+			restoreObjectIfCollapsed();
 			await initPage();
 		}
 
@@ -2103,12 +2153,22 @@
 				localStorage.setItem("cacheAge", cacheAge);
 			}
 		}
+
+		function restoreObjectIfCollapsed() {
+			if (localStorage.getItem("cacheIsCollapsed") === "true") {
+				document.getElementById("objectMerged").checked = true;
+			} else {
+				document.getElementById("objectIndividual").checked = true;
+			}
+			shouldBeCollapsed = !["Equipment", "Boss"].includes(unit_category) && document.getElementById("objectMerged").checked;
+		}
 	</script>
 
 	<script>
 		/*=====篩選邏輯區塊=====*/
 
 		let initSelectOptionContent = document.getElementById("targetSelect").options[0].outerHTML;
+		let shouldBeCollapsed = false;
 
 		function initFilter() {
 			document.getElementById("filterArea").classList.add("hidden");
@@ -2144,8 +2204,11 @@
 				default:
 					document.querySelectorAll(".mo").forEach(function (el) { el.classList.remove("hidden"); });
 					break;
-
 			}
+
+			document.getElementById("objectIfCollapsed").classList.toggle("hidden", ["Equipment", "Boss"].includes(unit_category));
+			shouldBeCollapsed = !["Equipment", "Boss"].includes(unit_category) && document.getElementById("objectMerged").checked;
+			document.getElementById("filterStars").classList.toggle("hidden", shouldBeCollapsed);
 
 			document.querySelectorAll('.chooseOption input[type="checkbox"][checked]').forEach((el) => (el.checked = true));
 			document.querySelectorAll('.chooseOption input[type="checkbox"]:not([checked])').forEach((el) => (el.checked = false));
@@ -2153,6 +2216,15 @@
 			document.getElementById("filterTextInput").value = "";
 
 			setSelectableList();
+		}
+
+		function changeObjectIfCollapsed() {
+			localStorage.setItem("cacheIsCollapsed", document.getElementById("objectMerged").checked);
+			shouldBeCollapsed = !["Equipment", "Boss"].includes(unit_category) && document.getElementById("objectMerged").checked;
+			document.getElementById("filterStars").classList.toggle("hidden", shouldBeCollapsed);
+			if (document.getElementById("targetSelect").options.length > 2) {
+				setSelectableList()
+			}
 		}
 
 		function setSelectableList(triggerElement) {
@@ -2178,17 +2250,22 @@
 				const entry = wholeData[unit_category][id];
 				const option = document.createElement("option");
 
+				const familyMembers = familyList[unit_category][entry["Family"]]
+				if (shouldBeCollapsed && id !== familyMembers[familyMembers.length - 1]) continue;
+
 				if (!selectedRarities.includes(entry["Rarity"])) continue;
 				if (monsterGenericCategory.includes(unit_category) && !selectedElements.includes(entry["forFilter_Element"])) continue;
 				if (unit_category === "Weapon" && !selectedWeaponTypes.includes(entry["forFilter_WeaponType"])) continue;
 
-				filteredStars.add(entry["Stars_Curr"]);
-				if (!selectedStars.includes(String(entry["Stars_Curr"]))) continue;
+				if (!shouldBeCollapsed) {
+					filteredStars.add(entry["Stars_Curr"]);
+					if (!selectedStars.includes(String(entry["Stars_Curr"]))) continue;
+				}
 
 				if (filterText !== "" && !filterByText(filterText, id, entry, filterWithRegex)) continue;
 
 				option.value = id;
-				option.text = getFullNameAddStarsOrRarity(id, unit_category, true, false);
+				option.text = !shouldBeCollapsed ? getFullNameAddStarsOrRarity(id, unit_category, true, false) : getFullNameAddStarsOrRarity(id, unit_category, false, true);
 				targetSelect.appendChild(option);
 			}
 
@@ -2196,7 +2273,7 @@
 			if (document.getElementById("reverseToggle").checked) reverseOptions();
 			targetSelect.selectedIndex = 0;
 
-			if (filteredStars.size !== 0) {
+			if (filteredStars.size !== 0 && !shouldBeCollapsed) {
 				//禁用沒有的星數選項
 				Array.from(document.querySelectorAll("#filterStars input")).forEach((cb) => {
 					cb.disabled = false;
@@ -2405,7 +2482,7 @@
 				templateSortableListRow.querySelector(".sortableListRowSpeed").textContent = itemData[datakey["Speed"]] ?? 0;
 				templateSortableListRow.querySelector(".sortableListRowPower").textContent = itemData[datakey["Power"]] ?? 0;
 
-				const headshot_fileName = monsterGenericCategory.includes(unit_category) ? id : `${id.slice(0, -2)}01`;
+				const headshot_fileName = monsterGenericCategory.includes(unit_category) ? id : familyList[unit_category][wholeData[unit_category][id]["Family"]][0];
 				const headshotImg = checkImageExisting(unit_category, "headshot", headshot_fileName, true, `headshotBlock${wholeData[unit_category][id]["Rarity"]}`);
 				templateSortableListRow.querySelector(".sortableListRowImg .headshotBox").replaceChildren(headshotImg);
 				const subIcon = monsterGenericCategory.includes(unit_category) ? getCodeByShowedName(wholeData[unit_category][id]["Element"]) : unit_category === "Weapon" ? getCodeByShowedName(wholeData[unit_category][id]["WeaponType"]) : null;
@@ -2468,8 +2545,9 @@
 
 
 		async function loadWholeData() {
-			const dataMode = document.querySelector('input[name="dataMode"]:checked').value
+			const dataMode = document.querySelector('input[name="dataMode"]:checked').value;
 			document.getElementById("siteSetting").querySelectorAll("input, select").forEach(e => { e.disabled = true; });
+			familyList = {};
 			if (dataMode === "rawMode") {
 				document.getElementById("filterArea").classList.add("hidden");
 				document.getElementById("exportActions").classList.add("hidden");
@@ -2533,8 +2611,23 @@
 					})
 				);
 			}
-			document.getElementById("siteSetting").querySelectorAll("input, select").forEach(e => { e.disabled = false; });
 
+			if (Object.keys(familyList).length === 0) {
+				for (const [category, data] of Object.entries(wholeData)) {
+					familyList[category] = setFamilyList(data);
+					// const list = familyList[category] = {};
+
+					// for (const [id, info] of Object.entries(data)) {
+					// 	(list[info["Family"]] ??= []).push(id);
+					// }
+
+					// for (const ids of Object.values(list)) {
+					// 	ids.sort();
+					// }
+				}
+			}
+
+			document.getElementById("siteSetting").querySelectorAll("input, select").forEach(e => { e.disabled = false; });
 			await imageFilelistReady;
 		}
 
@@ -2705,6 +2798,8 @@
 					equipmentData[entryID] = equipmentContent;
 				}
 
+				familyList["Equipment"] = setFamilyList(equipmentData);
+
 				wholeData["Equipment"] = equipmentData;
 				// console.timeEnd("EquipmentData");
 				document.getElementById("equipmentProgress").textContent = getLocalizationText("Progress_Complete");
@@ -2770,7 +2865,9 @@
 					weaponData[entryID] = weaponContent;
 				}
 
-				setExtraEvoCount(weaponData);
+				familyList["Weapon"] = setFamilyList(weaponData);
+
+				setExtraEvoCount(weaponData, "Weapon");
 
 				wholeData["Weapon"] = weaponData;
 				// console.timeEnd("WeaponData");
@@ -3007,8 +3104,10 @@
 					monsterData[entryID] = monsterContent;
 				}
 
+				familyList[monsType] = setFamilyList(monsterData);
+
 				if (!isBoss) {
-					setExtraEvoCount(monsterData);
+					setExtraEvoCount(monsterData, monsType);
 					await setRelationshipData(monsterData);
 				}
 
@@ -3031,16 +3130,22 @@
 			}
 		}
 
-		function setExtraEvoCount(jsonData) {
+		function setExtraEvoCount(jsonData, category) {
 			for (const id in jsonData) {
 				// const familyName = id.slice(0, -2);
 				// const numInFamily = Number(id.slice(-2));
+				// const numInFamily = Number(id.replace(familyName, ""));
+				// if (!numInFamily) continue;
+				// let evoNotFreeCount = numInFamily - 1;
+				// for (let i = numInFamily - 1; i > 0; i--) {
+				// 	if (jsonData?.[familyName + String(i).padStart(2, "0")]?.["FreeEvolve"]) evoNotFreeCount--;
+				// }
+
 				const familyName = jsonData[id]["Family"];
-				const numInFamily = Number(id.replace(familyName, ""));
-				if (!numInFamily) continue;
-				let evoNotFreeCount = numInFamily - 1;
-				for (let i = numInFamily - 1; i > 0; i--) {
-					if (jsonData?.[familyName + String(i).padStart(2, "0")]?.["FreeEvolve"]) evoNotFreeCount--;
+				const familyMembers = familyList[category][familyName];
+				let evoNotFreeCount = 0;
+				for (const lowId of familyMembers.slice(0, familyMembers.indexOf(id))) {
+					if (!(jsonData?.[lowId]?.["FreeEvolve"])) evoNotFreeCount++;
 				}
 				if (evoNotFreeCount) jsonData[id]["ExtraEvoInitialCount"] = evoNotFreeCount;
 			}
@@ -3059,9 +3164,11 @@
 			for (const [relationID, relationDetail] of Object.entries(relationshipData)) {
 				const relationshipName = getTextByKey(relationDetail["Name"]);
 				for (const memberID of relationDetail["Families"]) {
-					const clanID = memberID.slice(0, -2);
-					for (let i = 1; i <= 3; i++) {
-						charID = clanID + String(i).padStart(2, "0");
+					// const clanID = memberID.slice(0, -2);
+					const clanID = monsterData?.[memberID]?.["Family"];
+					// for (let i = 1; i <= 3; i++) {
+					// 	charID = clanID + String(i).padStart(2, "0");
+					for (const charID of familyList["Monster"][clanID]) {
 						if (monsterData[charID]) {
 							const relationGroup = {};
 							relationGroup["RelationshipName"] = relationshipName;
@@ -3175,6 +3282,20 @@
 			return relationshipData;
 		}
 
+		function setFamilyList(data) {
+			const list = {};
+
+			for (const [id, info] of Object.entries(data)) {
+				(list[info["Family"]] ??= []).push(id);
+			}
+
+			for (const ids of Object.values(list)) {
+				ids.sort();
+			}
+
+			return list;
+		}
+
 		function getRarity(stars) {
 			switch (stars) {
 				case 6:
@@ -3281,21 +3402,40 @@
 		let initTitle = document.title;
 		let currentDisplayCategory = null;
 		let currentDisplayID = null;
+		let currentDisplayIsMerged = null;
+		let sameFamilyIds = [];
 		let hasCosmo = false;
 		const monsterGenericCategory = ["Monster", "Boss"];
 
-		function displayData(id, myCategory) {
+		function displayData(id, myCategory, isCollapsed) {
 			id ??= document.getElementById("targetSelect").value;
 			if (id == "") return;
 
 			currentDisplayCategory = myCategory ?? unit_category;
 			currentDisplayID = id;
 			hasCosmo = (wholeData[currentDisplayCategory][id]["AscendedId"] != null);
+			currentDisplayIsMerged = isCollapsed ?? shouldBeCollapsed;
+			sameFamilyIds = familyList[currentDisplayCategory][wholeData[currentDisplayCategory][id]["Family"]];
+			// document.getElementById("mainBlock").classList.toggle("displayMerged", currentIsMerged);
+
 
 			collapseReset();
 			document.title = `${wholeData[currentDisplayCategory][id]["FullName"]} | ${initTitle}`;
 
-			document.getElementById("codeName").innerHTML = `<a href="?id=${id}">${id}</a>`;
+			// document.getElementById("codeName").innerHTML = `<a href="?id=${id}">${id}</a>`;
+			document.getElementById("codeName").replaceChildren((() => {
+				const a = document.createElement("a");
+				if (currentDisplayIsMerged) {
+					const family = wholeData[currentDisplayCategory][id]["Family"];
+					a.href = `?family=${family}`;
+					a.textContent = family;
+				} else {
+					a.href = `?id=${id}`;
+					a.textContent = id;
+				}
+
+				return a;
+			})());
 			document.getElementById("bigName").textContent = wholeData[currentDisplayCategory][id]["Name"] || id;
 			if (wholeData[currentDisplayCategory][id]["Name2"]) {
 				document.getElementById("subName").classList.remove("hidden");
@@ -3315,6 +3455,7 @@
 			setDialog(id);
 			setAiLogic(id);
 			setRelationship(id);
+			setFamily(id);
 			initStatsInput(id);
 			setFullImage(id);
 			setModelPreview(id);
@@ -3327,25 +3468,50 @@
 		function setGeneralStats(id) {
 			document.getElementById("generalStatsArea").classList.remove("hidden");
 
-			const headshot_fileName = monsterGenericCategory.includes(currentDisplayCategory) ? id : `${id.slice(0, -2)}01`;
-			document.querySelector("#headshot_General img")?.remove();
-			document.querySelector("#headshot_Cosmo img")?.remove();
-			if (headshot_fileName != null) {
-				const headshotGeneral = checkImageExisting(currentDisplayCategory, "headshot", headshot_fileName, true, `headshotBlock${wholeData[currentDisplayCategory][id]["Rarity"]}`);
-				document.getElementById("headshot_General").appendChild(headshotGeneral);
-				if (hasCosmo) {
-					const id_cosmo = wholeData[currentDisplayCategory][id]["AscendedId"];
-					const headshotCosmo = checkImageExisting(currentDisplayCategory, "headshot", id_cosmo, true, `headshotBlock${wholeData[currentDisplayCategory][id]["Rarity"]}`);
-					document.getElementById("headshot_Cosmo").appendChild(headshotCosmo);
-					document.getElementById("headshot_Cosmo").classList.remove("hidden");
-				} else {
-					document.getElementById("headshot_Cosmo").classList.add("hidden");
-				}
+			document.getElementById("headshotZone").innerHTML = "";
+			const isMonster = monsterGenericCategory.includes(currentDisplayCategory);
+			const headshotId = isMonster ? id : sameFamilyIds[0];
+			const idList = !currentDisplayIsMerged || !isMonster
+				? [headshotId]
+				: [...sameFamilyIds.slice(0, sameFamilyIds.indexOf(id) + 1)];
+			if (hasCosmo) {
+				idList.push(wholeData[currentDisplayCategory][id]["AscendedId"]);
+			}
+			const headshotRarity = `headshotBlock${wholeData[currentDisplayCategory][id]["Rarity"]}`;
+
+			for (const theId of idList) {
+				const headshotBox = document.createElement("div");
+				headshotBox.classList.add("headshotBox");
+				const headshotImg = checkImageExisting(currentDisplayCategory, "headshot", theId, true, headshotRarity);
+				if (headshotImg) headshotBox.appendChild(headshotImg);
+				document.getElementById("headshotZone").appendChild(headshotBox);
+			}
+
+			if (document.getElementById("headshotZone").innerHTML !== "") {
 				document.getElementById("headshotZone").classList.remove("hidden");
 			} else {
-				document.getElementById("headshot_Cosmo").classList.add("hidden");
 				document.getElementById("headshotZone").classList.add("hidden");
 			}
+
+			// const headshot_fileName = monsterGenericCategory.includes(currentDisplayCategory) ? id : `${id.slice(0, -2)}01`;
+			// document.querySelector("#headshot_General img")?.remove();
+			// document.querySelector("#headshot_Cosmo img")?.remove();
+			// if (headshot_fileName != null) {
+			// 	const headshotGeneral = checkImageExisting(currentDisplayCategory, "headshot", headshot_fileName, true, `headshotBlock${wholeData[currentDisplayCategory][id]["Rarity"]}`);
+			// 	document.getElementById("headshot_General").appendChild(headshotGeneral);
+			// 	if (hasCosmo) {
+			// 		const id_cosmo = id.slice(0, -2) + "03";
+			// 		const headshotCosmo = checkImageExisting(currentDisplayCategory, "headshot", id_cosmo, true, `headshotBlock${wholeData[currentDisplayCategory][id]["Rarity"]}`);
+			// 		document.getElementById("headshot_Cosmo").appendChild(headshotCosmo);
+			// 		document.getElementById("headshot_Cosmo").classList.remove("hidden");
+			// 	} else {
+			// 		document.getElementById("headshot_Cosmo").classList.add("hidden");
+			// 	}
+			// 	document.getElementById("headshotZone").classList.remove("hidden");
+			// } else {
+			// 	document.getElementById("headshot_Cosmo").classList.add("hidden");
+			// 	document.getElementById("headshotZone").classList.add("hidden");
+			// }
 
 			if (currentDisplayCategory === "Equipment") {
 				document.querySelector("#atk .infoTitle").textContent = getLocalizationText("Atk");
@@ -3490,7 +3656,8 @@
 				document.getElementById("freeEvo").classList.add("hidden");
 			}
 
-			if (wholeData[currentDisplayCategory][id]["Visible"]) {
+			const id_Visible = !currentDisplayIsMerged ? id : checkFamilyHasInfo(id, "Visible");
+			if (wholeData[currentDisplayCategory][id_Visible]["Visible"]) {
 				document.getElementById("visible").classList.remove("hidden");
 				document.querySelector("#visible .infoValue").textContent = "✔";
 			} else {
@@ -3500,25 +3667,66 @@
 		}
 
 		function setProfile(id) {
-			if (wholeData[currentDisplayCategory][id]["Profile"]) {
-				document.getElementById("profileArea").classList.remove("hidden");
-				document.getElementById("profileText").innerHTML = wholeData[currentDisplayCategory][id]["Profile"].replaceAll("\n", "<br>");
+			document.getElementById("profileContent").innerHTML = "";
+			const isMonster = monsterGenericCategory.includes(currentDisplayCategory);
+			const idList = !currentDisplayIsMerged || !isMonster
+				? [id]
+				: [...sameFamilyIds.slice(0, sameFamilyIds.indexOf(id) + 1)];
 
-				document.getElementById("hasAscended")?.remove();
-				if (hasCosmo) {
-					const templateHasAscended = document.getElementById("template-hasAscended").content.cloneNode(true);
-					templateHasAscended.getElementById("profileAscendedTitle").textContent =
-						getLocalizationText("AscendedPart");
-					templateHasAscended.getElementById("profileAscendedText").innerHTML =
-						wholeData[currentDisplayCategory][id]["Profile_Ascended"].replaceAll("\n", "<br>");
-					document.getElementById("profileContent").appendChild(templateHasAscended);
+			for (const theId of idList) {
+				const profileText = wholeData[currentDisplayCategory][theId]["Profile"];
+				if (profileText) {
+					const templateProfile = document.getElementById("template-profile").content.cloneNode(true);
+					templateProfile.querySelector(".profileUnitText").innerHTML = profileText.replaceAll("\n", "<br>");
+					if (isMonster && currentDisplayIsMerged) {
+						templateProfile.querySelector(".profileUnitTitle").textContent = wholeData[currentDisplayCategory][theId]["Stars"];
+					} else {
+						templateProfile.querySelector(".profileUnitTitle").classList.add("hidden");
+					};
+					document.getElementById("profileContent").appendChild(templateProfile);
 				}
+			}
+
+			const profileTitles = document.querySelectorAll("#profileContent .profileUnitTitle");
+			if (profileTitles.length <= 1) profileTitles.forEach(t => t.classList.add("hidden"));
+
+			if (hasCosmo) {
+				const templateHasAscended = document.getElementById("template-profile").content.cloneNode(true);
+				templateHasAscended.querySelector(".profileUnit").id = "ascendedProfile";
+				templateHasAscended.querySelector(".profileUnitTitle").textContent =
+					getLocalizationText("AscendedPart");
+				templateHasAscended.querySelector(".profileUnitText").innerHTML =
+					wholeData[currentDisplayCategory][id]["Profile_Ascended"].replaceAll("\n", "<br>");
+				document.getElementById("profileContent").appendChild(templateHasAscended);
+			}
+
+			if (document.getElementById("profileContent").innerHTML !== "") {
+				document.getElementById("profileArea").classList.remove("hidden");
 			} else {
 				document.getElementById("profileArea").classList.add("hidden");
 			}
+
+			// if (wholeData[currentDisplayCategory][id]["Profile"]) {
+			// 	document.getElementById("profileArea").classList.remove("hidden");
+			// 	document.getElementById("profileText").innerHTML = wholeData[currentDisplayCategory][id]["Profile"].replaceAll("\n", "<br>");
+
+			// 	document.getElementById("hasAscended")?.remove();
+			// 	if (hasCosmo) {
+			// 		const templateHasAscended = document.getElementById("template-hasAscended").content.cloneNode(true);
+			// 		templateHasAscended.getElementById("profileAscendedTitle").textContent =
+			// 			getLocalizationText("AscendedPart");
+			// 		templateHasAscended.getElementById("profileAscendedText").innerHTML =
+			// 			wholeData[currentDisplayCategory][id]["Profile_Ascended"].replaceAll("\n", "<br>");
+			// 		document.getElementById("profileContent").appendChild(templateHasAscended);
+			// 	}
+			// } else {
+			// 	document.getElementById("profileArea").classList.add("hidden");
+			// }
 		}
 
 		function setLeaderSkill(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "LeaderSkill");
+
 			if (wholeData[currentDisplayCategory][id]["LeaderSkill"]) {
 				document.getElementById("leaderSkillArea").classList.remove("hidden");
 				document.getElementById("leaderSkillName").innerText =
@@ -3531,6 +3739,8 @@
 		}
 
 		function setWeaponSkill(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "WeaponSkill");
+
 			if (wholeData[currentDisplayCategory][id]["WeaponSkill"]) {
 				document.getElementById("weaponSkillArea").classList.remove("hidden");
 				document.getElementById("weaponSkillName").innerText =
@@ -3543,6 +3753,8 @@
 		}
 
 		function setActiveSkill(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "ActiveSkill");
+
 			if (wholeData[currentDisplayCategory][id]["ActiveSkill"]) {
 				document.getElementById("activeSkillArea").classList.remove("hidden");
 				document.getElementById("activeSkillContent").innerHTML = "";
@@ -3563,6 +3775,8 @@
 		}
 
 		function setPassiveSkill(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "PassiveSkill");
+
 			if (wholeData[currentDisplayCategory][id]["PassiveSkill"]) {
 				document.getElementById("passiveSkillArea").classList.remove("hidden");
 				document.getElementById("passiveSkillContent").innerHTML = "";
@@ -3581,6 +3795,8 @@
 		}
 
 		function setGachaIntro(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "GachaIntro");
+
 			if (wholeData[currentDisplayCategory][id]["GachaIntro"]) {
 				document.getElementById("gachaIntroArea").classList.remove("hidden");
 				document.getElementById("gachaIntroText").innerText = wholeData[currentDisplayCategory][id]["GachaIntro"];
@@ -3590,6 +3806,8 @@
 		}
 
 		function setDialog(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "Dialog");
+
 			if (wholeData[currentDisplayCategory][id]["Dialog"]) {
 				document.getElementById("dialogContent").innerHTML = "";
 
@@ -3627,6 +3845,8 @@
 		}
 
 		function setAiLogic(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "AiLogic");
+
 			if (wholeData[currentDisplayCategory][id]["AiLogic"]) {
 				document.getElementById("aiLogicArea").classList.remove("hidden");
 				//刪除最外層的{}，並統一減少1縮排
@@ -3650,10 +3870,11 @@
 			}
 		}
 
-		function getFullNameAddStarsOrRarity(id, category, addStars = true, addRarity = false) {
-			let longName = wholeData[category][id]["FullName"];
+		function getFullNameAddStarsOrRarity(id, category, addStars = true, addRarity = false, otherText = "", butNoName = false) {
+			let longName = !butNoName ? wholeData[category][id]["FullName"] : "";
 			if (addStars) longName += ` (${wholeData[category][id]["Stars"]})`;
 			if (addRarity) longName += ` (${wholeData[category][id]["Rarity"]})`;
+			if (otherText) longName += ` (${otherText})`;
 			return longName;
 		}
 
@@ -3678,12 +3899,27 @@
 				}
 				*/
 
-				const id = params.get("id");
-				let category = params.get("category");
-				if (id || category) {
+				let id = params.get("id");
+				let category = null; //廢除category查詢
+				let family = params.get("family");
+				let searchByFamily = false;
+				if (id || family) {
 					if (!id && category) {
 						//不能只有category
 						throw new Error("Missing id");
+					}
+
+					if (!id && family) {
+						[id, category] = (() => {
+							for (const [type, families] of Object.entries(familyList)) {
+								if (family in families) {
+									searchByFamily = true;
+									const familyIds = families[family];
+									return [familyIds[familyIds.length - 1], type]
+								};
+							}
+							throw new Error("Invalid family");
+						})();
 					}
 
 					if (id && !category) {
@@ -3700,9 +3936,10 @@
 						// displayData(id, category);
 						currentDisplayCategory = category;
 						currentDisplayID = id;
+						currentDisplayIsMerged = searchByFamily;
 						document.querySelector(`input[name="unit_category"][value="${category}"]`).click();
 					} else {
-						throw new Error("Invalid id or category");
+						throw new Error("Invalid id or family");
 					}
 				}
 			} catch (e) {
@@ -3711,16 +3948,18 @@
 			}
 		}
 
-		function setNameAndLink(id, category, addStars = true, addRarity = false) {
+		function setNameAndLink(id, category, addStars = true, addRarity = false, otherText = "", butNoName = false) {
 			const linkElement = document.createElement("a");
 			linkElement.href = `?id=${id}`;
-			const textContent = getFullNameAddStarsOrRarity(id, category, addStars, addRarity);
-			const img = checkImageExisting(category, "headshot", (monsterGenericCategory.includes(category) ? id : `${id.slice(0, -2)}01`), true, `headshotBlock${wholeData[category][id]["Rarity"]}`);
+			const textContent = getFullNameAddStarsOrRarity(id, category, addStars, addRarity, otherText, butNoName);
+			const img = checkImageExisting(category, "headshot", (monsterGenericCategory.includes(category) ? id : familyList[category][wholeData[category][id]["Family"]][0]), true, `headshotBlock${wholeData[category][id]["Rarity"]}`);
 			linkElement.append(img, textContent);
 			return linkElement;
 		}
 
 		function setSummonableMonsters(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "Conjures");
+
 			if (wholeData[currentDisplayCategory][id]["Conjures"]) {
 				document.getElementById("summonableMonstersArea").classList.remove("hidden");
 				document.getElementById("summonableMonstersContent").innerHTML = "";
@@ -3732,6 +3971,8 @@
 		}
 
 		function setRelationship(id) {
+			if (currentDisplayIsMerged) id = checkFamilyHasInfo(id, "Relationship");
+
 			if (wholeData[currentDisplayCategory][id]["Relationship"]) {
 				document.getElementById("relationshipArea").classList.remove("hidden");
 				document.getElementById("relationshipContent").innerHTML = "";
@@ -3758,41 +3999,112 @@
 			}
 		}
 
+		function setFamily(id) {
+			if (sameFamilyIds.length > 1) {
+				document.getElementById("familyArea").classList.remove("hidden");
+				document.getElementById("familyContent").innerHTML = "";
+
+				const familyDisplayName = new Set(Array.from(sameFamilyIds, theId => wholeData[currentDisplayCategory][theId]["FullName"]));
+				const nameIsAllSame = familyDisplayName.size < 2;
+				const memberlist = document.createElement("ul");
+				for (const theId of sameFamilyIds) {
+					const listItem = document.createElement("li");
+					const nameLink = setNameAndLink(theId, currentDisplayCategory, true, false);
+					if (nameIsAllSame && currentDisplayCategory !== "Boss") nameLink.lastChild.textContent = wholeData[currentDisplayCategory][theId]["Stars"];
+					if (wholeData[currentDisplayCategory][theId]["AscendedId"]) {
+						nameLink.append(
+							document.createElement("br"),
+							checkImageExisting(currentDisplayCategory, "headshot", wholeData[currentDisplayCategory][theId]["AscendedId"], true, `headshotBlock${wholeData[currentDisplayCategory][theId]["Rarity"]}`),
+							getFullNameAddStarsOrRarity(theId, currentDisplayCategory, false, false, getLocalizationText("AscendedPart"), nameIsAllSame)
+						);
+					}
+					listItem.appendChild(nameLink);
+					memberlist.appendChild(listItem);
+				}
+
+				let familyLink = "";
+				if (currentDisplayCategory !== "Boss") {
+					familyLink = document.createElement("a");
+					familyLink.href = `?family=${wholeData[currentDisplayCategory][id]["Family"]}`;
+					familyLink.textContent = [...familyDisplayName].join(" | ");
+				};
+
+				document.getElementById("familyContent").append(familyLink, memberlist);
+			} else {
+				document.getElementById("familyArea").classList.add("hidden");
+			}
+		}
+
 		function setFullImage(id) {
 			document.getElementById("imageContent").innerHTML = "";
 
-			const id_LowerCase = id.toLowerCase();
-			const portrait_fileName = monsterGenericCategory.includes(currentDisplayCategory) ? id_LowerCase : `${id_LowerCase.slice(0, -2)}01`;
-			const portraitGeneral = checkImageExisting(currentDisplayCategory, "portrait", portrait_fileName);
-			if (portraitGeneral) {
-				document.getElementById("imageContent").appendChild(checkHasOld(portrait_fileName, portraitGeneral));
-				//滿覺角
-				if (hasCosmo) {
-					const id_cosmo = wholeData[currentDisplayCategory][id]["AscendedId"].toLowerCase();
-					const portraitCosmo = checkImageExisting(currentDisplayCategory, "portrait", id_cosmo);
-					if (portraitCosmo) {
-						document.getElementById("imageContent").appendChild(checkHasOld(id_cosmo, portraitCosmo));
-					}
-					//滿覺橫圖
-					const landscapePic = checkImageExisting(currentDisplayCategory, "portrait", id_cosmo + "_ex");;
-					if (landscapePic) {
-						document.getElementById("imageContent").appendChild(landscapePic);
-					}
+			const isMonster = monsterGenericCategory.includes(currentDisplayCategory);
+			if (!isMonster) id = sameFamilyIds[0];
+			const idList = !currentDisplayIsMerged || !isMonster
+				? [id]
+				: [...sameFamilyIds.slice(0, sameFamilyIds.indexOf(id) + 1)];
+			if (hasCosmo) {
+				idList.push(wholeData[currentDisplayCategory][id]["AscendedId"]);
+			}
+
+			const imageList = { portrait: [], tachie: [] };
+
+			for (const i of idList) {
+				const id_LowerCase = i.toLowerCase();
+
+				const portraitImg = checkImageExisting(currentDisplayCategory, "portrait", id_LowerCase);
+				if (portraitImg) imageList["portrait"].push(checkHasOld(id_LowerCase, portraitImg));
+				const landscapePic = checkImageExisting(currentDisplayCategory, "portrait", id_LowerCase + "_ex");
+				if (landscapePic) imageList["portrait"].push(landscapePic);
+
+				if (isMonster) {
+					const tachieImg = checkImageExisting("Tachie", "tachie", id_LowerCase) || checkImageExisting("Tachie", "past", id_LowerCase)
+					if (tachieImg) imageList["tachie"].push(tachieImg);
 				}
-				//立繪
-				if (monsterGenericCategory.includes(currentDisplayCategory)) {
-					let tachieImg;
-					if (tachieImg = checkImageExisting("Tachie", "tachie", id_LowerCase) || checkImageExisting("Tachie", "past", id_LowerCase)) {
-						document.getElementById("imageContent").appendChild(tachieImg);
-					}
-					if (hasCosmo && (tachieImg = checkImageExisting("Tachie", "past", wholeData[currentDisplayCategory][id]["AscendedId"].toLowerCase()))) {
-						document.getElementById("imageContent").appendChild(tachieImg);
-					}
+			}
+
+			const imageList2 = Object.values(imageList).flat();
+			if (imageList2.length > 0) {
+				for (const img of imageList2) {
+					document.getElementById("imageContent").appendChild(img);
 				}
 				document.getElementById("imageArea").classList.remove("hidden");
 			} else {
 				document.getElementById("imageArea").classList.add("hidden");
 			}
+
+			// const id_LowerCase = id.toLowerCase()
+			// const portrait_fileName = monsterGenericCategory.includes(currentDisplayCategory) ? id_LowerCase : `${id_LowerCase.slice(0, -2)}01`;
+			// const portraitGeneral = checkImageExisting(currentDisplayCategory, "portrait", portrait_fileName);
+			// if (portraitGeneral) {
+			// 	document.getElementById("imageContent").appendChild(checkHasOld(portrait_fileName, portraitGeneral));
+			// 	//滿覺角
+			// 	if (hasCosmo) {
+			// 		const id_cosmo = id_LowerCase.slice(0, -2) + "03";
+			// 		const portraitCosmo = checkImageExisting(currentDisplayCategory, "portrait", id_cosmo);
+			// 		if (portraitCosmo) {
+			// 			document.getElementById("imageContent").appendChild(checkHasOld(id_cosmo, portraitCosmo));
+			// 		}
+			// 		//滿覺橫圖
+			// 		const landscapePic = checkImageExisting(currentDisplayCategory, "portrait", id_cosmo + "_ex");;
+			// 		if (landscapePic) {
+			// 			document.getElementById("imageContent").appendChild(landscapePic);
+			// 		}
+			// 	}
+			// 	//立繪
+			// 	if (monsterGenericCategory.includes(currentDisplayCategory)) {
+			// 		let tachieImg;
+			// 		if (tachieImg = checkImageExisting("Tachie", "tachie", id_LowerCase) || checkImageExisting("Tachie", "past", id_LowerCase)) {
+			// 			document.getElementById("imageContent").appendChild(tachieImg);
+			// 		}
+			// 		if (hasCosmo && (tachieImg = checkImageExisting("Tachie", "past", id_LowerCase.slice(0, -2) + "03"))) {
+			// 			document.getElementById("imageContent").appendChild(tachieImg);
+			// 		}
+			// 	}
+			// 	dcoument.getElementById("imageArea").classList.remove("hidden");
+			// } else {
+			// 	document.getElementById("imageArea").classList.add("hidden");
+			// }
 		}
 
 		function checkHasOld(id, portraitImg) {
@@ -3900,7 +4212,9 @@
 
 			const id_LowerCase = id.toLowerCase();
 			const matchedModel = [];
-			const targetChar = [id_LowerCase];
+			const targetChar = !currentDisplayIsMerged
+				? [id_LowerCase]
+				: sameFamilyIds.slice(0, sameFamilyIds.indexOf(id) + 1).map(str => str.toLowerCase());
 			if (hasCosmo) {
 				targetChar.push(wholeData[currentDisplayCategory][id]["AscendedId"].toLowerCase());
 			}
@@ -3924,6 +4238,12 @@
 			}
 		}
 
+		function checkFamilyHasInfo(id, dataField) {
+			return sameFamilyIds.slice(0, sameFamilyIds.indexOf(id) + 1).reverse().find(
+				familyOtherId => wholeData[currentDisplayCategory][familyOtherId][dataField]
+			) || id;
+		}
+
 		function collapseContent(triggerElement) {
 			triggerElement.innerText = !triggerElement.nextElementSibling.classList.contains("hidden") ? "⊕" : "⊖";
 			triggerElement.nextElementSibling.classList.toggle("hidden");
@@ -3936,6 +4256,7 @@
 			});
 		}
 	</script>
+
 	<script>
 		/*=====戰力計算區塊=====*/
 		let nowInfiniteMode = false;
@@ -4087,7 +4408,8 @@
 			let lv = 1;
 			const limitBreakValue = document.getElementById("input_limitBreak").value;
 			if (limitBreakValue == 0) {
-				preID = id.slice(0, -2) + String(Number(id.slice(-2)) - 1).padStart(2, "0");
+				// preID = id.slice(0, -2) + String(Number(id.slice(-2)) - 1).padStart(2, "0");
+				const preID = sameFamilyIds[sameFamilyIds.indexOf(id) - 1];
 				lv = wholeData[currentDisplayCategory]?.[preID]?.["FreeEvolve"]?.["EvolveLevel"] ?? 1;
 			} else if (limitBreakValue == document.getElementById("input_limitBreak").min) {
 				lv = getMaxLv(
@@ -4706,7 +5028,7 @@
 				document.body.classList.remove("whenCapture");
 
 				const downloadScale = document.getElementById("captureScaleDpr").checked ? devicePixelRatio : 1;
-				const download_filename = `[${currentDisplayID}]${wholeData[currentDisplayCategory][currentDisplayID]["FullName"]}`;
+				const download_filename = `[${currentDisplayIsMerged ? wholeData[currentDisplayCategory][currentDisplayID]["Family"] : currentDisplayID}]${wholeData[currentDisplayCategory][currentDisplayID]["FullName"]}`;
 				await captureDom.download({ scale: downloadScale, format: imgFormat, filename: download_filename });
 			} catch (error) {
 				console.error("Screenshot failed: ", error);
