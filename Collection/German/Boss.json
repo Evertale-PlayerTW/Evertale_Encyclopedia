@@ -57689,5 +57689,582 @@
                 }
             }
         }
+    },
+    "OdinDarkBoss01": {
+        "Name": "Odin",
+        "FullName": "Odin",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Speer",
+        "forFilter_Element": "Death",
+        "Element": "Schatten",
+        "Cost": 999,
+        "Atk_Base": 1257,
+        "Hp_Base": 20000,
+        "Speed": 610,
+        "Power": 315420,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "Rabenschlag",
+                "SkillDescription": "200% Schaden an 1 Gegner, plus 200% für jeden vergifteten Gegner, den der Anwender auf dem Schlachtfeld mit einem Angriff getroffen hat (insgesamt maximal 1000%, nachdem 4 vergiftete Gegner mit Angriffen getroffen wurden).\n\nAnschließend stiehlt er dem gegnerischen Team bis zu 1 Geist für jeden vergifteten Gegner auf dem Schlachtfeld, der nicht das Ziel ist.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "Hypno-Sturm",
+                "SkillDescription": "250% Schaden an allen Gegnern, plus 250% für jedes Mal, das diese Fertigkeit bereits auf dem Schlachtfeld eingesetzt wurde (maximal 1000% Gesamtschaden).\n\nWenn zu Beginn des Zuges keine hypnotisierten Gegner auf dem Schlachtfeld waren, werden alle getroffenen, vergifteten Gegner hypnotisiert. Ein hypnotisierter Gegner nutzt seinen nächsten Zug, um den Zug an den Hypnotiseur abzugeben und diesen zu Reinigen (der Zug geht verloren, als würde er schlafen), woraufhin die Hypnose dieser Einheit endet. Hypnose ist kein Statuseffekt und kann nicht durch Reinigen-Fertigkeiten entfernt werden, wird jedoch aufgehoben, wenn der Hypnotiseur besiegt wird oder das Schlachtfeld verlässt. Gegen Boss-Einheiten schlägt die Hypnose fehl.\n\nEinsetzbar, wenn sich 2 oder mehr vergiftete Gegner auf dem Schlachtfeld befinden. Diese Fertigkeit ist nach dem Einsatz für 50 ZE gesperrt.",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "Verderbte Federn",
+                "SkillDescription": "Entfernt alle Gift-Schutze und Verbrennung-Statuseffekte (einschließlich Mega-Heilungsverbrennung) von gegnerischen Einheiten auf dem Schlachtfeld.\n\nAnschließend wird allen Gegnern für 200 ZE der Mega-Gift-Statuseffekt verliehen. Dieser überschreibt andere Statuseffekte auf diesen Einheiten. Mega-Gift verursacht das 20-Fache des Schadens von normalem Gift und kann nicht durch normales Gift oder Super-Gift überschrieben werden.\n\nDiese Fertigkeit ist nach dem Einsatz für 25 ZE gesperrt.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "Odin im Schatten",
+                "SkillDescription": "Wenn diese Einheit durch einen Angriff eines Gegners oder einen Statuseffekt besiegt würde, während sie mehr als 1 LP hat, überlebt sie stattdessen mit 1 LP.\n\nDiese Einheit kann nicht vom Schlachtfeld in die Verstärkung geschickt werden. Diese Einheit kann nicht betäubt werden, wenn sich ein anderer Verbündeter auf dem Schlachtfeld befindet.\n\nNach Ende jedes Zuges, wenn weniger als 2 Gegner auf dem Schlachtfeld vergiftet sind, verleiht diese Einheit einem zufälligen, nicht vergifteten Gegner auf dem Schlachtfeld den Statuseffekt Mega-Gift für 200 ZE.\n\nDie Angriffe dieser Einheit heilen sie um 1% des insgesamt verursachten Schadens, ignorieren Schadensminderungseffekte sowie alle Effekte von Nicht-Boss-Gegnern, die verhindern würden, dass Ziele besiegt werden.\n\nWenn diese Einheit auf dem Schlachtfeld mit einem Angriff eine beliebige Anzahl von Gegnern besiegt, erhalten alle nicht vergifteten Gegner auf dem Schlachtfeld einen Hinterhalt-Zähler. Wenn eine Einheit mit einem Hinterhalt-Zähler an der Reihe ist und bis nach Ende des Zuges überlebt, erhalten 2 zufällige Einheiten des gegnerischen Teams die nächsten Züge, indem ihre aktuellen ZE reduziert werden; anschließend wird der Hinterhalt-Zähler entfernt. Diese ZE-Reduzierungen können vor oder nach anderen Effekten ausgelöst werden, die die Zugreihenfolge beeinflussen. Hinterhalt-Marker sind kein Statuseffekt. Hinterhalt-Marker sind nicht stapelbar, gelten nicht für Boss-Einheiten und können nicht gereinigt werden. Ein Hinterhalt-Marker wird von einer Einheit entfernt, die besiegt wird oder das Schlachtfeld verlässt."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Rabenschlag": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Hypno-Sturm": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Verderbte Federn": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "OdinDarkBoss03": {
+        "Name": "Mega-Odin",
+        "FullName": "Mega-Odin",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Speer",
+        "forFilter_Element": "Death",
+        "Element": "Schatten",
+        "Cost": 999,
+        "Atk_Base": 2900,
+        "Hp_Base": 232000,
+        "Speed": 610,
+        "Power": 2958000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "Rabenschlag",
+                "SkillDescription": "200% Schaden an 1 Gegner, plus 200% für jeden vergifteten Gegner, den der Anwender auf dem Schlachtfeld mit einem Angriff getroffen hat (insgesamt maximal 1000%, nachdem 4 vergiftete Gegner mit Angriffen getroffen wurden).\n\nAnschließend stiehlt er dem gegnerischen Team bis zu 1 Geist für jeden vergifteten Gegner auf dem Schlachtfeld, der nicht das Ziel ist.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "Hypno-Sturm",
+                "SkillDescription": "250% Schaden an allen Gegnern, plus 250% für jedes Mal, das diese Fertigkeit bereits auf dem Schlachtfeld eingesetzt wurde (maximal 1000% Gesamtschaden).\n\nWenn zu Beginn des Zuges keine hypnotisierten Gegner auf dem Schlachtfeld waren, werden alle getroffenen, vergifteten Gegner hypnotisiert. Ein hypnotisierter Gegner nutzt seinen nächsten Zug, um den Zug an den Hypnotiseur abzugeben und diesen zu Reinigen (der Zug geht verloren, als würde er schlafen), woraufhin die Hypnose dieser Einheit endet. Hypnose ist kein Statuseffekt und kann nicht durch Reinigen-Fertigkeiten entfernt werden, wird jedoch aufgehoben, wenn der Hypnotiseur besiegt wird oder das Schlachtfeld verlässt. Gegen Boss-Einheiten schlägt die Hypnose fehl.\n\nEinsetzbar, wenn sich 2 oder mehr vergiftete Gegner auf dem Schlachtfeld befinden. Diese Fertigkeit ist nach dem Einsatz für 50 ZE gesperrt.",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "Verderbte Federn",
+                "SkillDescription": "Entfernt alle Gift-Schutze und Verbrennung-Statuseffekte (einschließlich Mega-Heilungsverbrennung) von gegnerischen Einheiten auf dem Schlachtfeld.\n\nAnschließend wird allen Gegnern für 200 ZE der Mega-Gift-Statuseffekt verliehen. Dieser überschreibt andere Statuseffekte auf diesen Einheiten. Mega-Gift verursacht das 20-Fache des Schadens von normalem Gift und kann nicht durch normales Gift oder Super-Gift überschrieben werden.\n\nDiese Fertigkeit ist nach dem Einsatz für 25 ZE gesperrt.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "Odin im Schatten",
+                "SkillDescription": "Wenn diese Einheit durch einen Angriff eines Gegners oder einen Statuseffekt besiegt würde, während sie mehr als 1 LP hat, überlebt sie stattdessen mit 1 LP.\n\nDiese Einheit kann nicht vom Schlachtfeld in die Verstärkung geschickt werden. Diese Einheit kann nicht betäubt werden, wenn sich ein anderer Verbündeter auf dem Schlachtfeld befindet.\n\nNach Ende jedes Zuges, wenn weniger als 2 Gegner auf dem Schlachtfeld vergiftet sind, verleiht diese Einheit einem zufälligen, nicht vergifteten Gegner auf dem Schlachtfeld den Statuseffekt Mega-Gift für 200 ZE.\n\nDie Angriffe dieser Einheit heilen sie um 1% des insgesamt verursachten Schadens, ignorieren Schadensminderungseffekte sowie alle Effekte von Nicht-Boss-Gegnern, die verhindern würden, dass Ziele besiegt werden.\n\nWenn diese Einheit auf dem Schlachtfeld mit einem Angriff eine beliebige Anzahl von Gegnern besiegt, erhalten alle nicht vergifteten Gegner auf dem Schlachtfeld einen Hinterhalt-Zähler. Wenn eine Einheit mit einem Hinterhalt-Zähler an der Reihe ist und bis nach Ende des Zuges überlebt, erhalten 2 zufällige Einheiten des gegnerischen Teams die nächsten Züge, indem ihre aktuellen ZE reduziert werden; anschließend wird der Hinterhalt-Zähler entfernt. Diese ZE-Reduzierungen können vor oder nach anderen Effekten ausgelöst werden, die die Zugreihenfolge beeinflussen. Hinterhalt-Marker sind kein Statuseffekt. Hinterhalt-Marker sind nicht stapelbar, gelten nicht für Boss-Einheiten und können nicht gereinigt werden. Ein Hinterhalt-Marker wird von einer Einheit entfernt, die besiegt wird oder das Schlachtfeld verlässt."
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDarkBoss",
+                "SkillTitle": "Himmelsweisheit",
+                "SkillDescription": "Diese Einheit tritt mit einem Schlafschutz, einem Brandschutz und einem Giftschutz in den Kampf ein. Jeder Schutz verhindert einmalig, dass der jeweils genannte Effekt angewendet wird, und wird anschließend entfernt. Identische Schutze können sich nicht stapeln.\n\nNach dem Eintritt in den Kampf erhält diese Einheit für 50 ZE eine Schadensreduzierung von 50% bei Angriffen.\n\nImmer wenn ein Gegner an der Reihe ist und sich mindestens 2 vergiftete Gegner im Spiel befinden, werden die ZE dieser Einheit nach Ende dieses Zuges auf 0 reduziert. Wird diese ZE-Reduzierung innerhalb von 10 ZE dreimal ausgelöst, kann sie für 50 ZE nicht erneut ausgelöst werden. Diese ZE-Reduzierung kann vor oder nach anderen Effekten ausgelöst werden, die die Zugreihenfolge verändern."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Rabenschlag": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Hypno-Sturm": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Verderbte Federn": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss01": {
+        "Name": "Fafnir",
+        "FullName": "Fafnir",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Großaxt",
+        "forFilter_Element": "Death",
+        "Element": "Schatten",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 235,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "Fressklinge",
+                "SkillDescription": "500% Schaden an 1 Gegner. Dieser Angriff ignoriert alle Effekte von Gegnern (außer Bossen), die verhindern würden, dass das Ziel besiegt wird.\n\nWenn dieser Angriff einen vergifteten Gegner trifft, überträgt der Anwender sofort die nächsten Züge an alle anderen Verbündeten, indem er deren aktuelle ZE verringert. Der Anwender kann diesen Effekt seit seinem Betreten des Schlachtfelds nur dreimal erfolgreich auslösen. Aktive Fertigkeiten, die Züge gewähren, können von betroffenen Verbündeten erst genutzt werden, nachdem sie ihren Zug hatten; diese Fertigkeit kann in solchen Zügen eingesetzt werden.",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "Dämmerung-Aegis",
+                "SkillDescription": "Alle Verbündeten auf dem Schlachtfeld erhalten Superschleichen und einen Schleichschutz.\n\nAnschließend erhalten alle Verbündeten auf dem Schlachtfeld, die 1 oder mehr Gegner mit Angriffen besiegt haben, den Status Gefestigt.\n\nEinsetzbar, wenn 2 oder mehr Verbündete auf dem Schlachtfeld nicht den Statuseffekt Schleichen haben. 5 Mal pro Kampf einsetzbar.\n\nEinheiten mit Superschleichen ignorieren gegnerische Angriffe, die mehr als 1 Ziel Schaden zufügen würden. Superschleichen wird aufgehoben, nachdem seit ihrer Anwendung 3 Angriffe der Gegner ignoriert wurden, und kann durch andere Statuseffekte überschrieben werden, außer durch normale Schleichen. Schaden hebt Superschleichen nicht auf. Schleichschilde verhindern, dass der nächste Nicht-Tarn-Statuseffekt, den eine Einheit im getarnten Zustand erhalten würde, wirksam wird.",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "Giftiger Mond",
+                "SkillDescription": "1000% Schaden an 2 zufälligen Gegnern.\n\nGegner, die durch diesen Angriff Schaden erleiden, verlieren ihren Brand-Status (einschließlich Mega Healing Brand) und erhalten für 200 ZE den Statuseffekt Mega-Gift. Dieser überschreibt alle anderen Statuseffekte dieser Einheiten. Mega-Gift verursacht das 20-Fache des Schadens von normalem Gift und kann nicht durch normales Gift oder Super-Gift überschrieben werden.\n\nEinsetzbar, wenn sich 2 oder mehr Gegner auf dem Schlachtfeld befinden, die nicht vergiftet sind. Wird diese Fertigkeit innerhalb von 10 ZE dreimal eingesetzt, wird sie für 50 ZE gesperrt.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "Fegefeuermonster",
+                "SkillDescription": "Diese Einheit kann nicht betäubt werden und kann nicht vom Schlachtfeld zu den Verstärkungen geschickt werden.\n\nDie Angriffe dieser Einheit ignorieren Schadensminderungseffekte, können nicht von Wächtern umgeleitet werden und können Ziele treffen, die den Statuseffekt Schleichen oder einen passiven Effekt haben, der Angriffe auf mehrere Ziele ignoriert.\n\nNach dem Eintritt in den Kampf kann diese Einheit 50 ZE lang nicht verbrannt werden.\n - Am Ende jeder der ersten 3 Runden, in denen diese Einheit auf dem Schlachtfeld ist, wird sie befestigt.\nEine befestigte Einheit erhält 50% Schadensreduzierung bei Angriffen. Diese Reduzierung kann nicht von Angriffen ignoriert werden, die Befestigung nicht ausdrücklich ignorieren. Befestigung wird entfernt, nachdem der Schaden seit ihrer Anwendung dreimal reduziert wurde, und wird zurückgesetzt, wenn sie erneut angewendet wird. Dies ist kein Statuseffekt."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Fressklinge": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Dämmerung-Aegis": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "Giftiger Mond": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss03": {
+        "Name": "Mega-Fafnir",
+        "FullName": "Mega-Fafnir",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Großaxt",
+        "forFilter_Element": "Death",
+        "Element": "Schatten",
+        "Cost": 999,
+        "Atk_Base": 3500,
+        "Hp_Base": 178000,
+        "Speed": 235,
+        "Power": 2346000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "Fressklinge",
+                "SkillDescription": "500% Schaden an 1 Gegner. Dieser Angriff ignoriert alle Effekte von Gegnern (außer Bossen), die verhindern würden, dass das Ziel besiegt wird.\n\nWenn dieser Angriff einen vergifteten Gegner trifft, überträgt der Anwender sofort die nächsten Züge an alle anderen Verbündeten, indem er deren aktuelle ZE verringert. Der Anwender kann diesen Effekt seit seinem Betreten des Schlachtfelds nur dreimal erfolgreich auslösen. Aktive Fertigkeiten, die Züge gewähren, können von betroffenen Verbündeten erst genutzt werden, nachdem sie ihren Zug hatten; diese Fertigkeit kann in solchen Zügen eingesetzt werden.",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "Dämmerung-Aegis",
+                "SkillDescription": "Alle Verbündeten auf dem Schlachtfeld erhalten Superschleichen und einen Schleichschutz.\n\nAnschließend erhalten alle Verbündeten auf dem Schlachtfeld, die 1 oder mehr Gegner mit Angriffen besiegt haben, den Status Gefestigt.\n\nEinsetzbar, wenn 2 oder mehr Verbündete auf dem Schlachtfeld nicht den Statuseffekt Schleichen haben. 5 Mal pro Kampf einsetzbar.\n\nEinheiten mit Superschleichen ignorieren gegnerische Angriffe, die mehr als 1 Ziel Schaden zufügen würden. Superschleichen wird aufgehoben, nachdem seit ihrer Anwendung 3 Angriffe der Gegner ignoriert wurden, und kann durch andere Statuseffekte überschrieben werden, außer durch normale Schleichen. Schaden hebt Superschleichen nicht auf. Schleichschilde verhindern, dass der nächste Nicht-Tarn-Statuseffekt, den eine Einheit im getarnten Zustand erhalten würde, wirksam wird.",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "Giftiger Mond",
+                "SkillDescription": "1000% Schaden an 2 zufälligen Gegnern.\n\nGegner, die durch diesen Angriff Schaden erleiden, verlieren ihren Brand-Status (einschließlich Mega Healing Brand) und erhalten für 200 ZE den Statuseffekt Mega-Gift. Dieser überschreibt alle anderen Statuseffekte dieser Einheiten. Mega-Gift verursacht das 20-Fache des Schadens von normalem Gift und kann nicht durch normales Gift oder Super-Gift überschrieben werden.\n\nEinsetzbar, wenn sich 2 oder mehr Gegner auf dem Schlachtfeld befinden, die nicht vergiftet sind. Wird diese Fertigkeit innerhalb von 10 ZE dreimal eingesetzt, wird sie für 50 ZE gesperrt.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "Fegefeuermonster",
+                "SkillDescription": "Diese Einheit kann nicht betäubt werden und kann nicht vom Schlachtfeld zu den Verstärkungen geschickt werden.\n\nDie Angriffe dieser Einheit ignorieren Schadensminderungseffekte, können nicht von Wächtern umgeleitet werden und können Ziele treffen, die den Statuseffekt Schleichen oder einen passiven Effekt haben, der Angriffe auf mehrere Ziele ignoriert.\n\nNach dem Eintritt in den Kampf kann diese Einheit 50 ZE lang nicht verbrannt werden.\n - Am Ende jeder der ersten 3 Runden, in denen diese Einheit auf dem Schlachtfeld ist, wird sie befestigt.\nEine befestigte Einheit erhält 50% Schadensreduzierung bei Angriffen. Diese Reduzierung kann nicht von Angriffen ignoriert werden, die Befestigung nicht ausdrücklich ignorieren. Befestigung wird entfernt, nachdem der Schaden seit ihrer Anwendung dreimal reduziert wurde, und wird zurückgesetzt, wenn sie erneut angewendet wird. Dies ist kein Statuseffekt."
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegularBoss",
+                "SkillTitle": "Reich der Monster",
+                "SkillDescription": "Wenn diese Einheit durch einen Angriff eines Gegners oder einen Statuseffekt besiegt würde, während sie mehr als 1 LP hat, überlebt sie stattdessen mit 1 LP.\n\nImmer wenn ein Gegner einen Verbündeten, der kein Wächter ist, mit einem Angriff trifft, wird dieser für 200 ZE Mega-Vergiftet und Geschwächt. Dies löst sich einmal für jeden getroffenen Verbündeten aus, der kein Wächter ist. Bei geschwächten Einheiten wird der Angriff bis zum Ende ihres nächsten Zuges auf das 0,75-Fache reduziert. Die Wirkung von Geschwächt kann abgeschwächt werden, wenn der Angriff der betroffenen Einheit durch andere Effekte erhöht wird, und sie kann durch Wut-Effekte überschrieben werden.\n\nWenn diese Einheit in den Kampf eintritt und sich mindestens 5 nicht beschworene Einheiten im Team des Gegners befinden (einschließlich Verstärkungen), fügt diese Einheit für jeden Verbündeten der Elemente Dunkel oder Erde auf dem Schlachtfeld 1 Betrüger an einer zufälligen Stelle in den Verstärkungen des Gegners hinzu."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Fressklinge": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Dämmerung-Aegis": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "Giftiger Mond": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss01": {
+        "Name": "Brunhild",
+        "FullName": "Brunhild",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Großschwert",
+        "forFilter_Element": "Death",
+        "Element": "Schatten",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 628,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "Vorpal-Klinge",
+                "SkillDescription": "1000% Schaden an einem zufälligen Gegner. Entfernt alle Statuseffekte Verbrennung und Vergiftung (einschließlich Schwerer Brand und Tödliches Gift) vom Anwender. Anschließend erhält der Anwender einen Schutz gegen Verbrennung, einen Schutz gegen Schlaf und einen Schutz gegen Vergiftung. Jeder Schutz verhindert einmalig, dass der jeweilige Effekt ausgelöst wird, und wird danach entfernt. Identische Schutze können nicht gestapelt werden.\n\nWenn dieser Angriff ein Ziel trifft, das weder ein Boss noch ein Flüchtiger ist, und dieses Ziel nach dem Schaden noch 10% oder weniger seiner maximalen LP übrig hat, wird dieses Ziel sofort besiegt (im Erfolgsfall gilt der Anwender als derjenige, der das Ziel mit einem Angriff besiegt hat). Dieser Effekt ignoriert passive Rache-Fertigkeiten, passive Wiederbelebung-Fertigkeiten sowie alle passiven Fertigkeiten oder Effekte aktiver Fertigkeiten, die verhindern würden, dass der Gegner besiegt wird.",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "Valhalla-Umarmung",
+                "SkillDescription": "Der Anwender stiehlt allen Gegnern auf dem Schlachtfeld alle Schleichschilde, Gift-Schutze und Soforttod-Schutze. Anschließend stiehlt er für jeden Gegner auf dem Schlachtfeld bis zu 1 Geist vom gegnerischen Team. Die gestohlenen Effekte werden den Zielen auch dann entfernt, wenn der Anwender sie bereits besaß.\n\nAnschließend verleiht er 2 zufälligen Gegnern für 200 ZE den Statuseffekt Mega-Gift. Dieser überschreibt andere Statuseffekte auf diesen Einheiten. Mega-Gift verursacht das 20-Fache des Schadens von normalem Gift und kann nicht durch normales Gift oder Super-Gift überschrieben werden.\n\nDiese Fertigkeit wird nach dem Einsatz für 50 ZE gesperrt. Diese Sperre wird jedes Mal aufgehoben, wenn ein nicht beschworener Verbündeter auf dem Schlachtfeld besiegt oder aus irgendeinem Grund geopfert wird.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "Valhallas Güte",
+                "SkillDescription": "Der Spieler erhält 3 Ladungen. Bestimmte Fertigkeiten werden davon beeinflusst und können Ladungen verbrauchen. Eine Einheit kann maximal 3 Ladungen speichern, und alle Ladungen werden einer Einheit entzogen, die das Schlachtfeld verlässt.\n\nGewähre dann sofort allen anderen Verbündeten, die in den nächsten Zügen 1 oder mehr Gegner mit Angriffen besiegt haben, einen zusätzlichen Zug, indem du ihre aktuelle ZE verringerst. Aktive Fertigkeiten, die Züge gewähren, können von den betroffenen Verbündeten erst genutzt werden, nachdem sie ihren Zug hatten; diese Fertigkeit kann in solchen Zügen eingesetzt werden. Alle anderen Verbündeten auf dem Schlachtfeld, die 0 Gegner durch Angriffe besiegt haben, erhalten Superschleichen und Intensive Wut. Intensive Wut erhöht den Angriff einer Einheit für ihre nächsten 3 Züge auf das 1,5-Fache und überschreibt bestehende Schwäche- oder Wut-Effekte. Sie kann nicht durch andere Wut-Effekte überschrieben werden, wohl aber durch Schwäche-Effekte.\n\nNur einsetzbar, wenn der Anwender keine Ladungen gespeichert hat. Einmal pro Kampf einsetzbar.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "Oberste Walküre",
+                "SkillDescription": "Diese Einheit kann nicht vom Schlachtfeld zu den Verstärkungen geschickt werden.\n\nDie Angriffe dieser Einheit ignorieren Schadensminderungseffekte.\n\nDiese Einheit tritt mit Befestigt, 1 Ladung, Schutz vor Verbrennung, Schutz vor Schlaf, Schutz vor Gift und Superschleichen in den Kampf ein. Superschleichen überschreibt andere Statuseffekte. Einheiten mit Superschleichen ignorieren Angriffe der Gegner, die mehr als 1 Ziel schädigen würden. Superschleichen wird entfernt, nachdem seit ihrer Aktivierung 3 gegnerische Angriffe ignoriert wurden, und kann durch andere Statuseffekte überschrieben werden, außer durch normale Schleichen. Schaden hebt Superschleichen nicht auf.\n\nWenn diese Einheit einen nicht beschworenen Gegner mit einem Angriff besiegt, stiehlt sie dem gegnerischen Team bis zu 3 Geist.\n\nImmer wenn ein nicht beschworener Gegner auf dem Schlachtfeld besiegt oder aus irgendeinem Grund geopfert wird, während diese Einheit aufgeladen ist, verbraucht diese Einheit sofort eine Ladung, um ihre ZE auf 0 zu senken. Effekte, die die ZE-Reihenfolge beeinflussen, können den zusätzlichen Zug unterbrechen (z. B. Betäubungen, die auf das Ziel mit der niedrigsten ZE abzielen)."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Vorpal-Klinge": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "Valhalla-Umarmung": {
+                    "BaseWeight": 500
+                },
+                "Valhallas Güte": {
+                    "BaseWeight": 250
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss03": {
+        "Name": "Mega-Brunhild",
+        "FullName": "Mega-Brunhild",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Großschwert",
+        "forFilter_Element": "Death",
+        "Element": "Schatten",
+        "Cost": 999,
+        "Atk_Base": 3000,
+        "Hp_Base": 178000,
+        "Speed": 628,
+        "Power": 2316000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "Vorpal-Klinge",
+                "SkillDescription": "1000% Schaden an einem zufälligen Gegner. Entfernt alle Statuseffekte Verbrennung und Vergiftung (einschließlich Schwerer Brand und Tödliches Gift) vom Anwender. Anschließend erhält der Anwender einen Schutz gegen Verbrennung, einen Schutz gegen Schlaf und einen Schutz gegen Vergiftung. Jeder Schutz verhindert einmalig, dass der jeweilige Effekt ausgelöst wird, und wird danach entfernt. Identische Schutze können nicht gestapelt werden.\n\nWenn dieser Angriff ein Ziel trifft, das weder ein Boss noch ein Flüchtiger ist, und dieses Ziel nach dem Schaden noch 10% oder weniger seiner maximalen LP übrig hat, wird dieses Ziel sofort besiegt (im Erfolgsfall gilt der Anwender als derjenige, der das Ziel mit einem Angriff besiegt hat). Dieser Effekt ignoriert passive Rache-Fertigkeiten, passive Wiederbelebung-Fertigkeiten sowie alle passiven Fertigkeiten oder Effekte aktiver Fertigkeiten, die verhindern würden, dass der Gegner besiegt wird.",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "Valhalla-Umarmung",
+                "SkillDescription": "Der Anwender stiehlt allen Gegnern auf dem Schlachtfeld alle Schleichschilde, Gift-Schutze und Soforttod-Schutze. Anschließend stiehlt er für jeden Gegner auf dem Schlachtfeld bis zu 1 Geist vom gegnerischen Team. Die gestohlenen Effekte werden den Zielen auch dann entfernt, wenn der Anwender sie bereits besaß.\n\nAnschließend verleiht er 2 zufälligen Gegnern für 200 ZE den Statuseffekt Mega-Gift. Dieser überschreibt andere Statuseffekte auf diesen Einheiten. Mega-Gift verursacht das 20-Fache des Schadens von normalem Gift und kann nicht durch normales Gift oder Super-Gift überschrieben werden.\n\nDiese Fertigkeit wird nach dem Einsatz für 50 ZE gesperrt. Diese Sperre wird jedes Mal aufgehoben, wenn ein nicht beschworener Verbündeter auf dem Schlachtfeld besiegt oder aus irgendeinem Grund geopfert wird.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "Valhallas Güte",
+                "SkillDescription": "Der Spieler erhält 3 Ladungen. Bestimmte Fertigkeiten werden davon beeinflusst und können Ladungen verbrauchen. Eine Einheit kann maximal 3 Ladungen speichern, und alle Ladungen werden einer Einheit entzogen, die das Schlachtfeld verlässt.\n\nGewähre dann sofort allen anderen Verbündeten, die in den nächsten Zügen 1 oder mehr Gegner mit Angriffen besiegt haben, einen zusätzlichen Zug, indem du ihre aktuelle ZE verringerst. Aktive Fertigkeiten, die Züge gewähren, können von den betroffenen Verbündeten erst genutzt werden, nachdem sie ihren Zug hatten; diese Fertigkeit kann in solchen Zügen eingesetzt werden. Alle anderen Verbündeten auf dem Schlachtfeld, die 0 Gegner durch Angriffe besiegt haben, erhalten Superschleichen und Intensive Wut. Intensive Wut erhöht den Angriff einer Einheit für ihre nächsten 3 Züge auf das 1,5-Fache und überschreibt bestehende Schwäche- oder Wut-Effekte. Sie kann nicht durch andere Wut-Effekte überschrieben werden, wohl aber durch Schwäche-Effekte.\n\nNur einsetzbar, wenn der Anwender keine Ladungen gespeichert hat. Einmal pro Kampf einsetzbar.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "Oberste Walküre",
+                "SkillDescription": "Diese Einheit kann nicht vom Schlachtfeld zu den Verstärkungen geschickt werden.\n\nDie Angriffe dieser Einheit ignorieren Schadensminderungseffekte.\n\nDiese Einheit tritt mit Befestigt, 1 Ladung, Schutz vor Verbrennung, Schutz vor Schlaf, Schutz vor Gift und Superschleichen in den Kampf ein. Superschleichen überschreibt andere Statuseffekte. Einheiten mit Superschleichen ignorieren Angriffe der Gegner, die mehr als 1 Ziel schädigen würden. Superschleichen wird entfernt, nachdem seit ihrer Aktivierung 3 gegnerische Angriffe ignoriert wurden, und kann durch andere Statuseffekte überschrieben werden, außer durch normale Schleichen. Schaden hebt Superschleichen nicht auf.\n\nWenn diese Einheit einen nicht beschworenen Gegner mit einem Angriff besiegt, stiehlt sie dem gegnerischen Team bis zu 3 Geist.\n\nImmer wenn ein nicht beschworener Gegner auf dem Schlachtfeld besiegt oder aus irgendeinem Grund geopfert wird, während diese Einheit aufgeladen ist, verbraucht diese Einheit sofort eine Ladung, um ihre ZE auf 0 zu senken. Effekte, die die ZE-Reihenfolge beeinflussen, können den zusätzlichen Zug unterbrechen (z. B. Betäubungen, die auf das Ziel mit der niedrigsten ZE abzielen)."
+            },
+            {
+                "SkillCodename": "PoeticFightingPassiveABrunhildRegularBoss",
+                "SkillTitle": "Brawl-Maid",
+                "SkillDescription": "Wenn diese Einheit durch einen feindlichen Angriff oder einen Statuseffekt besiegt würde, während sie mehr als 1 LP hat, überlebt sie stattdessen mit 1 LP.\n\nSolange sich ein vergifteter Gegner auf dem Schlachtfeld befindet, kann diese Einheit nicht betäubt werden.\n\nWenn diese Einheit durch einen Angriff Schaden erleidet und bis nach Ende des Zuges überlebt, erhalten Verbündete 1 Spirit.\n\nImmer wenn ein nicht beschworener Gegner auf dem Schlachtfeld besiegt oder aus irgendeinem Grund geopfert wird, erhält diese Einheit den Status Gefestigt. Eine gefestigte Einheit hat eine Schadensreduzierung von 50% bei Angriffen. Diese Reduzierung kann nicht von Angriffen ignoriert werden, die den Status Gefestigt nicht ausdrücklich ignorieren. Der Status Gefestigt wird entfernt, nachdem er den Schaden seit seiner Anwendung dreimal reduziert hat, und wird zurückgesetzt, wenn er erneut angewendet wird. Dies ist kein Statuseffekt."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Vorpal-Klinge": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "Valhalla-Umarmung": {
+                    "BaseWeight": 500
+                },
+                "Valhallas Güte": {
+                    "BaseWeight": 250
+                }
+            }
+        }
     }
 }

@@ -57689,5 +57689,582 @@
                 }
             }
         }
+    },
+    "OdinDarkBoss01": {
+        "Name": "Odin",
+        "FullName": "Odin",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Lance",
+        "forFilter_Element": "Death",
+        "Element": "Obscurité",
+        "Cost": 999,
+        "Atk_Base": 1257,
+        "Hp_Base": 20000,
+        "Speed": 610,
+        "Power": 315420,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "Frappe Corbeau",
+                "SkillDescription": "200% de dégâts à 1 ennemi, et 200% de plus par le nombre de fois que l'utilisateur a touché un ennemi empoisonné avec une attaque sur le champ de bataille (maximum de 1000% au total après avoir empoisonné 4 ennemis avec des attaques).\n\nPuis vole 1 Essence à l'équipe ennemie par ennemi empoisonné du champ de bataille autre que la cible.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "Tempête Hypnose",
+                "SkillDescription": "250% de dégâts à tous les ennemis et 250% de plus par le nombre de fois que cette compétence a déjà été utilisée sur le champ de bataille (maximum de 1000% de dégâts totaux).\n\nTous les ennemis empoisonnés touchés sont Hypnotisés s'il n'y avait pas d'ennemis Hypnotisés sur le champ de bataille au début du tour. Un ennemi Hypnotisé utilisera son prochain tour pour donner son tour à l'Hyptotiseur et le Purifier (le tour sera perdu comme s'il était endormi). L'Hypnose de cette unité prendra ensuite fin. L'Hypnose n'est pas un effet de statut et ne peut être retiré par les compétences de Purification, mais sera annulé si l'Hypnotiseur est vaincu ou quitte le champ de bataille. L'Hypnose échouera contre les unités Boss.\n\nUtilisable si 2+ ennemis du champ de bataille sont Empoisonnés. Cette compétence se verrouille pendant 50TU après son utilisation.",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "Plumes Corrompantes",
+                "SkillDescription": "Retire toutes les Protections Poison et les effets de statut de Brûlure (y compris la Méga Brûlure Soin) des unités ennemies du champ de bataille.\n\nPuis inflige l'effet de statut de Méga Poison à tous les ennemis pendant 200TU. Ceci remplacera les autres effets de statut sur ces unités. Le Méga Poison inflige 20 fois plus de dégâts que le Poison normal et ne peut être remplacé par le Poison normal ou le Super Poison.\n\nCette compétence se verrouille pendant 25TU après son utilisation.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "Odin Éclipsée",
+                "SkillDescription": "Cette unité survit avec 1 PV au lieu d'être vaincue par une attaque ou un effet de statut ennemi si elle possède plus de 1PV.\n\nCette unité ne peut être renvoyée vers les renforts depuis le champ de bataille. Cette unité ne peut être Étourdie s'il y a un autre allié sur le champ de bataille.\n\nAprès la fin de chaque tour, si moins de 2 ennemis du champ de bataille sont Empoisonnés, cette unité inflige l'effet de statut de Méga Poison à un ennemi aléatoire non-empoisonné du champ de bataille pendant 200TU.\n\nLes attaques de cette unité la soigne d'une valeur de 1% des dégâts totaux infligés, ignorent les effets de réduction de dégâts, et tout effet d'ennemis non-boss qui empêcherait les cibles d'être vaincues.\n\nTous les ennemis non-empoisonnés du champ de bataille subissent une Contre Embuscade lorsque cette unité vainc un nombre quelconque d'ennemis avec une attaque sur le champ de bataille. Lorsqu'une unité avec une Contre Embuscade prend son tour et survit jusqu'à la fin de ce tour, 2 unités aléatoires de l'équipe adversaire prendront les prochains tours en réduisant leurs TU actuels, puis la Contre Embuscade sera retirée. Ces réductions de TU peuvent être déclenchées avant ou après d'autres effets ajustant l'ordre des tours. La Contre Embuscade n'est pas un effet de statut. Les Contre Embuscades ne peuvent être empilées, appliquées aux unités boss et ne peuvent être purifiées. Une Contre Embuscade est retirée d'une unité vaincue ou qui quitte le champ de bataille."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Frappe Corbeau": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Tempête Hypnose": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Plumes Corrompantes": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "OdinDarkBoss03": {
+        "Name": "Méga Odin",
+        "FullName": "Méga Odin",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Lance",
+        "forFilter_Element": "Death",
+        "Element": "Obscurité",
+        "Cost": 999,
+        "Atk_Base": 2900,
+        "Hp_Base": 232000,
+        "Speed": 610,
+        "Power": 2958000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "Frappe Corbeau",
+                "SkillDescription": "200% de dégâts à 1 ennemi, et 200% de plus par le nombre de fois que l'utilisateur a touché un ennemi empoisonné avec une attaque sur le champ de bataille (maximum de 1000% au total après avoir empoisonné 4 ennemis avec des attaques).\n\nPuis vole 1 Essence à l'équipe ennemie par ennemi empoisonné du champ de bataille autre que la cible.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "Tempête Hypnose",
+                "SkillDescription": "250% de dégâts à tous les ennemis et 250% de plus par le nombre de fois que cette compétence a déjà été utilisée sur le champ de bataille (maximum de 1000% de dégâts totaux).\n\nTous les ennemis empoisonnés touchés sont Hypnotisés s'il n'y avait pas d'ennemis Hypnotisés sur le champ de bataille au début du tour. Un ennemi Hypnotisé utilisera son prochain tour pour donner son tour à l'Hyptotiseur et le Purifier (le tour sera perdu comme s'il était endormi). L'Hypnose de cette unité prendra ensuite fin. L'Hypnose n'est pas un effet de statut et ne peut être retiré par les compétences de Purification, mais sera annulé si l'Hypnotiseur est vaincu ou quitte le champ de bataille. L'Hypnose échouera contre les unités Boss.\n\nUtilisable si 2+ ennemis du champ de bataille sont Empoisonnés. Cette compétence se verrouille pendant 50TU après son utilisation.",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "Plumes Corrompantes",
+                "SkillDescription": "Retire toutes les Protections Poison et les effets de statut de Brûlure (y compris la Méga Brûlure Soin) des unités ennemies du champ de bataille.\n\nPuis inflige l'effet de statut de Méga Poison à tous les ennemis pendant 200TU. Ceci remplacera les autres effets de statut sur ces unités. Le Méga Poison inflige 20 fois plus de dégâts que le Poison normal et ne peut être remplacé par le Poison normal ou le Super Poison.\n\nCette compétence se verrouille pendant 25TU après son utilisation.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "Odin Éclipsée",
+                "SkillDescription": "Cette unité survit avec 1 PV au lieu d'être vaincue par une attaque ou un effet de statut ennemi si elle possède plus de 1PV.\n\nCette unité ne peut être renvoyée vers les renforts depuis le champ de bataille. Cette unité ne peut être Étourdie s'il y a un autre allié sur le champ de bataille.\n\nAprès la fin de chaque tour, si moins de 2 ennemis du champ de bataille sont Empoisonnés, cette unité inflige l'effet de statut de Méga Poison à un ennemi aléatoire non-empoisonné du champ de bataille pendant 200TU.\n\nLes attaques de cette unité la soigne d'une valeur de 1% des dégâts totaux infligés, ignorent les effets de réduction de dégâts, et tout effet d'ennemis non-boss qui empêcherait les cibles d'être vaincues.\n\nTous les ennemis non-empoisonnés du champ de bataille subissent une Contre Embuscade lorsque cette unité vainc un nombre quelconque d'ennemis avec une attaque sur le champ de bataille. Lorsqu'une unité avec une Contre Embuscade prend son tour et survit jusqu'à la fin de ce tour, 2 unités aléatoires de l'équipe adversaire prendront les prochains tours en réduisant leurs TU actuels, puis la Contre Embuscade sera retirée. Ces réductions de TU peuvent être déclenchées avant ou après d'autres effets ajustant l'ordre des tours. La Contre Embuscade n'est pas un effet de statut. Les Contre Embuscades ne peuvent être empilées, appliquées aux unités boss et ne peuvent être purifiées. Une Contre Embuscade est retirée d'une unité vaincue ou qui quitte le champ de bataille."
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDarkBoss",
+                "SkillTitle": "Sagesse Céleste",
+                "SkillDescription": "Cette unité entre en bataille avec une Protection Sommeil, une Protection Brûlure et une Protection Poison. Chaque Protection empêche l'application de son effet nommé une fois, puis est retirée. Les Protections Identiques ne peuvent être empilées.\n\nAprès son entrée sur le champ de bataille et pendant 50TU, cette unité bénéficie d'une réduction de 50% des dégâts provenant d'attaques.\n\nÀ chaque fois qu'un ennemi prend son tour tant qu'il y a 2+ ennemis empoisonnés, les TU de cette unité seront réduits à 0. Cette réduction de TU ne peut être à nouveau déclenchée pendant 50TU si elle est utilisée 3 fois en 10TU. Cette réduction de TU peut être déclenchée avant ou après d'autres effets qui ajustent l'ordre des tours."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Frappe Corbeau": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Tempête Hypnose": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Plumes Corrompantes": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss01": {
+        "Name": "Fafnir",
+        "FullName": "Fafnir",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "G.Hache",
+        "forFilter_Element": "Death",
+        "Element": "Obscurité",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 235,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "Lame Gavante",
+                "SkillDescription": "500% de dégâts à 1 ennemi. Cette attaque ignore tout effet d'ennemis non-boss qui empêcherait la cible d'être vaincue.\n\nPuis, tous les autres alliés prennent les prochains tours en réduisant leurs TU actuels lorsque cette attaque touche un ennemi Empoisonné. L'utilisateur ne peut que déclencher cet effet avec succès 3 fois depuis son entrée sur le champ de bataille. Les Compétences Actives qui donnent des tours ne peuvent être utilisées par tout allié affecté jusqu'à ce qu'il ait pris son tour, mais cette compétence peut être utilisée lors de tels tours.",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "Égide Crépusculaire",
+                "SkillDescription": "Tous les alliés du champ de bataille gagnent la Super Furtivité et un Bouclier Furtif.\n\nPuis tous les alliés du champ de bataille ayant vaincu 1+ ennemi par attaques deviendront Fortifiés.\n\nUtilisable si 2+ alliés du champ de bataille ne possèdent pas l'effet de statut de Furtivité. Utilisable 5 fois par bataille.\n\nLa Super Furtivité remplacera les autres effets de statut. Les unité Super Furtives ignorent les attaques ennemies qui infligeraient des dégâts à plus de 1 cible. La Super Furtivité sera retirée après avoir ignoré 3 attaques ennemies depuis son application, et peut être remplacée par d'autres effets de statut, à l'exception de la Furtivité normale. Les dégâts ne retireront pas la Super Furtivité. Les Boucliers Furtifs empêchent l'application du prochain effet de statut autre que la Furtivité qu'une unité subirait tout en étant Furtive.",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "Lune Toxique",
+                "SkillDescription": "1000% dégâts à 2 ennemis aléatoires.\n\nLa Brûlure (y compris la Méga Brûlure Soin) sera retirée aux ennemis ayant subi des dégâts par cette attaque, et ils subiront l'effet de statut de Méga Poison pendant 200TU. Ceci remplacera les autres effets de statut sur ces unités. Le Méga Poison inflige 20 fois plus de dégâts que le Poison normal et ne peut être remplacé par le Poison normal ou le Super Poison.\n\nUtilisable si 2+ ennemis du champ de bataille ne sont pas Empoisonnés. Cette compétence se verrouille pendant 50TU si elle est utilisée 3 fois en 10TU.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "Monstre Purgatorial",
+                "SkillDescription": "Cette unité ne peut être Étourdie et ne peut être renvoyée vers les renforts depuis le champ de bataille.\n\nLes attaques de cette unité ignorent les effets de réduction de dégâts, ne peuvent être redirigées par les Gardiens et peuvent toucher les cibles possédant l'effet de statut de Furtivité ou un effet passif qui ignore les attaques à cibles multiples.\n\nAprès son entrée en bataille, cette unité ne peut être Brûlée pendant 50TU.\nCette unité est Fortifiée à la fin de chacun des 3 premiers tours de cette unité sur le champ de bataille.\nUne unité Fortifiée bénéficie d'une réduction de 50% des dégâts provenant d'attaques. Cette réduction ne peut être ignorée par les attaques qui n'ignorent pas spécifiquement la Fortification. La Fortification sera retirée après avoir réduit des dégâts à 3 reprises depuis son application, et sera réinitialisée si elle est à nouveau appliquée. Ceci n'est pas un effet de statut."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Lame Gavante": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Égide Crépusculaire": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "Lune Toxique": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss03": {
+        "Name": "Méga Fafnir",
+        "FullName": "Méga Fafnir",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "G.Hache",
+        "forFilter_Element": "Death",
+        "Element": "Obscurité",
+        "Cost": 999,
+        "Atk_Base": 3500,
+        "Hp_Base": 178000,
+        "Speed": 235,
+        "Power": 2346000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "Lame Gavante",
+                "SkillDescription": "500% de dégâts à 1 ennemi. Cette attaque ignore tout effet d'ennemis non-boss qui empêcherait la cible d'être vaincue.\n\nPuis, tous les autres alliés prennent les prochains tours en réduisant leurs TU actuels lorsque cette attaque touche un ennemi Empoisonné. L'utilisateur ne peut que déclencher cet effet avec succès 3 fois depuis son entrée sur le champ de bataille. Les Compétences Actives qui donnent des tours ne peuvent être utilisées par tout allié affecté jusqu'à ce qu'il ait pris son tour, mais cette compétence peut être utilisée lors de tels tours.",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "Égide Crépusculaire",
+                "SkillDescription": "Tous les alliés du champ de bataille gagnent la Super Furtivité et un Bouclier Furtif.\n\nPuis tous les alliés du champ de bataille ayant vaincu 1+ ennemi par attaques deviendront Fortifiés.\n\nUtilisable si 2+ alliés du champ de bataille ne possèdent pas l'effet de statut de Furtivité. Utilisable 5 fois par bataille.\n\nLa Super Furtivité remplacera les autres effets de statut. Les unité Super Furtives ignorent les attaques ennemies qui infligeraient des dégâts à plus de 1 cible. La Super Furtivité sera retirée après avoir ignoré 3 attaques ennemies depuis son application, et peut être remplacée par d'autres effets de statut, à l'exception de la Furtivité normale. Les dégâts ne retireront pas la Super Furtivité. Les Boucliers Furtifs empêchent l'application du prochain effet de statut autre que la Furtivité qu'une unité subirait tout en étant Furtive.",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "Lune Toxique",
+                "SkillDescription": "1000% dégâts à 2 ennemis aléatoires.\n\nLa Brûlure (y compris la Méga Brûlure Soin) sera retirée aux ennemis ayant subi des dégâts par cette attaque, et ils subiront l'effet de statut de Méga Poison pendant 200TU. Ceci remplacera les autres effets de statut sur ces unités. Le Méga Poison inflige 20 fois plus de dégâts que le Poison normal et ne peut être remplacé par le Poison normal ou le Super Poison.\n\nUtilisable si 2+ ennemis du champ de bataille ne sont pas Empoisonnés. Cette compétence se verrouille pendant 50TU si elle est utilisée 3 fois en 10TU.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "Monstre Purgatorial",
+                "SkillDescription": "Cette unité ne peut être Étourdie et ne peut être renvoyée vers les renforts depuis le champ de bataille.\n\nLes attaques de cette unité ignorent les effets de réduction de dégâts, ne peuvent être redirigées par les Gardiens et peuvent toucher les cibles possédant l'effet de statut de Furtivité ou un effet passif qui ignore les attaques à cibles multiples.\n\nAprès son entrée en bataille, cette unité ne peut être Brûlée pendant 50TU.\nCette unité est Fortifiée à la fin de chacun des 3 premiers tours de cette unité sur le champ de bataille.\nUne unité Fortifiée bénéficie d'une réduction de 50% des dégâts provenant d'attaques. Cette réduction ne peut être ignorée par les attaques qui n'ignorent pas spécifiquement la Fortification. La Fortification sera retirée après avoir réduit des dégâts à 3 reprises depuis son application, et sera réinitialisée si elle est à nouveau appliquée. Ceci n'est pas un effet de statut."
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegularBoss",
+                "SkillTitle": "Domaine du Monstre",
+                "SkillDescription": "Cette unité survit avec 1 PV au lieu d'être vaincue par une attaque ou un effet de statut ennemi si elle possède plus de 1PV.\n\nÀ chaque fois qu'un ennemi touche un allié non-Gardien avec une attaque, cet ennemi subira le Méga Poison pendant 200TU et sera Affaibli. Ceci se déclenche une fois par allié non-Gardien touché. L'Attaque des unités Affaiblies est réduite de 25% jusqu'à la fin de leurs prochains tours. L'effet d'Affaiblissement peut être réduit si l'Attaque des unités affectées est augmentée par d'autres effets et peut être remplacé par les effets d'Enragé.\n\nLorsque cette unité entre en bataille, s'il y a au moins 5 unités non-invoquées dans l'équipe ennemie (y compris les renforts), cette unité ajoute 1 Imposteur par allié de type Obscure ou Terre du champ de bataille à un emplacement aléatoire au sein des renforts ennemis."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Lame Gavante": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Égide Crépusculaire": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "Lune Toxique": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss01": {
+        "Name": "Brunhild",
+        "FullName": "Brunhild",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Grande Épée",
+        "forFilter_Element": "Death",
+        "Element": "Obscurité",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 628,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "Bord Vorpal",
+                "SkillDescription": "1000% de dégâts à 1 ennemi aléatoire. Retire tout effet de statut de Brûlure et Poison (y compris la Brûlure Torride et le Poison Létal) de l'utilisateur. Puis l'utilisateur gagne une Protection Brûlure, une Protection Sommeil et une Protection Poison. Chaque Protection empêche l'application de son effet nommé une fois, puis est retirée. Les Protections Identiques ne peuvent être empilées.\n\nLorsque cette attaque touche une cible non-boss, non-Éphémère et les PV restants de cette cible sont à 10% voire moins après les dégâts, cette cible est immédiatement vaincue (l'utilisateur sera considéré avoir vaincu cette cible avec une attaque s'il y parvient). Cet effet ignore les compétences passives de Vengeance et Résurrection et toute compétence passive ou effet de compétences actives qui empêcherait l'ennemi d'être vaincu.",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "Étreinte de Valhalla",
+                "SkillDescription": "L'utilisateur vole tous les Boucliers Furtifs, Protections Poison et Protections Mort Instantanée de tous les ennemis du champ de bataille. Puis vole 1 Essence à l'équipe ennemie par ennemi présent sur le champ de bataille. Les effets volés seront retirés des cibles même si l'utilisateur les possèdent déjà.\n\nInflige ensuite l'effet de statut de Méga Poison à 2 ennemis aléatoires pendant 200TU. Ceci remplacera les autres effets de statut sur ces unités. Le Méga Poison inflige 20 fois plus de dégâts que le Poison normal et ne peut être remplacé par le Poison normal ou le Super Poison.\n\nCette compétence se verrouille pendant 50TU après son utilisation. Déverrouillé à chaque fois qu'un allié non-invoqué du champ de bataille est vaincu ou sacrifié par une source quelconque.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "Bonté de Valhalla",
+                "SkillDescription": "L'utilisateur gagne 3 Charges. Certaines compétences sont affectées par les Charges et peuvent en consommer. Une unité peut conserver un maximum de 3 charges, et toutes les charges sont retirées d'une unité qui quitte le champ de bataille.\n\nPuis donne immédiatement à tous les autres alliés ayant vaincu 1+ ennemis par attaques les prochains tours en réduisant leurs TU actuels à 0. Les Compétences Actives qui donnent des tours ne peuvent être utilisées par tout allié affecté jusqu'à ce qu'il ait pris son tour, mais cette compétence peut être utilisée lors de tels tours. Tous les autres alliés du champ de bataille ayant vaincu 0 ennemi par attaques gagnent la Super Furtivité et la Rage Intense. La Rage Intense amplifie l'Attaque d'une unité de 1,5 fois durant ses 3 prochains tours, et remplacera les effets d'Affaiblissement ou d'Enragé existants. Elle ne peut être remplacée par d'autres effets d'Enragé mais peut l'être par les effets d'Affaiblissement.\n\nUtilisable seulement si le lanceur ne possède pas de Charges en conserve. Utilisable une fois par bataille.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "Valkyrie Suprême",
+                "SkillDescription": "Cette unité ne peut être renvoyée vers les renforts depuis le champ de bataille.\n\nLes attaques de cette unité ignorent les effets de réduction de dégâts.\n\nCette unité entre en bataille Fortifiée, avec 1 Charge, une Protection Brûlure, une Protection Sommeil, une Protection Poison, et la Super Furtivité. La Super Furtivité remplacera les autres effets de statut. Les unité Super Furtives ignorent les attaques ennemies qui infligeraient des dégâts à plus de 1 cible. La Super Furtivité sera retirée après avoir ignoré 3 attaques ennemies depuis son application, et peut être remplacée par d'autres effets de statut, à l'exception de la Furtivité normale. Les dégâts ne retireront pas la Super Furtivité.\n\nLorsque cette unité vainc un ennemi non-invoqué avec une attaque, cette unité vole jusqu'à 3 Essences à l'équipe ennemie.\n\nChaque fois qu'un ennemi non-invoqué du champ de bataille est vaincu ou sacrifié par une source quelconque lorsque cette unité est Chargée, cette unité consommera immédiatement une charge pour que ses TU soient réduits à 0. Les effets qui influencent l'ordre des TU peuvent interrompre le tour extra (par ex. les Étourdissements ciblant la cible aux TU les plus bas)."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Bord Vorpal": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "Étreinte de Valhalla": {
+                    "BaseWeight": 500
+                },
+                "Bonté de Valhalla": {
+                    "BaseWeight": 250
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss03": {
+        "Name": "Méga Brunhild",
+        "FullName": "Méga Brunhild",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Grande Épée",
+        "forFilter_Element": "Death",
+        "Element": "Obscurité",
+        "Cost": 999,
+        "Atk_Base": 3000,
+        "Hp_Base": 178000,
+        "Speed": 628,
+        "Power": 2316000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "Bord Vorpal",
+                "SkillDescription": "1000% de dégâts à 1 ennemi aléatoire. Retire tout effet de statut de Brûlure et Poison (y compris la Brûlure Torride et le Poison Létal) de l'utilisateur. Puis l'utilisateur gagne une Protection Brûlure, une Protection Sommeil et une Protection Poison. Chaque Protection empêche l'application de son effet nommé une fois, puis est retirée. Les Protections Identiques ne peuvent être empilées.\n\nLorsque cette attaque touche une cible non-boss, non-Éphémère et les PV restants de cette cible sont à 10% voire moins après les dégâts, cette cible est immédiatement vaincue (l'utilisateur sera considéré avoir vaincu cette cible avec une attaque s'il y parvient). Cet effet ignore les compétences passives de Vengeance et Résurrection et toute compétence passive ou effet de compétences actives qui empêcherait l'ennemi d'être vaincu.",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "Étreinte de Valhalla",
+                "SkillDescription": "L'utilisateur vole tous les Boucliers Furtifs, Protections Poison et Protections Mort Instantanée de tous les ennemis du champ de bataille. Puis vole 1 Essence à l'équipe ennemie par ennemi présent sur le champ de bataille. Les effets volés seront retirés des cibles même si l'utilisateur les possèdent déjà.\n\nInflige ensuite l'effet de statut de Méga Poison à 2 ennemis aléatoires pendant 200TU. Ceci remplacera les autres effets de statut sur ces unités. Le Méga Poison inflige 20 fois plus de dégâts que le Poison normal et ne peut être remplacé par le Poison normal ou le Super Poison.\n\nCette compétence se verrouille pendant 50TU après son utilisation. Déverrouillé à chaque fois qu'un allié non-invoqué du champ de bataille est vaincu ou sacrifié par une source quelconque.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "Bonté de Valhalla",
+                "SkillDescription": "L'utilisateur gagne 3 Charges. Certaines compétences sont affectées par les Charges et peuvent en consommer. Une unité peut conserver un maximum de 3 charges, et toutes les charges sont retirées d'une unité qui quitte le champ de bataille.\n\nPuis donne immédiatement à tous les autres alliés ayant vaincu 1+ ennemis par attaques les prochains tours en réduisant leurs TU actuels à 0. Les Compétences Actives qui donnent des tours ne peuvent être utilisées par tout allié affecté jusqu'à ce qu'il ait pris son tour, mais cette compétence peut être utilisée lors de tels tours. Tous les autres alliés du champ de bataille ayant vaincu 0 ennemi par attaques gagnent la Super Furtivité et la Rage Intense. La Rage Intense amplifie l'Attaque d'une unité de 1,5 fois durant ses 3 prochains tours, et remplacera les effets d'Affaiblissement ou d'Enragé existants. Elle ne peut être remplacée par d'autres effets d'Enragé mais peut l'être par les effets d'Affaiblissement.\n\nUtilisable seulement si le lanceur ne possède pas de Charges en conserve. Utilisable une fois par bataille.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "Valkyrie Suprême",
+                "SkillDescription": "Cette unité ne peut être renvoyée vers les renforts depuis le champ de bataille.\n\nLes attaques de cette unité ignorent les effets de réduction de dégâts.\n\nCette unité entre en bataille Fortifiée, avec 1 Charge, une Protection Brûlure, une Protection Sommeil, une Protection Poison, et la Super Furtivité. La Super Furtivité remplacera les autres effets de statut. Les unité Super Furtives ignorent les attaques ennemies qui infligeraient des dégâts à plus de 1 cible. La Super Furtivité sera retirée après avoir ignoré 3 attaques ennemies depuis son application, et peut être remplacée par d'autres effets de statut, à l'exception de la Furtivité normale. Les dégâts ne retireront pas la Super Furtivité.\n\nLorsque cette unité vainc un ennemi non-invoqué avec une attaque, cette unité vole jusqu'à 3 Essences à l'équipe ennemie.\n\nChaque fois qu'un ennemi non-invoqué du champ de bataille est vaincu ou sacrifié par une source quelconque lorsque cette unité est Chargée, cette unité consommera immédiatement une charge pour que ses TU soient réduits à 0. Les effets qui influencent l'ordre des TU peuvent interrompre le tour extra (par ex. les Étourdissements ciblant la cible aux TU les plus bas)."
+            },
+            {
+                "SkillCodename": "PoeticFightingPassiveABrunhildRegularBoss",
+                "SkillTitle": "Demoiselle Baston",
+                "SkillDescription": "Cette unité survit avec 1 PV au lieu d'être vaincue par une attaque ou un effet de statut ennemi si elle possède plus de 1PV.\n\nCette unité ne peut être Étourdie tant qu'il y a un ennemi empoisonné sur le champ de bataille.\n\nLes Alliés gagnent 1 Essence si cette unité subit des dégâts d'une attaque et survit jusqu'après la fin du tour.\n\nCette unité est Fortifiée à chaque fois qu'une unité non-invoquée du champ de bataille est vaincue ou sacrifiée par une source quelconque.Une unité Fortifiée bénéficie d'une réduction de 50% des dégâts provenant d'attaques. Cette réduction ne peut être ignorée par les attaques qui n'ignorent pas spécifiquement la Fortification. La Fortification sera retirée après avoir réduit des dégâts à 3 reprises depuis son application, et sera réinitialisée si elle est à nouveau appliquée. Ceci n'est pas un effet de statut."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Bord Vorpal": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "Étreinte de Valhalla": {
+                    "BaseWeight": 500
+                },
+                "Bonté de Valhalla": {
+                    "BaseWeight": 250
+                }
+            }
+        }
     }
 }

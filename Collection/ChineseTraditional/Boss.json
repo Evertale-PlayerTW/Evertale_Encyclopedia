@@ -57667,5 +57667,582 @@
                 }
             }
         }
+    },
+    "OdinDarkBoss01": {
+        "Name": "奧丁",
+        "FullName": "奧丁",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "長槍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 1257,
+        "Hp_Base": 20000,
+        "Speed": 610,
+        "Power": 315420,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "渡鴉突襲",
+                "SkillDescription": "對1個敵人造成200%的傷害，使用者進場後每成功對處於中毒狀態的敵人造成一次傷害，傷害上升200%，至多上升為1000%；除目標外，敵方場上每存在1個處於中毒狀態的單位，抽取敵方1點靈氣。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "魔眼解放",
+                "SkillDescription": "對場上所有敵人造成250%的傷害，使用者進場後每使用過此技能一次，傷害上升250%，至多上升為1000%。若該回合開始時敵方場上不存在已被洗腦的單位，則洗腦所有受到傷害且處於中毒狀態的敵人。\n被洗腦的單位下一個回合開始時將失去該回合且使用者將被淨化並獲得一個回合，此後洗腦終止。洗腦不屬於狀態效果，無法被淨化，但會因使用者被擊敗或離場而終止。洗腦對BOSS類單位無效。\n僅當敵方場上存在至少2個處於中毒狀態的單位時才可使用。此技能使用後必須等50TU後才能再次使用。",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "群鴉送葬",
+                "SkillDescription": "移除場上所有敵方單位的中毒抵抗與任何燃燒狀態，並使其陷入持續200TU的急性劇毒狀態。此技能使用後必須等25TU後才能再使用。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "黑蝕全能者",
+                "SkillDescription": "若受到超過自己剩餘生命值的傷害，會以1點生命值倖存，僅當受到該傷害前的生命值大於1時才會生效。此單位無法從場上回到援軍隊伍。若己方場上存在其他單位，則此單位不會被眩暈。\n每當任意單位的回合結束時，若敵方場上存在不多於1個處於中毒狀態的單位，則隨機使1個不處於中毒狀態的敵方單位陷入持續200TU的急性劇毒狀態。\n此單位回復所造成傷害1%的生命值。此單位的攻擊無視目標的減傷效果與非BOSS單位防止目標被擊敗的效果或被動技能。\n每當此單位的一次攻擊擊敗場上任意數量的敵方單位後，場上所有不處於中毒狀態的敵方單位獲得背叛標記。每當有被背叛標記的單位獲得回合並在該回合結束時仍然存活，移除背叛標記並使隨機2個該單位的敵方單位TU歸零順次獲得下一回合。一些影響TU的技能效果可能會改變此效果發動的時機。背叛標記不是狀態效果，無法被淨化。有背叛標記的單位被擊敗或離場時會移除背叛標記。背叛標記對BOSS類單位無效且無法疊加。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "渡鴉突襲": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "魔眼解放": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "群鴉送葬": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "OdinDarkBoss03": {
+        "Name": "黑神奧丁",
+        "FullName": "黑神奧丁",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "長槍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 2900,
+        "Hp_Base": 232000,
+        "Speed": 610,
+        "Power": 2958000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "渡鴉突襲",
+                "SkillDescription": "對1個敵人造成200%的傷害，使用者進場後每成功對處於中毒狀態的敵人造成一次傷害，傷害上升200%，至多上升為1000%；除目標外，敵方場上每存在1個處於中毒狀態的單位，抽取敵方1點靈氣。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "魔眼解放",
+                "SkillDescription": "對場上所有敵人造成250%的傷害，使用者進場後每使用過此技能一次，傷害上升250%，至多上升為1000%。若該回合開始時敵方場上不存在已被洗腦的單位，則洗腦所有受到傷害且處於中毒狀態的敵人。\n被洗腦的單位下一個回合開始時將失去該回合且使用者將被淨化並獲得一個回合，此後洗腦終止。洗腦不屬於狀態效果，無法被淨化，但會因使用者被擊敗或離場而終止。洗腦對BOSS類單位無效。\n僅當敵方場上存在至少2個處於中毒狀態的單位時才可使用。此技能使用後必須等50TU後才能再次使用。",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "群鴉送葬",
+                "SkillDescription": "移除場上所有敵方單位的中毒抵抗與任何燃燒狀態，並使其陷入持續200TU的急性劇毒狀態。此技能使用後必須等25TU後才能再使用。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "黑蝕全能者",
+                "SkillDescription": "若受到超過自己剩餘生命值的傷害，會以1點生命值倖存，僅當受到該傷害前的生命值大於1時才會生效。此單位無法從場上回到援軍隊伍。若己方場上存在其他單位，則此單位不會被眩暈。\n每當任意單位的回合結束時，若敵方場上存在不多於1個處於中毒狀態的單位，則隨機使1個不處於中毒狀態的敵方單位陷入持續200TU的急性劇毒狀態。\n此單位回復所造成傷害1%的生命值。此單位的攻擊無視目標的減傷效果與非BOSS單位防止目標被擊敗的效果或被動技能。\n每當此單位的一次攻擊擊敗場上任意數量的敵方單位後，場上所有不處於中毒狀態的敵方單位獲得背叛標記。每當有被背叛標記的單位獲得回合並在該回合結束時仍然存活，移除背叛標記並使隨機2個該單位的敵方單位TU歸零順次獲得下一回合。一些影響TU的技能效果可能會改變此效果發動的時機。背叛標記不是狀態效果，無法被淨化。有背叛標記的單位被擊敗或離場時會移除背叛標記。背叛標記對BOSS類單位無效且無法疊加。"
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDarkBoss",
+                "SkillTitle": "天界睿智",
+                "SkillDescription": "此單位進場時獲得睡眠抵抗、燃燒抵抗與中毒抵抗。各類抵抗會防止一次各自負面狀態效果，之後該類抵抗會被移除。各類抵抗效果次數各自無法疊加。\n此單位進場50TU內受到敵方攻擊的傷害減少50%。\n每當敵方單位回合開始時，若敵方場上存在至少2個處於中毒狀態的單位，則該回合結束後此單位TU歸零立即獲得下一個回合。若此效果在10TU內觸發達到3次，則需要過50TU後才能再次觸發。一些影響TU的技能效果可能會改變此TU減少效果發動的時機。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "渡鴉突襲": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "魔眼解放": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "群鴉送葬": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss01": {
+        "Name": "法夫納",
+        "FullName": "法夫納",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "雙手斧",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 235,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "暴食之刃",
+                "SkillDescription": "對1個敵人造成500%的傷害；若成功對處於中毒狀態的敵人造成傷害，則場上其他己方單位TU歸零，使其順次獲得下一回合。用戶每次進場後，此效果只能觸發3次。此技能無視非BOSS目標防止被擊敗的效果或被動技能在由此技能而獲得的回合無法使用給予其他隊友回合的主動技能。使用者在因此類技能而獲得回合時仍可使用此技能。",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "黃昏結晶",
+                "SkillDescription": "場上所有己方單位獲得匿蹤（3次）狀態與匿蹤護盾效果，並使己方場上所有透過攻擊擊敗過至少1個敵人的單位金屬化。\n僅當己方場上存在至少2個不處於匿蹤狀態的單位時才可使用。此技能在一場戰鬥中只能使用五次。\n處於匿蹤（3次）狀態的單位無視於敵方的多體攻擊。匿蹤（3次）會在無視3次敵方攻擊後被移除，且可被普通匿蹤以外的其他狀態效果覆蓋。即使處於匿蹤（3次）狀態的單位受到傷害此效果也不會被移除。匿蹤護盾效果將防止下一次該單位的匿蹤狀態被其他狀態效果覆蓋。",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "瘋狂之雨",
+                "SkillDescription": "對場上隨機2個敵人造成1000%的傷害。移除受到此攻擊傷害的目標的任何燃燒狀態並使其陷入持續200TU的急性劇毒狀態。\n僅當敵方場上存在至少2個不處於中毒狀態的單位時才可使用。若此技能在10TU內使用達到3次，則有50TU的冷卻時間。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "煉獄魔獸",
+                "SkillDescription": "此單位不會被眩暈，也不能從場上回到援軍。\n此單位的攻擊無視於「守衛者」類的效果、目標的減傷效果及匿蹤狀態。此單位的攻擊無法被無視雙體或多體攻擊的被動技能效果無視。\n此單位進場50TU內不會陷入燃燒狀態。每當此單位進場後的前三個回合結束時，此單位金屬化。\n金屬化會使該單位此後三次遭受敵方攻擊時所受的傷害減少50%，之後金屬化會被移除。金屬化的減傷效果不會被不能無視金屬化的攻擊無視。已處於金屬化的單位再次金屬化時次數重置為三次，金屬化不屬於狀態效果。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "暴食之刃": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "黃昏結晶": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "瘋狂之雨": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss03": {
+        "Name": "邪龍法夫納",
+        "FullName": "邪龍法夫納",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "雙手斧",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 3500,
+        "Hp_Base": 178000,
+        "Speed": 235,
+        "Power": 2346000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "暴食之刃",
+                "SkillDescription": "對1個敵人造成500%的傷害；若成功對處於中毒狀態的敵人造成傷害，則場上其他己方單位TU歸零，使其順次獲得下一回合。用戶每次進場後，此效果只能觸發3次。此技能無視非BOSS目標防止被擊敗的效果或被動技能在由此技能而獲得的回合無法使用給予其他隊友回合的主動技能。使用者在因此類技能而獲得回合時仍可使用此技能。",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "黃昏結晶",
+                "SkillDescription": "場上所有己方單位獲得匿蹤（3次）狀態與匿蹤護盾效果，並使己方場上所有透過攻擊擊敗過至少1個敵人的單位金屬化。\n僅當己方場上存在至少2個不處於匿蹤狀態的單位時才可使用。此技能在一場戰鬥中只能使用五次。\n處於匿蹤（3次）狀態的單位無視於敵方的多體攻擊。匿蹤（3次）會在無視3次敵方攻擊後被移除，且可被普通匿蹤以外的其他狀態效果覆蓋。即使處於匿蹤（3次）狀態的單位受到傷害此效果也不會被移除。匿蹤護盾效果將防止下一次該單位的匿蹤狀態被其他狀態效果覆蓋。",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "瘋狂之雨",
+                "SkillDescription": "對場上隨機2個敵人造成1000%的傷害。移除受到此攻擊傷害的目標的任何燃燒狀態並使其陷入持續200TU的急性劇毒狀態。\n僅當敵方場上存在至少2個不處於中毒狀態的單位時才可使用。若此技能在10TU內使用達到3次，則有50TU的冷卻時間。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "煉獄魔獸",
+                "SkillDescription": "此單位不會被眩暈，也不能從場上回到援軍。\n此單位的攻擊無視於「守衛者」類的效果、目標的減傷效果及匿蹤狀態。此單位的攻擊無法被無視雙體或多體攻擊的被動技能效果無視。\n此單位進場50TU內不會陷入燃燒狀態。每當此單位進場後的前三個回合結束時，此單位金屬化。\n金屬化會使該單位此後三次遭受敵方攻擊時所受的傷害減少50%，之後金屬化會被移除。金屬化的減傷效果不會被不能無視金屬化的攻擊無視。已處於金屬化的單位再次金屬化時次數重置為三次，金屬化不屬於狀態效果。"
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegularBoss",
+                "SkillTitle": "忘憂草",
+                "SkillDescription": "若受到超過自己剩餘生命值的傷害，會以1點生命值倖存，僅當受到該傷害前的生命值大於1時才會生效。\n敵方單位每對1個非守衛者的己方單位造成攻擊傷害，該敵方單位便陷入持續200TU的急性劇毒狀態且其攻擊力降低為0.75倍直到其下個回合結束。虛弱的效果可能會因其他提升攻擊力的效果而減弱，且可被狂熱效果覆蓋。\n當此單位進場時，若敵方隊伍（包括援軍）中存在至少5個非召喚物單位，則己方場上每存在1個暗屬性或地屬性的單位，在敵方援軍隨機一個位置召喚1個「冒牌貨」。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "暴食之刃": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "黃昏結晶": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "瘋狂之雨": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss01": {
+        "Name": "布倫希爾德",
+        "FullName": "布倫希爾德",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "雙手劍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 628,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "女武神之刃",
+                "SkillDescription": "隨機對1個敵人造成1000%的傷害。移除使用者的任何燃燒與中毒狀態，並使其獲得燃燒抵抗、睡眠抵抗與中毒抵抗。各類抵抗會防止一次各自負面狀態效果，之後該類抵抗會被移除。各類抵抗效果次數各自無法疊加。\n若非BOSS非幻影目標在受到此攻擊傷害後生命值不高於最大值的10%，則將其立即擊敗。此單位被視為透過攻擊擊敗該目標。此效果無視於目標的詛咒或祝福被動技能、復活被動技能與防止目標被擊敗的被動技能或主動技能效果。",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "英魂選拔",
+                "SkillDescription": "使用者奪取場上所有敵人的匿蹤護盾、中毒抵抗與速敗抵抗，場上每存在1個敵人，抽取敵方1點靈氣。即使使用者已擁有對應效果，被奪取的效果仍會從目標身上移除。隨機使2個敵人陷入持續200TU的急性劇毒狀態。\n此技能使用後必須等50TU後才能再使用。每當場上1個非召喚物隊友被擊敗或犧牲後，此技能的冷卻時間立即結束。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "追憶",
+                "SkillDescription": "使用者獲得3個“能量值”，並使己方場上所有通過攻擊擊敗過至少1個敵人的其他單位TU歸零，使其順次獲得下一回合。在由此技能而獲得的回合無法使用給予其他隊友回合的主動技能。使用者在因此類技能而獲得回合時仍可使用此技能。己方場上所有未透過攻擊擊敗過敵人的其他單位獲得匿蹤（3次）狀態與暴怒效果。\n僅當使用者沒有「能量值」時才能使用此技能。此技能在一場戰鬥中只能使用一次。\n部分技能會受「能量值」影響並可能消耗「能量值」。每個單位最多可儲存3個“能量值”，單位離場時其所有“能量值”清零。獲得暴怒效果的單位攻擊力增加為1.5倍直到之後的第三個回合結束。暴怒效果會覆蓋原先的虛弱或狂熱效果，也會被虛弱效果覆蓋，但不會被狂熱效果覆蓋。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "至高女武神",
+                "SkillDescription": "此單位無法從場上回到援軍隊伍。此單位的攻擊無視目標的減傷效果。\n此單位進場時金屬化並獲得1個「能量值」、燃燒抵抗、睡眠抵抗、中毒抵抗與匿蹤（3次）狀態。匿蹤（3次）會覆蓋身上的其他狀態效果。處於匿蹤（3次）狀態的單位無視於敵方的多體攻擊。匿蹤（3次）會在無視3次敵方攻擊後被移除，且可被普通匿蹤以外的其他狀態效果覆蓋。即使處於匿蹤（3次）狀態的單位受到傷害此效果也不會被移除。\n每當此單位透過攻擊擊敗非召喚物的敵方單位時，抽取敵方3點靈氣。\n每當場上1個非召喚物的敵方單位被擊敗或被犧牲時，若此單位有至少1個“能量值”，則消耗1個“能量值”使自身TU歸零立即獲得下一個回合。一些影響TU的技能效果（如眩暈最低TU單位等）可能會改變獲得回合的時機。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "女武神之刃": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "英魂選拔": {
+                    "BaseWeight": 500
+                },
+                "追憶": {
+                    "BaseWeight": 250
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss03": {
+        "Name": "空腹的布倫希爾德",
+        "FullName": "空腹的布倫希爾德",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "雙手劍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 3000,
+        "Hp_Base": 178000,
+        "Speed": 628,
+        "Power": 2316000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "女武神之刃",
+                "SkillDescription": "隨機對1個敵人造成1000%的傷害。移除使用者的任何燃燒與中毒狀態，並使其獲得燃燒抵抗、睡眠抵抗與中毒抵抗。各類抵抗會防止一次各自負面狀態效果，之後該類抵抗會被移除。各類抵抗效果次數各自無法疊加。\n若非BOSS非幻影目標在受到此攻擊傷害後生命值不高於最大值的10%，則將其立即擊敗。此單位被視為透過攻擊擊敗該目標。此效果無視於目標的詛咒或祝福被動技能、復活被動技能與防止目標被擊敗的被動技能或主動技能效果。",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "英魂選拔",
+                "SkillDescription": "使用者奪取場上所有敵人的匿蹤護盾、中毒抵抗與速敗抵抗，場上每存在1個敵人，抽取敵方1點靈氣。即使使用者已擁有對應效果，被奪取的效果仍會從目標身上移除。隨機使2個敵人陷入持續200TU的急性劇毒狀態。\n此技能使用後必須等50TU後才能再使用。每當場上1個非召喚物隊友被擊敗或犧牲後，此技能的冷卻時間立即結束。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "追憶",
+                "SkillDescription": "使用者獲得3個“能量值”，並使己方場上所有通過攻擊擊敗過至少1個敵人的其他單位TU歸零，使其順次獲得下一回合。在由此技能而獲得的回合無法使用給予其他隊友回合的主動技能。使用者在因此類技能而獲得回合時仍可使用此技能。己方場上所有未透過攻擊擊敗過敵人的其他單位獲得匿蹤（3次）狀態與暴怒效果。\n僅當使用者沒有「能量值」時才能使用此技能。此技能在一場戰鬥中只能使用一次。\n部分技能會受「能量值」影響並可能消耗「能量值」。每個單位最多可儲存3個“能量值”，單位離場時其所有“能量值”清零。獲得暴怒效果的單位攻擊力增加為1.5倍直到之後的第三個回合結束。暴怒效果會覆蓋原先的虛弱或狂熱效果，也會被虛弱效果覆蓋，但不會被狂熱效果覆蓋。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "至高女武神",
+                "SkillDescription": "此單位無法從場上回到援軍隊伍。此單位的攻擊無視目標的減傷效果。\n此單位進場時金屬化並獲得1個「能量值」、燃燒抵抗、睡眠抵抗、中毒抵抗與匿蹤（3次）狀態。匿蹤（3次）會覆蓋身上的其他狀態效果。處於匿蹤（3次）狀態的單位無視於敵方的多體攻擊。匿蹤（3次）會在無視3次敵方攻擊後被移除，且可被普通匿蹤以外的其他狀態效果覆蓋。即使處於匿蹤（3次）狀態的單位受到傷害此效果也不會被移除。\n每當此單位透過攻擊擊敗非召喚物的敵方單位時，抽取敵方3點靈氣。\n每當場上1個非召喚物的敵方單位被擊敗或被犧牲時，若此單位有至少1個“能量值”，則消耗1個“能量值”使自身TU歸零立即獲得下一個回合。一些影響TU的技能效果（如眩暈最低TU單位等）可能會改變獲得回合的時機。"
+            },
+            {
+                "SkillCodename": "PoeticFightingPassiveABrunhildRegularBoss",
+                "SkillTitle": "餓肚子大作戰",
+                "SkillDescription": "若受到超過自己剩餘生命值的傷害，會以1點生命值倖存，僅當受到該傷害前的生命值大於1時才會生效。\n若敵方場上存在處於中毒狀態的單位，此單位不會被眩暈。\n如果此單位受到一次攻擊傷害並在當前回合結束之後仍然存活，己方獲得1點靈氣。\n每當場上1個非召喚物單位被擊敗或被犧牲後，此單位金屬化。金屬化會使該單位此後三次遭受敵方攻擊時所受的傷害減少50%，之後金屬化會被移除。金屬化的減傷效果不會被不能無視金屬化的攻擊無視。已處於金屬化的單位再次金屬化時次數重置為三次，金屬化不屬於狀態效果。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "女武神之刃": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "英魂選拔": {
+                    "BaseWeight": 500
+                },
+                "追憶": {
+                    "BaseWeight": 250
+                }
+            }
+        }
     }
 }

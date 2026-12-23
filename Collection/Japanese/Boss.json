@@ -57689,5 +57689,582 @@
                 }
             }
         }
+    },
+    "OdinDarkBoss01": {
+        "Name": "オーディン",
+        "FullName": "オーディン",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "槍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 1257,
+        "Hp_Base": 20000,
+        "Speed": 610,
+        "Power": 315420,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "レイヴンストライク",
+                "SkillDescription": "敵1体に200%ダメージ。この攻撃のダメージ量は、使用者が場に出てから毒状態の敵に攻撃を当てた回数に応じて、1回につき200%ずつ増加する（最大800%増加）。一度の攻撃で複数の毒状態の敵に攻撃を当てた場合、その敵の数だけ回数に加算される。\n\nその後、敵のスピリットを、場にいる毒状態の敵（攻撃対象を除く）1体につき1ずつ減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "魔眼解放",
+                "SkillDescription": "敵全員に250%ダメージ。この攻撃のダメージ量は、このキャラが場に出てからこのスキルを使用するごとに250%ずつ増加していく（最大750%増加）。\n\nこのターンの開始時に場に洗脳されている敵がいなかった場合、この攻撃が当たった毒状態の敵全員を「洗脳」する。\n\n場に毒状態の敵が2体以上いる時のみ使用可能。このスキルは使用後、50TUの間ロックされる。\n\n-洗脳されているキャラにターンが回った時、そのターンは眠り状態の時のようにスキップされる。また、そのキャラを洗脳しているキャラのTUが0になり、さらに悪影響のある状態変化が解除される。「洗脳」は状態変化ではなく、状態変化を上書きしたり状態変化に上書きされることがない。また、クリア系の効果でも解除されない。ボスは洗脳されない。洗脳は効果が発動するか、洗脳しているキャラが戦闘不能になるなど場から離れると解除される。",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "鴉の葬列",
+                "SkillDescription": "場にいる敵全員の「ワンタイムアンチポイズン」および燃焼状態（燃焼(20倍回復)状態なども含む）を解除する。\n\nその後、敵全員に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルは使用後、25TUの間ロックされる。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "黒蝕の全能者",
+                "SkillDescription": "・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラは、場に自身以外の味方がいる時、スタンの効果を受けない。\n\n・敵味方問わず任意のターン終了後に、場にいる毒状態の敵が1体以下であれば、毒状態でないランダムな敵1体に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-与えたダメージの1%分、自身のHPが回復する。\n-対象のダメージ減少効果を無視する。\n-対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n・このキャラが攻撃で敵を戦闘不能にした時、場にいる毒状態でない敵全員に「裏切りマーカー」を付与する（一度の攻撃で複数体を戦闘不能にした場合でも、発動は一度のみ）。\n-裏切りマーカーを持つキャラにターンが回り、そのキャラがそのターンの後まで生き残った時、ランダムな（そのキャラにとっての）敵2体のTUを減少させて次のターンを与える。その後、裏切りマーカーは解除される。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。裏切りマーカーは状態変化ではなく、状態変化を上書きしたり状態変化に上書きされることがない。裏切りマーカーは重複せず、ボスには付与されず、また、クリア系の効果でも解除されない。裏切りマーカーを持つキャラが場を離れると、裏切りマーカーは解除される。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "レイヴンストライク": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "魔眼解放": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "鴉の葬列": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "OdinDarkBoss03": {
+        "Name": "黒神オーディン",
+        "FullName": "黒神オーディン",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "槍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 2900,
+        "Hp_Base": 232000,
+        "Speed": 610,
+        "Power": 2958000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "レイヴンストライク",
+                "SkillDescription": "敵1体に200%ダメージ。この攻撃のダメージ量は、使用者が場に出てから毒状態の敵に攻撃を当てた回数に応じて、1回につき200%ずつ増加する（最大800%増加）。一度の攻撃で複数の毒状態の敵に攻撃を当てた場合、その敵の数だけ回数に加算される。\n\nその後、敵のスピリットを、場にいる毒状態の敵（攻撃対象を除く）1体につき1ずつ減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "魔眼解放",
+                "SkillDescription": "敵全員に250%ダメージ。この攻撃のダメージ量は、このキャラが場に出てからこのスキルを使用するごとに250%ずつ増加していく（最大750%増加）。\n\nこのターンの開始時に場に洗脳されている敵がいなかった場合、この攻撃が当たった毒状態の敵全員を「洗脳」する。\n\n場に毒状態の敵が2体以上いる時のみ使用可能。このスキルは使用後、50TUの間ロックされる。\n\n-洗脳されているキャラにターンが回った時、そのターンは眠り状態の時のようにスキップされる。また、そのキャラを洗脳しているキャラのTUが0になり、さらに悪影響のある状態変化が解除される。「洗脳」は状態変化ではなく、状態変化を上書きしたり状態変化に上書きされることがない。また、クリア系の効果でも解除されない。ボスは洗脳されない。洗脳は効果が発動するか、洗脳しているキャラが戦闘不能になるなど場から離れると解除される。",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "鴉の葬列",
+                "SkillDescription": "場にいる敵全員の「ワンタイムアンチポイズン」および燃焼状態（燃焼(20倍回復)状態なども含む）を解除する。\n\nその後、敵全員に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルは使用後、25TUの間ロックされる。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "黒蝕の全能者",
+                "SkillDescription": "・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラは、場に自身以外の味方がいる時、スタンの効果を受けない。\n\n・敵味方問わず任意のターン終了後に、場にいる毒状態の敵が1体以下であれば、毒状態でないランダムな敵1体に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-与えたダメージの1%分、自身のHPが回復する。\n-対象のダメージ減少効果を無視する。\n-対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n・このキャラが攻撃で敵を戦闘不能にした時、場にいる毒状態でない敵全員に「裏切りマーカー」を付与する（一度の攻撃で複数体を戦闘不能にした場合でも、発動は一度のみ）。\n-裏切りマーカーを持つキャラにターンが回り、そのキャラがそのターンの後まで生き残った時、ランダムな（そのキャラにとっての）敵2体のTUを減少させて次のターンを与える。その後、裏切りマーカーは解除される。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。裏切りマーカーは状態変化ではなく、状態変化を上書きしたり状態変化に上書きされることがない。裏切りマーカーは重複せず、ボスには付与されず、また、クリア系の効果でも解除されない。裏切りマーカーを持つキャラが場を離れると、裏切りマーカーは解除される。"
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDarkBoss",
+                "SkillTitle": "星天の叡智",
+                "SkillDescription": "・このキャラは場に出た時、自身に「ワンタイムアンチスリープ」、「ワンタイムアンチバーン」、「ワンタイムアンチポイズン」を付与する。\n-「ワンタイムアンチ～」は対応する効果および状態変化の付与を一度だけ無効化し、その後解除される。同じ効果は重複しない。\n\n・このキャラは場に出てから50TUの間、敵の攻撃で受けるダメージが50%減少する。\n\n・このキャラは、場に毒状態の敵が2体以上いる状態で敵にターンが回るたびに、そのターンの終了後、自身のTUを0にする。この効果が10TU以内に3回発動した場合、その後この効果は50TUの間ロックされる。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "レイヴンストライク": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "魔眼解放": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "鴉の葬列": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss01": {
+        "Name": "ファフニール",
+        "FullName": "ファフニール",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "大斧",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 235,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "ドローミ",
+                "SkillDescription": "敵1体に500%ダメージ。この攻撃は対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n攻撃を受けた対象が毒状態だった場合、使用者以外の場にいる味方全員のTUを0にして次のターンを与える。TUを0にする効果は、使用者が場に出てから3回までしか発動しない（対象となる味方がいなくても発動回数に含まれる）。このスキルで与えられたターンには、その味方は「ギフトターン」系のスキルを使用できない。このスキルは、TUを0にする効果で与えられたターンでも使用可能で、そのようなターンに使用した場合においても、TUを0にする効果は発動する。",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "黄昏結晶",
+                "SkillDescription": "場にいる味方全員に状態変化「ステルス(3回)」および「ステルスシールド」を付与する。対象の既存の状態変化は上書きされる。\n\nその後、「場に出てから攻撃で敵を1体以上倒している」という条件を満たす味方全員に「メタル化」を付与する。\n\n場にステルス状態でない味方が2体以上いる時のみ使用可能。1回のバトルにつき5回までしか使用できない。\n\n-ステルス(3回)状態のキャラは、2体以上を対象にした攻撃が当たらなくなる。ステルス(3回)状態はダメージを受けても解除されず、効果が3回発動すると解除される。ステルス(3回)状態は、通常のステルス状態に上書きされない。\n-ステルスシールドを持つキャラは、自身がステルス状態のとき、それがステルス状態以外の状態変化に上書きされるのを一度だけ無効化する。",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "ルナティックレイン",
+                "SkillDescription": "ランダムな敵2体に1000%ダメージ。\n\nこの攻撃でダメージを受けた対象の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n場に毒状態でない敵が2体以上いる時のみ使用可能。このスキルを10TU以内に3回使用した場合、その後このスキルは50TUの間ロックされる。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "煉獄の魔獣",
+                "SkillDescription": "・このキャラはスタンの効果を受けない。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-対象のダメージ減少効果を無視する。\n-ブロックされない。\n-ステルス状態の効果や、複数体を対象にした攻撃が当たらなくなる効果を無視する。\n\n・このキャラは場に出てから50TUの間、燃焼状態にならない。\n\n・このキャラは、場に出てから自身にターンが回るたびに、そのターンの終了時に自身に「メタル化」を付与する。この効果は場に出てから3回目の自身のターンまで発動する。\n-メタル化されたキャラが敵の攻撃で受けるダメージは50%減少する。このダメージ減少効果は、「メタル化を無視する」と明示されている場合を除き無視されない。メタル化は、ダメージ減少効果が3回発動すると解除される。メタル化されたキャラにさらにメタル化が付与された場合、発動回数がリセットされ、また残り3回発動するようになる。メタル化は状態変化ではない。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "ドローミ": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "黄昏結晶": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "ルナティックレイン": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss03": {
+        "Name": "邪竜ファフニール",
+        "FullName": "邪竜ファフニール",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "大斧",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 3500,
+        "Hp_Base": 178000,
+        "Speed": 235,
+        "Power": 2346000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "ドローミ",
+                "SkillDescription": "敵1体に500%ダメージ。この攻撃は対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n攻撃を受けた対象が毒状態だった場合、使用者以外の場にいる味方全員のTUを0にして次のターンを与える。TUを0にする効果は、使用者が場に出てから3回までしか発動しない（対象となる味方がいなくても発動回数に含まれる）。このスキルで与えられたターンには、その味方は「ギフトターン」系のスキルを使用できない。このスキルは、TUを0にする効果で与えられたターンでも使用可能で、そのようなターンに使用した場合においても、TUを0にする効果は発動する。",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "黄昏結晶",
+                "SkillDescription": "場にいる味方全員に状態変化「ステルス(3回)」および「ステルスシールド」を付与する。対象の既存の状態変化は上書きされる。\n\nその後、「場に出てから攻撃で敵を1体以上倒している」という条件を満たす味方全員に「メタル化」を付与する。\n\n場にステルス状態でない味方が2体以上いる時のみ使用可能。1回のバトルにつき5回までしか使用できない。\n\n-ステルス(3回)状態のキャラは、2体以上を対象にした攻撃が当たらなくなる。ステルス(3回)状態はダメージを受けても解除されず、効果が3回発動すると解除される。ステルス(3回)状態は、通常のステルス状態に上書きされない。\n-ステルスシールドを持つキャラは、自身がステルス状態のとき、それがステルス状態以外の状態変化に上書きされるのを一度だけ無効化する。",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "ルナティックレイン",
+                "SkillDescription": "ランダムな敵2体に1000%ダメージ。\n\nこの攻撃でダメージを受けた対象の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n場に毒状態でない敵が2体以上いる時のみ使用可能。このスキルを10TU以内に3回使用した場合、その後このスキルは50TUの間ロックされる。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "煉獄の魔獣",
+                "SkillDescription": "・このキャラはスタンの効果を受けない。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-対象のダメージ減少効果を無視する。\n-ブロックされない。\n-ステルス状態の効果や、複数体を対象にした攻撃が当たらなくなる効果を無視する。\n\n・このキャラは場に出てから50TUの間、燃焼状態にならない。\n\n・このキャラは、場に出てから自身にターンが回るたびに、そのターンの終了時に自身に「メタル化」を付与する。この効果は場に出てから3回目の自身のターンまで発動する。\n-メタル化されたキャラが敵の攻撃で受けるダメージは50%減少する。このダメージ減少効果は、「メタル化を無視する」と明示されている場合を除き無視されない。メタル化は、ダメージ減少効果が3回発動すると解除される。メタル化されたキャラにさらにメタル化が付与された場合、発動回数がリセットされ、また残り3回発動するようになる。メタル化は状態変化ではない。"
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegularBoss",
+                "SkillTitle": "ワスレグサ",
+                "SkillDescription": "・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・敵がブロック中でない味方に攻撃を当てた時、攻撃した敵に状態変化「毒(20倍)」(200TU持続)および「怯え」を付与する。対象の既存の状態変化、および「アンガー」系、「怯え」系の効果は上書きされる。この効果は、攻撃が当たったブロック中でない味方1体につき1回発動する。\n-怯え状態のキャラは次のターンの攻撃力が0.75倍され、その後怯え状態は解除される。他の効果によって攻撃力が増加している場合、怯えによる効果は減少することがある。\n\n・このキャラが場に出た時、敵（このバトル中にスキルの効果で召喚されたキャラを除く）が控えを含めて5体以上いる場合、場にいる闇属性または地属性の味方1体につき、「インポスター」を1体、敵の控えのランダムな位置に出現させる。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "ドローミ": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "黄昏結晶": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "ルナティックレイン": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss01": {
+        "Name": "ブリュンヒルド",
+        "FullName": "ブリュンヒルド",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "大剣",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 628,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "ヴァルキリーエッジ",
+                "SkillDescription": "ランダムな敵1体に1000%ダメージ。使用者の全ての燃焼状態及び毒状態（燃焼(蒼炎)状態や毒(致命)状態なども含む）を解除する。その後、使用者は自身に「ワンタイムアンチバーン」、「ワンタイムアンチスリープ」、「ワンタイムアンチポイズン」を付与する。\n-「ワンタイムアンチ～」は対応する効果および状態変化の付与を一度だけ無効化し、その後解除される。同じ効果は重複しない。\n\nこの攻撃が当たった対象の残りHPがダメージ計算後に最大値の10%以下であれば、対象を即座に戦闘不能にする（この効果で対象が戦闘不能になった場合、使用者は対象を攻撃で倒したとみなされる）。ボス、および「幻影」のパッシブスキルを持つキャラは、この効果の対象にならない。この効果は対象のリベンジ系及び蘇生系のパッシブスキルの効果を無視し、また、アイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する。",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "魂の選別",
+                "SkillDescription": "場にいる敵全員の「ステルスシールド」、「ワンタイムアンチポイズン」、「ワンタイムアンチ即死」を解除し、使用者は解除した種類の効果を自身に付与する。その後、敵のスピリットを、場にいる敵1体につき1ずつ減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。\n\nその後、ランダムな敵2体に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルは使用後、50TUの間ロックされる。ロックは、場にいる味方（このバトル中にスキルの効果で召喚されたキャラを除く）が戦闘不能になると、50TU経過していなくても解除される。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "レミニセンス",
+                "SkillDescription": "使用者は自身にチャージを3個付与する。\n-チャージは最大3個まで貯まる。このキャラが場から離れた時、チャージは0に戻る。\n\nその後、使用者以外の場にいる味方全員に、以下のいずれかの効果が発動する。\n-「場に出てから攻撃で敵を1体以上倒している」という条件を満たす味方全員のTUを0にして次のターンを与える。このスキルで与えられたターンには、その味方は「ギフトターン」系のスキルを使用できない。このスキルは、TUを0にする効果で与えられたターンでも使用可能で、そのようなターンに使用した場合においても、TUを0にする効果は発動する。\n-「場に出てから攻撃で敵を1体以上倒している」という条件を満たさない味方全員に状態変化「ステルス(3回)」および「激怒」を付与する。対象の既存の状態変化、および「アンガー」系、「怯え」系の効果は上書きされる。\n\n使用者のチャージが0個の時のみ使用可能。1回のバトルにつき1回しか使用できない。\n\n-激怒状態のキャラは次の自身の3ターン、攻撃力が1.5倍される。激怒状態は「アンガー」系の効果とみなされる。激怒状態は他のアンガー系に上書きされないが、怯え系には上書きされる。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "至高の戦乙女",
+                "SkillDescription": "・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラの攻撃は対象のダメージ減少効果を無視する。\n\n・このキャラは場に出た時、自身にチャージを1個付与し、また「メタル化」、「ワンタイムアンチバーン」、「ワンタイムアンチスリープ」、「ワンタイムアンチポイズン」および状態変化「ステルス(3回)」を付与する。既存の状態変化は上書きされる。\n\n・このキャラが攻撃で敵（このバトル中にスキルの効果で召喚されたキャラを除く）を倒すたびに、敵のスピリットを3減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。\n\n・このキャラは、自身がチャージを1個以上持っている状態で、場にいる敵（このバトル中にスキルの効果で召喚されたキャラを除く）が戦闘不能になるたびに、自身のチャージを1個消費して自身のTUを0にする（複数の敵が同時に戦闘不能になった場合、対象となる敵1体につき1回判定され、発動するたびにチャージを1個消費する）。この効果は、TUに影響する効果（「最もTUが低いキャラをスタンさせる」など）によって中断されることもある。\n\n-ステルス(3回)状態のキャラは、2体以上を対象にした攻撃が当たらなくなる。ステルス(3回)状態はダメージを受けても解除されず、効果が3回発動すると解除される。ステルス(3回)状態は、通常のステルス状態に上書きされない。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "ヴァルキリーエッジ": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "魂の選別": {
+                    "BaseWeight": 500
+                },
+                "レミニセンス": {
+                    "BaseWeight": 250
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss03": {
+        "Name": "空腹ブリュンヒルド",
+        "FullName": "空腹ブリュンヒルド",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "大剣",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 999,
+        "Atk_Base": 3000,
+        "Hp_Base": 178000,
+        "Speed": 628,
+        "Power": 2316000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "ヴァルキリーエッジ",
+                "SkillDescription": "ランダムな敵1体に1000%ダメージ。使用者の全ての燃焼状態及び毒状態（燃焼(蒼炎)状態や毒(致命)状態なども含む）を解除する。その後、使用者は自身に「ワンタイムアンチバーン」、「ワンタイムアンチスリープ」、「ワンタイムアンチポイズン」を付与する。\n-「ワンタイムアンチ～」は対応する効果および状態変化の付与を一度だけ無効化し、その後解除される。同じ効果は重複しない。\n\nこの攻撃が当たった対象の残りHPがダメージ計算後に最大値の10%以下であれば、対象を即座に戦闘不能にする（この効果で対象が戦闘不能になった場合、使用者は対象を攻撃で倒したとみなされる）。ボス、および「幻影」のパッシブスキルを持つキャラは、この効果の対象にならない。この効果は対象のリベンジ系及び蘇生系のパッシブスキルの効果を無視し、また、アイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する。",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "魂の選別",
+                "SkillDescription": "場にいる敵全員の「ステルスシールド」、「ワンタイムアンチポイズン」、「ワンタイムアンチ即死」を解除し、使用者は解除した種類の効果を自身に付与する。その後、敵のスピリットを、場にいる敵1体につき1ずつ減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。\n\nその後、ランダムな敵2体に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルは使用後、50TUの間ロックされる。ロックは、場にいる味方（このバトル中にスキルの効果で召喚されたキャラを除く）が戦闘不能になると、50TU経過していなくても解除される。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "レミニセンス",
+                "SkillDescription": "使用者は自身にチャージを3個付与する。\n-チャージは最大3個まで貯まる。このキャラが場から離れた時、チャージは0に戻る。\n\nその後、使用者以外の場にいる味方全員に、以下のいずれかの効果が発動する。\n-「場に出てから攻撃で敵を1体以上倒している」という条件を満たす味方全員のTUを0にして次のターンを与える。このスキルで与えられたターンには、その味方は「ギフトターン」系のスキルを使用できない。このスキルは、TUを0にする効果で与えられたターンでも使用可能で、そのようなターンに使用した場合においても、TUを0にする効果は発動する。\n-「場に出てから攻撃で敵を1体以上倒している」という条件を満たさない味方全員に状態変化「ステルス(3回)」および「激怒」を付与する。対象の既存の状態変化、および「アンガー」系、「怯え」系の効果は上書きされる。\n\n使用者のチャージが0個の時のみ使用可能。1回のバトルにつき1回しか使用できない。\n\n-激怒状態のキャラは次の自身の3ターン、攻撃力が1.5倍される。激怒状態は「アンガー」系の効果とみなされる。激怒状態は他のアンガー系に上書きされないが、怯え系には上書きされる。",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "至高の戦乙女",
+                "SkillDescription": "・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラの攻撃は対象のダメージ減少効果を無視する。\n\n・このキャラは場に出た時、自身にチャージを1個付与し、また「メタル化」、「ワンタイムアンチバーン」、「ワンタイムアンチスリープ」、「ワンタイムアンチポイズン」および状態変化「ステルス(3回)」を付与する。既存の状態変化は上書きされる。\n\n・このキャラが攻撃で敵（このバトル中にスキルの効果で召喚されたキャラを除く）を倒すたびに、敵のスピリットを3減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。\n\n・このキャラは、自身がチャージを1個以上持っている状態で、場にいる敵（このバトル中にスキルの効果で召喚されたキャラを除く）が戦闘不能になるたびに、自身のチャージを1個消費して自身のTUを0にする（複数の敵が同時に戦闘不能になった場合、対象となる敵1体につき1回判定され、発動するたびにチャージを1個消費する）。この効果は、TUに影響する効果（「最もTUが低いキャラをスタンさせる」など）によって中断されることもある。\n\n-ステルス(3回)状態のキャラは、2体以上を対象にした攻撃が当たらなくなる。ステルス(3回)状態はダメージを受けても解除されず、効果が3回発動すると解除される。ステルス(3回)状態は、通常のステルス状態に上書きされない。"
+            },
+            {
+                "SkillCodename": "PoeticFightingPassiveABrunhildRegularBoss",
+                "SkillTitle": "ハラペコファイト",
+                "SkillDescription": "・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・このキャラは、場に毒状態の敵がいる時、スタンの効果を受けない。\n\n・このキャラが敵の攻撃でダメージを受け、そのターンの後まで生き残った時、味方のスピリットを1増加させる。\n\n・場にいるキャラ（敵味方問わず、このバトル中にスキルの効果で召喚されたキャラを除く）が戦闘不能になるたびに、このキャラは自身に「メタル化」を付与する。\n\n-メタル化されたキャラが敵の攻撃で受けるダメージは50%減少する。このダメージ減少効果は、「メタル化を無視する」と明示されている場合を除き無視されない。メタル化は、ダメージ減少効果が3回発動すると解除される。メタル化されたキャラにさらにメタル化が付与された場合、発動回数がリセットされ、また残り3回発動するようになる。メタル化は状態変化ではない。"
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "ヴァルキリーエッジ": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "魂の選別": {
+                    "BaseWeight": 500
+                },
+                "レミニセンス": {
+                    "BaseWeight": 250
+                }
+            }
+        }
     }
 }

@@ -57689,5 +57689,582 @@
                 }
             }
         }
+    },
+    "OdinDarkBoss01": {
+        "Name": "Odino",
+        "FullName": "Odino",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Lancia",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 999,
+        "Atk_Base": 1257,
+        "Hp_Base": 20000,
+        "Speed": 610,
+        "Power": 315420,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "Assalto del Corvo",
+                "SkillDescription": "200% di danno a 1 nemico, più il 200% di danno per ogni volta che l'unità ha colpito un nemico avvelenato con un attacco da quando è entrata in campo (fino al 1000% di danno totale dopo aver colpito 4 nemici avvelenati con attacchi).\n\nPoi, sottrae fino a 1 Spirito dalla squadra nemica per ogni nemico avvelenato in campo diverso dal bersaglio.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "Tempesta Ipnotica",
+                "SkillDescription": "250% di danno a tutti i nemici, più il 250% per ogni volta che l'abilità è stata attivata da quando l'unità è entrata in campo (fino al 1000% di danno totale).\n\nSe non ci sono nemici ipnotizzati all'inizio del turno, ipnotizza tutti i nemici avvelenati. Il nemico ipnotizzato utilizzerà il suo turno successivo per fornire il turno all'ipnotizzatore e purificarlo (il turno andrà perduto come se stesse dormendo), poi l'ipnosi terminerà. Ipnosi non è un effetto di stato e non può essere curato da abilità di tipo Purifica, ma viene annullato se l'unità viene sconfitta o abbandona il campo. Ipnosi non ha effetto sui boss.\n\nUtilizzabile se ci sono almeno 2 nemici avvelenati in campo. Questa abilità è bloccata per 50TU dopo l'uso.",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "Piume Corruttrici",
+                "SkillDescription": "Rimuove Protezione Veleno e Ustione (inclusa Mega Ustione Curativa) dalle unità nemiche in campo.\n\nPoi, infligge Mega Veleno a tutti i nemici per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o dal Super Veleno.\n\nQuesta abilità è bloccata per 25TU dopo l'uso.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "Eclissi di Odino",
+                "SkillDescription": "Se questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere mandata tra i rinforzi dal campo. L'unità è immune a Stordimento se c'è un altro alleato in campo.\n\nAlla fine di ogni turno, se ci sono meno di 2 nemici avvelenati in campo, l'unità infligge Mega Veleno a un nemico casuale non avvelenato in campo per 200TU.\n\nGli attacchi dell'unità curano l'unità del 1% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nQuando l'unità sconfigge un numero qualsiasi di nemici con un attacco da quando è entrata in campo, fornisce Controimboscata a tutti i nemici non avvelenati in campo. Quando è il turno di un'unità con Controimboscata e sopravvive fino alla fine del turno, 2 unità casuali della squadra ottengono immediatamente il turno azzerando i loro TU, poi Controimboscata è rimossa. Queste riduzioni dei TU possono attivarsi prima o dopo altri effetti che modificano l'ordine dei TU. Controimboscata non è un effetto di stato. Controimboscata non si accumula, non ha effetto sulle unità boss e non può essere purificata. Un'unità perde Controimboscata se viene sconfitta o abbandona il campo."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Assalto del Corvo": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Tempesta Ipnotica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Piume Corruttrici": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "OdinDarkBoss03": {
+        "Name": "Mega Odino",
+        "FullName": "Mega Odino",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Lancia",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 999,
+        "Atk_Base": 2900,
+        "Hp_Base": 232000,
+        "Speed": 610,
+        "Power": 2958000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "Assalto del Corvo",
+                "SkillDescription": "200% di danno a 1 nemico, più il 200% di danno per ogni volta che l'unità ha colpito un nemico avvelenato con un attacco da quando è entrata in campo (fino al 1000% di danno totale dopo aver colpito 4 nemici avvelenati con attacchi).\n\nPoi, sottrae fino a 1 Spirito dalla squadra nemica per ogni nemico avvelenato in campo diverso dal bersaglio.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "Tempesta Ipnotica",
+                "SkillDescription": "250% di danno a tutti i nemici, più il 250% per ogni volta che l'abilità è stata attivata da quando l'unità è entrata in campo (fino al 1000% di danno totale).\n\nSe non ci sono nemici ipnotizzati all'inizio del turno, ipnotizza tutti i nemici avvelenati. Il nemico ipnotizzato utilizzerà il suo turno successivo per fornire il turno all'ipnotizzatore e purificarlo (il turno andrà perduto come se stesse dormendo), poi l'ipnosi terminerà. Ipnosi non è un effetto di stato e non può essere curato da abilità di tipo Purifica, ma viene annullato se l'unità viene sconfitta o abbandona il campo. Ipnosi non ha effetto sui boss.\n\nUtilizzabile se ci sono almeno 2 nemici avvelenati in campo. Questa abilità è bloccata per 50TU dopo l'uso.",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "Piume Corruttrici",
+                "SkillDescription": "Rimuove Protezione Veleno e Ustione (inclusa Mega Ustione Curativa) dalle unità nemiche in campo.\n\nPoi, infligge Mega Veleno a tutti i nemici per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o dal Super Veleno.\n\nQuesta abilità è bloccata per 25TU dopo l'uso.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "Eclissi di Odino",
+                "SkillDescription": "Se questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere mandata tra i rinforzi dal campo. L'unità è immune a Stordimento se c'è un altro alleato in campo.\n\nAlla fine di ogni turno, se ci sono meno di 2 nemici avvelenati in campo, l'unità infligge Mega Veleno a un nemico casuale non avvelenato in campo per 200TU.\n\nGli attacchi dell'unità curano l'unità del 1% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nQuando l'unità sconfigge un numero qualsiasi di nemici con un attacco da quando è entrata in campo, fornisce Controimboscata a tutti i nemici non avvelenati in campo. Quando è il turno di un'unità con Controimboscata e sopravvive fino alla fine del turno, 2 unità casuali della squadra ottengono immediatamente il turno azzerando i loro TU, poi Controimboscata è rimossa. Queste riduzioni dei TU possono attivarsi prima o dopo altri effetti che modificano l'ordine dei TU. Controimboscata non è un effetto di stato. Controimboscata non si accumula, non ha effetto sulle unità boss e non può essere purificata. Un'unità perde Controimboscata se viene sconfitta o abbandona il campo."
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDarkBoss",
+                "SkillTitle": "Saggezza Celeste",
+                "SkillDescription": "L'unità entra in battaglia con Protezione Sonno, Protezione Ustione e Protezione Veleno. Ogni Protezione impedisce un'applicazione del proprio effetto, poi è rimossa. Protezioni identiche non si accumulano.\n\nPer 50TU dopo essere entrata in battaglia, l'unità ha una riduzione danni del 50% dagli attacchi ricevuti.\n\nOgni volta che un nemico ottiene il turno mentre ci sono almeno 2 nemici avvelenati, alla fine di quel turno, l'unità azzera i suoi TU. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Assalto del Corvo": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Tempesta Ipnotica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Piume Corruttrici": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss01": {
+        "Name": "Fafnir",
+        "FullName": "Fafnir",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Grand'Ascia",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 235,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "Lama Divorante",
+                "SkillDescription": "500% di danno a 1 nemico. Questo attacco ignora gli effetti dei nemici che non sono boss che impedirebbero al bersaglio di essere sconfitto.\n\nQuando questo attacco colpisce un nemico avvelenato, l'unità fornisce immediatamente il turno successivo a tutti gli altri alleati azzerando i loro TU. L'unità può attivare con successo questo effetto solo 3 volte da quanto è entrata in campo. Le abilità attive che forniscono turni non possono essere usate finché tutti gli alleati coinvolti non hanno completato il proprio turno. Questa abilità può essere utilizzata in tali turni.",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "Egida Crepuscolare",
+                "SkillDescription": "Tutti gli alleati in campo ottengono Super Invisibilità e Scudo Invisibile.\n\nPoi, tutti gli alleati in campo che hanno sconfitto almeno 1 nemico con attacchi ottengono Fortificazione.\n\nUtilizzabile se ci sono almeno 2 alleati non invisibili in campo. Utilizzabile 5 volte per battaglia.\n\nLe unità con Super Invisibilità non subiscono danno se bersagliate da attacchi diretti a più di 1 unità. Super Invisibilità è rimosso dopo aver ignorato 3 attacchi nemici e può essere sostituito da altri effetti di stato, tranne la normale Invisibilità. Il danno non rimuove Super Invisibilità. Scudo Invisibile impedisce un'applicazione di un effetto di stato diverso da Invisibilità sull'unità invisibile.",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "Luna Tossica",
+                "SkillDescription": "1000% di danno a 2 nemici casuali.\n\nRimuove Ustione (inclusa Mega Ustione Curativa) dai nemici colpiti dall'attacco e infligge loro Mega Veleno per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o da Super Veleno.\n\nUtilizzabile se ci sono almeno 2 nemici non avvelenati in campo. Se l'abilità è utilizzata 3 volte in 10TU, è bloccata per 50TU.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "Mostro Purgatorio",
+                "SkillDescription": "L'unità è immune a Stordimento e non può essere mandata tra i rinforzi dal campo.\n\nGli attacchi dell'unità ignorano gli effetti di riduzione del danno, non possono essere reindirizzati sui Guardiani e possono colpire bersagli invisibili o che hanno effetti passivi che ignorano gli attacchi multipli.\n\nPer 50TU dopo essere entrata in battaglia, l'unità è immune a Ustione.\n- Alla fine di ognuno dei primi 3 turni dell'unità da quando è scesa in campo, l'unità ha Fortificazione.\nUn'unità fortificata ha una riduzione danni del 50% dagli attacchi ricevuti. Questa riduzione non può essere ignorata dagli attacchi che non ignorano specificamente Fortificazione. Fortificazione riduce i danni 3 volte, poi è rimosso, e si ripristina se riottenuto. Questo non è un effetto di stato."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Lama Divorante": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Egida Crepuscolare": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "Luna Tossica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss03": {
+        "Name": "Mega Fafnir",
+        "FullName": "Mega Fafnir",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Grand'Ascia",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 999,
+        "Atk_Base": 3500,
+        "Hp_Base": 178000,
+        "Speed": 235,
+        "Power": 2346000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "Lama Divorante",
+                "SkillDescription": "500% di danno a 1 nemico. Questo attacco ignora gli effetti dei nemici che non sono boss che impedirebbero al bersaglio di essere sconfitto.\n\nQuando questo attacco colpisce un nemico avvelenato, l'unità fornisce immediatamente il turno successivo a tutti gli altri alleati azzerando i loro TU. L'unità può attivare con successo questo effetto solo 3 volte da quanto è entrata in campo. Le abilità attive che forniscono turni non possono essere usate finché tutti gli alleati coinvolti non hanno completato il proprio turno. Questa abilità può essere utilizzata in tali turni.",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "Egida Crepuscolare",
+                "SkillDescription": "Tutti gli alleati in campo ottengono Super Invisibilità e Scudo Invisibile.\n\nPoi, tutti gli alleati in campo che hanno sconfitto almeno 1 nemico con attacchi ottengono Fortificazione.\n\nUtilizzabile se ci sono almeno 2 alleati non invisibili in campo. Utilizzabile 5 volte per battaglia.\n\nLe unità con Super Invisibilità non subiscono danno se bersagliate da attacchi diretti a più di 1 unità. Super Invisibilità è rimosso dopo aver ignorato 3 attacchi nemici e può essere sostituito da altri effetti di stato, tranne la normale Invisibilità. Il danno non rimuove Super Invisibilità. Scudo Invisibile impedisce un'applicazione di un effetto di stato diverso da Invisibilità sull'unità invisibile.",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "Luna Tossica",
+                "SkillDescription": "1000% di danno a 2 nemici casuali.\n\nRimuove Ustione (inclusa Mega Ustione Curativa) dai nemici colpiti dall'attacco e infligge loro Mega Veleno per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o da Super Veleno.\n\nUtilizzabile se ci sono almeno 2 nemici non avvelenati in campo. Se l'abilità è utilizzata 3 volte in 10TU, è bloccata per 50TU.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "Mostro Purgatorio",
+                "SkillDescription": "L'unità è immune a Stordimento e non può essere mandata tra i rinforzi dal campo.\n\nGli attacchi dell'unità ignorano gli effetti di riduzione del danno, non possono essere reindirizzati sui Guardiani e possono colpire bersagli invisibili o che hanno effetti passivi che ignorano gli attacchi multipli.\n\nPer 50TU dopo essere entrata in battaglia, l'unità è immune a Ustione.\n- Alla fine di ognuno dei primi 3 turni dell'unità da quando è scesa in campo, l'unità ha Fortificazione.\nUn'unità fortificata ha una riduzione danni del 50% dagli attacchi ricevuti. Questa riduzione non può essere ignorata dagli attacchi che non ignorano specificamente Fortificazione. Fortificazione riduce i danni 3 volte, poi è rimosso, e si ripristina se riottenuto. Questo non è un effetto di stato."
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegularBoss",
+                "SkillTitle": "Dominio del Mostro",
+                "SkillDescription": "Se questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nOgni volta che un nemico colpisce un alleato non Guardiano con un attacco, subisce Mega Veleno per 200TU ed è indebolito. Si attiva una volta per ogni attacco a un alleato non Guardiano. L'attacco delle unità indebolite è ridotto allo 0,75x fino alla fine del loro turno successivo. Debolezza risulta meno efficace se l'unità colpita ha l'attacco aumentato da altri effetti e può essere sostituito da effetti di Provocazione.\n\nQuando l'unità entra in campo, se ci sono almeno 5 unità non invocate nella squadra nemica (inclusi i rinforzi), aggiunge 1 Impostore in un posto casuale tra i rinforzi nemici per ogni alleato di tipo Oscurità o Terra in campo."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Lama Divorante": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Egida Crepuscolare": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "Luna Tossica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss01": {
+        "Name": "Brunhild",
+        "FullName": "Brunhild",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Spadone",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 628,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "Lama Vorpal",
+                "SkillDescription": "1000% di danno a 1 nemico casuale. Rimuove Ustione e Veleno (inclusi Ustione Rovente e Veleno Letale) dall'unità. Poi, l'unità ottiene Protezione Ustione, Protezione Sonno e Protezione Veleno. Ogni Protezione impedisce un'applicazione del proprio effetto, poi è rimossa. Protezioni identiche non si accumulano.\n\nSe l'attacco colpisce un bersaglio senza Effimerità e che non è un boss, e se a quel bersaglio resta il 10% o meno degli HP massimi dopo aver subito il danno, viene sconfitto immediatamente (il bersaglio conta come sconfitto dall'unità con un attacco). L'effetto ignora le abilità passive di Vendetta, le abilità passive di Rinascita, le abilità passive o gli effetti che impedirebbero al nemico di essere sconfitto.",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "Asilo del Valhalla",
+                "SkillDescription": "L'unità sottrae Scudo Invisibile, Protezione Veleno e Protezione Morte a tutti i nemici in campo. Poi, sottrae fino a 1 Spirito dalla squadra nemica per ogni nemico in campo. Gli effetti sottratti verranno rimossi dai bersagli anche se l'unità li possiede già.\n\nPoi, infligge Mega Veleno a 2 nemici casuali per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o dal Super Veleno.\n\nQuesta abilità è bloccata per 50TU dopo l'uso. Il blocco è rimosso ogni volta che un alleato non invocato in campo viene sconfitto o sacrificato.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "Bontà del Valhalla",
+                "SkillDescription": "L'unità ottiene 3 Cariche. Alcune abilità sono influenzate dalle Cariche e potrebbero consumarle. Un'unità può accumulare un massimo di 3 Cariche e le perde tutte quando abbandona il campo.\n\nPoi, fornisce immediatamente il turno a tutti gli altri alleati che hanno sconfitto almeno 1 nemico con attacchi azzerando i loro TU. Le abilità attive che forniscono turni non possono essere usate finché tutti gli alleati coinvolti non hanno completato il proprio turno. Questa abilità può essere utilizzata in tali turni. Tutti gli altri alleati in campo che hanno sconfitto 0 nemici con attacchi ottengono Super Invisibilità e Furia Intensa. Furia Intensa aumenta l'attacco di un'unità a 1,5x per i prossimi 3 turni e sostituisce altri effetti di Debolezza o Provocazione. Non può essere sostituito da effetti di Provocazione, ma può esserlo da effetti di Debolezza.\n\nUtilizzabile solo se l'unità non ha Cariche accumulate. Un solo uso per battaglia.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "Valchiria Suprema",
+                "SkillDescription": "L'unità non può essere mandata tra i rinforzi dal campo.\n\nGli attacchi dell'unità ignorano gli effetti di riduzione del danno.\n\nL'unità entra in battaglia con Fortificazione, 1 Carica, Protezione Ustione, Protezione Sonno, Protezione Veleno e Super Invisibilità. Super Invisibilità sostituisce altri effetti di stato. Le unità con Super Invisibilità non subiscono danno se bersagliate da attacchi diretti a più di 1 unità. Super Invisibilità è rimosso dopo aver ignorato 3 attacchi nemici e può essere sostituito da altri effetti di stato, tranne la normale Invisibilità. Il danno non rimuove Super Invisibilità.\n\nQuando l'unità sconfigge un nemico non invocato con un attacco, l'unità sottrae fino a 3 Spiriti dalla squadra nemica.\n\nQuando un nemico non invocato in campo viene sconfitto o sacrificato mentre l'unità ha almeno 1 Carica, l'unità consuma immediatamente una Carica per azzerare i suoi TU. Gli effetti che modificano l'ordine dei TU possono interrompere il turno aggiuntivo (per esempio, Stordimento che colpisce il bersaglio con meno TU)."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Lama Vorpal": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "Asilo del Valhalla": {
+                    "BaseWeight": 500
+                },
+                "Bontà del Valhalla": {
+                    "BaseWeight": 250
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss03": {
+        "Name": "Mega Brunhild",
+        "FullName": "Mega Brunhild",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Spadone",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 999,
+        "Atk_Base": 3000,
+        "Hp_Base": 178000,
+        "Speed": 628,
+        "Power": 2316000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "Lama Vorpal",
+                "SkillDescription": "1000% di danno a 1 nemico casuale. Rimuove Ustione e Veleno (inclusi Ustione Rovente e Veleno Letale) dall'unità. Poi, l'unità ottiene Protezione Ustione, Protezione Sonno e Protezione Veleno. Ogni Protezione impedisce un'applicazione del proprio effetto, poi è rimossa. Protezioni identiche non si accumulano.\n\nSe l'attacco colpisce un bersaglio senza Effimerità e che non è un boss, e se a quel bersaglio resta il 10% o meno degli HP massimi dopo aver subito il danno, viene sconfitto immediatamente (il bersaglio conta come sconfitto dall'unità con un attacco). L'effetto ignora le abilità passive di Vendetta, le abilità passive di Rinascita, le abilità passive o gli effetti che impedirebbero al nemico di essere sconfitto.",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "Asilo del Valhalla",
+                "SkillDescription": "L'unità sottrae Scudo Invisibile, Protezione Veleno e Protezione Morte a tutti i nemici in campo. Poi, sottrae fino a 1 Spirito dalla squadra nemica per ogni nemico in campo. Gli effetti sottratti verranno rimossi dai bersagli anche se l'unità li possiede già.\n\nPoi, infligge Mega Veleno a 2 nemici casuali per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o dal Super Veleno.\n\nQuesta abilità è bloccata per 50TU dopo l'uso. Il blocco è rimosso ogni volta che un alleato non invocato in campo viene sconfitto o sacrificato.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "Bontà del Valhalla",
+                "SkillDescription": "L'unità ottiene 3 Cariche. Alcune abilità sono influenzate dalle Cariche e potrebbero consumarle. Un'unità può accumulare un massimo di 3 Cariche e le perde tutte quando abbandona il campo.\n\nPoi, fornisce immediatamente il turno a tutti gli altri alleati che hanno sconfitto almeno 1 nemico con attacchi azzerando i loro TU. Le abilità attive che forniscono turni non possono essere usate finché tutti gli alleati coinvolti non hanno completato il proprio turno. Questa abilità può essere utilizzata in tali turni. Tutti gli altri alleati in campo che hanno sconfitto 0 nemici con attacchi ottengono Super Invisibilità e Furia Intensa. Furia Intensa aumenta l'attacco di un'unità a 1,5x per i prossimi 3 turni e sostituisce altri effetti di Debolezza o Provocazione. Non può essere sostituito da effetti di Provocazione, ma può esserlo da effetti di Debolezza.\n\nUtilizzabile solo se l'unità non ha Cariche accumulate. Un solo uso per battaglia.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "Valchiria Suprema",
+                "SkillDescription": "L'unità non può essere mandata tra i rinforzi dal campo.\n\nGli attacchi dell'unità ignorano gli effetti di riduzione del danno.\n\nL'unità entra in battaglia con Fortificazione, 1 Carica, Protezione Ustione, Protezione Sonno, Protezione Veleno e Super Invisibilità. Super Invisibilità sostituisce altri effetti di stato. Le unità con Super Invisibilità non subiscono danno se bersagliate da attacchi diretti a più di 1 unità. Super Invisibilità è rimosso dopo aver ignorato 3 attacchi nemici e può essere sostituito da altri effetti di stato, tranne la normale Invisibilità. Il danno non rimuove Super Invisibilità.\n\nQuando l'unità sconfigge un nemico non invocato con un attacco, l'unità sottrae fino a 3 Spiriti dalla squadra nemica.\n\nQuando un nemico non invocato in campo viene sconfitto o sacrificato mentre l'unità ha almeno 1 Carica, l'unità consuma immediatamente una Carica per azzerare i suoi TU. Gli effetti che modificano l'ordine dei TU possono interrompere il turno aggiuntivo (per esempio, Stordimento che colpisce il bersaglio con meno TU)."
+            },
+            {
+                "SkillCodename": "PoeticFightingPassiveABrunhildRegularBoss",
+                "SkillTitle": "Dama Rissosa",
+                "SkillDescription": "Se questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nSe c'è un nemico avvelenato in campo, l'unità è immune a Stordimento.\n\nSe subisce danno da un attacco e sopravvive fino alla fine del turno, gli alleati ottengono 1 Spirito.\n\nOgni volta che un'unità non invocata in campo viene sconfitta o sacrificata, l'unità ottiene Fortificazione. Un'unità fortificata ha una riduzione danni del 50% dagli attacchi ricevuti. Questa riduzione non può essere ignorata dagli attacchi che non ignorano specificamente Fortificazione. Fortificazione riduce i danni 3 volte, poi è rimosso, e si ripristina se riottenuto. Questo non è un effetto di stato."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "Lama Vorpal": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "Asilo del Valhalla": {
+                    "BaseWeight": 500
+                },
+                "Bontà del Valhalla": {
+                    "BaseWeight": 250
+                }
+            }
+        }
     }
 }

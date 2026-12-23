@@ -57689,5 +57689,582 @@
                 }
             }
         }
+    },
+    "OdinDarkBoss01": {
+        "Name": "오딘",
+        "FullName": "오딘",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "스피어",
+        "forFilter_Element": "Death",
+        "Element": "암속성",
+        "Cost": 999,
+        "Atk_Base": 1257,
+        "Hp_Base": 20000,
+        "Speed": 610,
+        "Power": 315420,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "까마귀 스트라이크",
+                "SkillDescription": "적 1기에 200% 데미지를 주고, 전장에 있는 동안 사용자가 중독 상태 적을 공격으로 적중할 때마다 200% 데미지 추가 (중독 상태 적 4기를 공격으로 적중 후 최대 총 1000%).\n\n그런 다음, 타겟 이외 전장에 있는 중독 상태 적 1기당 적 팀으로부터 기력을 최대 1 빼앗는다.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "최면 템페스트",
+                "SkillDescription": "모든 적에 250% 데미지를 주고, 전장에 있는 동안 이 스킬을 사용할 때마다 250% 추가(최대 총 1000% 데미지).\n\n턴 시작 시 전장에 최면 상태 적이 없는 경우, 적중한 모든 중독 상태 적이 최면 상태가 된다. 최면 상태 적은 다음 턴에 최면술사에게 턴을 부여하고 정화한 다음(마치 수면 상태인 것처럼 턴을 잃는다), 해당 유닛의 최면이 종료된다. 최면은 상태 효과가 아니며 정화 스킬로 제거할 수 없지만, 최면술사가 패배하거나 전장을 떠나면 해제된다. 보스 유닛에게는 최면이 실패한다.\n\n전장에 중독 상태 적이 2기 이상 있는 경우에 사용할 수 있다. 이 스킬은 사용 후 50TU 동안 잠긴다.",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "타락 깃털",
+                "SkillDescription": "전장의 적 유닛에게서 모든 원타임 포이즌 면역과 화염 상태 효과(메가 회복 화염 포함)를 제거한다.\n\n그런 다음 모든 적에게 200TU 동안 메가 포이즌 상태 효과를 부여한다. 이는 해당 유닛의 다른 상태 효과를 덮어쓴다. 메가 포이즌은 일반 포이즌의 20배 데미지를 주며, 일반 포이즌이나 슈퍼 포이즌으로 덮어쓸 수 없다.\n\n이 스킬은 사용 후 25TU 동안 잠긴다.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "오딘 이클립스",
+                "SkillDescription": "이 유닛이 1 HP가 이상인 상태에서 적 공격이나 상태 효과로 패배할 경우, 대신 1 HP로 생존한다.\n\n이 유닛은 전장에서 증원군으로 보낼 수 없다. 전장에 다른 아군이 있는 경우, 이 유닛은 스턴되지 않는다.\n\n매 턴 종료 후, 전장에 중독 상태 적이 2기 미만일 경우, 이 유닛은 전장에 있는 중독 상태가 아닌 랜덤 적 1기에게 200TU 동안 메가 포이즌 상태 효과를 부여한다.\n\n이 유닛의 공격은 가한 총 데미지의 1%만큼 이 유닛을 회복시키며, 데미지 감소 효과와 타겟의 패배를 막는 보스가 아닌 적의 모든 효과를 무시한다.\n\n이 유닛이 전장에 있는 동안 공격으로 적을 물리치면, 전장의 중독 상태가 아닌 모든 적에게 매복 카운터가 부여된다. 매복 카운터를 가진 유닛이 턴을 진행하고 턴 종료 후까지 생존하면, 상대 팀의 랜덤 유닛 2기의 현재 TU가 감소하여 다음 턴이 부여된 다음, 매복 카운터가 제거된다. 이러한 TU 감소는 턴 오더를 조정하는 다른 효과의 전이나 후에 발동될 수 있다. 매복 카운터는 상태 효과가 아니다. 매복 카운터는 중첩될 수 없으며, 보스 유닛에는 적용되지 않고, 정화되지 않는다. 유닛이 패배하거나 전장을 떠나면 매복 카운터는 제거된다."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "까마귀 스트라이크": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "최면 템페스트": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "타락 깃털": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "OdinDarkBoss03": {
+        "Name": "오딘",
+        "FullName": "오딘",
+        "Family": "OdinDarkBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "스피어",
+        "forFilter_Element": "Death",
+        "Element": "암속성",
+        "Cost": 999,
+        "Atk_Base": 2900,
+        "Hp_Base": 232000,
+        "Speed": 610,
+        "Power": 2958000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDarkBoss",
+                "SkillTitle": "까마귀 스트라이크",
+                "SkillDescription": "적 1기에 200% 데미지를 주고, 전장에 있는 동안 사용자가 중독 상태 적을 공격으로 적중할 때마다 200% 데미지 추가 (중독 상태 적 4기를 공격으로 적중 후 최대 총 1000%).\n\n그런 다음, 타겟 이외 전장에 있는 중독 상태 적 1기당 적 팀으로부터 기력을 최대 1 빼앗는다.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDarkBoss",
+                "SkillTitle": "최면 템페스트",
+                "SkillDescription": "모든 적에 250% 데미지를 주고, 전장에 있는 동안 이 스킬을 사용할 때마다 250% 추가(최대 총 1000% 데미지).\n\n턴 시작 시 전장에 최면 상태 적이 없는 경우, 적중한 모든 중독 상태 적이 최면 상태가 된다. 최면 상태 적은 다음 턴에 최면술사에게 턴을 부여하고 정화한 다음(마치 수면 상태인 것처럼 턴을 잃는다), 해당 유닛의 최면이 종료된다. 최면은 상태 효과가 아니며 정화 스킬로 제거할 수 없지만, 최면술사가 패배하거나 전장을 떠나면 해제된다. 보스 유닛에게는 최면이 실패한다.\n\n전장에 중독 상태 적이 2기 이상 있는 경우에 사용할 수 있다. 이 스킬은 사용 후 50TU 동안 잠긴다.",
+                "TU": 100,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDarkBoss",
+                "SkillTitle": "타락 깃털",
+                "SkillDescription": "전장의 적 유닛에게서 모든 원타임 포이즌 면역과 화염 상태 효과(메가 회복 화염 포함)를 제거한다.\n\n그런 다음 모든 적에게 200TU 동안 메가 포이즌 상태 효과를 부여한다. 이는 해당 유닛의 다른 상태 효과를 덮어쓴다. 메가 포이즌은 일반 포이즌의 20배 데미지를 주며, 일반 포이즌이나 슈퍼 포이즌으로 덮어쓸 수 없다.\n\n이 스킬은 사용 후 25TU 동안 잠긴다.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDarkBoss",
+                "SkillTitle": "오딘 이클립스",
+                "SkillDescription": "이 유닛이 1 HP가 이상인 상태에서 적 공격이나 상태 효과로 패배할 경우, 대신 1 HP로 생존한다.\n\n이 유닛은 전장에서 증원군으로 보낼 수 없다. 전장에 다른 아군이 있는 경우, 이 유닛은 스턴되지 않는다.\n\n매 턴 종료 후, 전장에 중독 상태 적이 2기 미만일 경우, 이 유닛은 전장에 있는 중독 상태가 아닌 랜덤 적 1기에게 200TU 동안 메가 포이즌 상태 효과를 부여한다.\n\n이 유닛의 공격은 가한 총 데미지의 1%만큼 이 유닛을 회복시키며, 데미지 감소 효과와 타겟의 패배를 막는 보스가 아닌 적의 모든 효과를 무시한다.\n\n이 유닛이 전장에 있는 동안 공격으로 적을 물리치면, 전장의 중독 상태가 아닌 모든 적에게 매복 카운터가 부여된다. 매복 카운터를 가진 유닛이 턴을 진행하고 턴 종료 후까지 생존하면, 상대 팀의 랜덤 유닛 2기의 현재 TU가 감소하여 다음 턴이 부여된 다음, 매복 카운터가 제거된다. 이러한 TU 감소는 턴 오더를 조정하는 다른 효과의 전이나 후에 발동될 수 있다. 매복 카운터는 상태 효과가 아니다. 매복 카운터는 중첩될 수 없으며, 보스 유닛에는 적용되지 않고, 정화되지 않는다. 유닛이 패배하거나 전장을 떠나면 매복 카운터는 제거된다."
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDarkBoss",
+                "SkillTitle": "천상의 지혜",
+                "SkillDescription": "이 유닛은 원타임 수면 면역, 원타임 화염 면역, 원타임 포이즌 면역을 가지고 전투에 진입한다. 각 면역는 명명된 효과의 적용을 1회 막은 다음 사라진다. 동일한 면역는 중첩되지 않는다.\n\n전투 진입 후 50TU 동안, 이 유닛은 공격으로 인한 데미지가 50% 감소한다.\n\n중독 상태 적이 2기 이상인 상태에서 적이 턴을 가질 때마다, 해당 턴 종료 후 이 유닛의 TU가 0으로 감소한다. 이 TU 감소가 10TU 이내에 3회 발동되면, 50TU 동안 다시 발동되지 않는다. 이 TU 감소는 턴 오더를 조정하는 다른 효과 전이나 후에 발동할 수 있다."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "까마귀 스트라이크": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "최면 템페스트": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "타락 깃털": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss01": {
+        "Name": "파프니르",
+        "FullName": "파프니르",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "거대 엑스",
+        "forFilter_Element": "Death",
+        "Element": "암속성",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 235,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "탐식검",
+                "SkillDescription": "적 1기에 500% 데미지. 이 공격은 타겟의 패배를 막는 보스가 아닌 적의 효과를 무시한다.\n\n이 공격이 중독 상태인 적을 적중하면, 사용자는 다른 모든 아군의 현재 TU를 감소시켜 즉시 다음 턴을 부여한다. 사용자는 전장에 진입한 후 이 효과를 최대 3회까지만 성공적으로 발동할 수 있다. 턴을 부여하는 액티브 스킬은 영향 받은 아군이 해당 턴을 가진 후에 사용할 수 없으며, 이 스킬은 그러한 턴에도 사용할 수 있다.",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "황혼의 아이기스",
+                "SkillDescription": "전장의 모든 아군에게 슈퍼 스텔스와 스텔스 쉴드가 부여된다.\n\n그런 다음, 공격으로 적 1기 이상을 물리친 전장의 모든 아군이 강화된다.\n\n전장에 스텔스 상태 효과를 갖지 않은 아군이 2기 이상인 경우에 사용할 수 있다. 전투당 5회 사용 가능.\n\n슈퍼 스텔스 상태 유닛은 타겟 1기 이상에 데미지를 주는 적의 공격을 무시한다. 슈퍼 스텔스는 적용 후 적의 공격을 3회 무시하면 제거되며, 일반 스텔스를 제외한 다른 상태 효과로 덮어쓸 수 있다. 데미지는 슈퍼 스텔스를 제거하지 않는다. 스텔스 쉴드는 유닛이 스텔스 상태일 때 얻게 될 다음 비스텔스 상태 효과의 적용을 막는다.",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "맹독의 달",
+                "SkillDescription": "랜덤 적 2기에 1000% 데미지.\n\n이 공격으로 데미지를 입은 적의 화염(메가 회복 화염 포함)이 제거되며, 200TU 동안 메가 포이즌 상태 효과가 부여된다. 이는 해당 유닛의 다른 상태 효과를 덮어쓴다. 메가 포이즌은 일반 포이즌의 20배 데미지를 주며, 일반 포이즌이나 슈퍼 포이즌으로 덮어쓸 수 없다.\n\n전장에 중독 상태가 아닌 적이 2기 이상 있는 경우에 사용 가능하다. 10TU 이내에 이 스킬을 3회 사용하면 50TU 동안 잠긴다.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "연옥의 괴물",
+                "SkillDescription": "이 유닛은 스턴되지 않으며, 전장에서 증원군으로 보내질 수 없다.\n\n이 유닛의 공격은 데미지 감소 효과를 무시하며, 가디언에 의해 전환될 수 없고, 스텔스 상태 효과나 다중 타겟 공격을 무시하는 패시브 효과를 가진 타겟도 공격할 수 있다.\n\n전투 진입 후, 이 유닛은 50TU 동안 화염 상태가 되지 않는다.\n- 이 유닛이 전장에서 얻은 첫 3턴이 끝날 때마다, 이 유닛은 강화된다.\n강화된 유닛은 공격으로 인한 데미지가 50% 감소한다. 이 감소는 강화를 특정적으로 무시하지 않는 공격에 의해 무시될 수 없다. 강화는 적용 후 데미지를 3회 감소시킨 후 제거되며, 재적용 시 초기화된다. 이는 상태 효과가 아니다."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "탐식검": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "황혼의 아이기스": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "맹독의 달": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "FafnirRegularBoss03": {
+        "Name": "파프니르",
+        "FullName": "파프니르",
+        "Family": "FafnirRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "거대 엑스",
+        "forFilter_Element": "Death",
+        "Element": "암속성",
+        "Cost": 999,
+        "Atk_Base": 3500,
+        "Hp_Base": 178000,
+        "Speed": 235,
+        "Power": 2346000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegularBoss",
+                "SkillTitle": "탐식검",
+                "SkillDescription": "적 1기에 500% 데미지. 이 공격은 타겟의 패배를 막는 보스가 아닌 적의 효과를 무시한다.\n\n이 공격이 중독 상태인 적을 적중하면, 사용자는 다른 모든 아군의 현재 TU를 감소시켜 즉시 다음 턴을 부여한다. 사용자는 전장에 진입한 후 이 효과를 최대 3회까지만 성공적으로 발동할 수 있다. 턴을 부여하는 액티브 스킬은 영향 받은 아군이 해당 턴을 가진 후에 사용할 수 없으며, 이 스킬은 그러한 턴에도 사용할 수 있다.",
+                "TU": 75,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegularBoss",
+                "SkillTitle": "황혼의 아이기스",
+                "SkillDescription": "전장의 모든 아군에게 슈퍼 스텔스와 스텔스 쉴드가 부여된다.\n\n그런 다음, 공격으로 적 1기 이상을 물리친 전장의 모든 아군이 강화된다.\n\n전장에 스텔스 상태 효과를 갖지 않은 아군이 2기 이상인 경우에 사용할 수 있다. 전투당 5회 사용 가능.\n\n슈퍼 스텔스 상태 유닛은 타겟 1기 이상에 데미지를 주는 적의 공격을 무시한다. 슈퍼 스텔스는 적용 후 적의 공격을 3회 무시하면 제거되며, 일반 스텔스를 제외한 다른 상태 효과로 덮어쓸 수 있다. 데미지는 슈퍼 스텔스를 제거하지 않는다. 스텔스 쉴드는 유닛이 스텔스 상태일 때 얻게 될 다음 비스텔스 상태 효과의 적용을 막는다.",
+                "TU": 1,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegularBoss",
+                "SkillTitle": "맹독의 달",
+                "SkillDescription": "랜덤 적 2기에 1000% 데미지.\n\n이 공격으로 데미지를 입은 적의 화염(메가 회복 화염 포함)이 제거되며, 200TU 동안 메가 포이즌 상태 효과가 부여된다. 이는 해당 유닛의 다른 상태 효과를 덮어쓴다. 메가 포이즌은 일반 포이즌의 20배 데미지를 주며, 일반 포이즌이나 슈퍼 포이즌으로 덮어쓸 수 없다.\n\n전장에 중독 상태가 아닌 적이 2기 이상 있는 경우에 사용 가능하다. 10TU 이내에 이 스킬을 3회 사용하면 50TU 동안 잠긴다.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegularBoss",
+                "SkillTitle": "연옥의 괴물",
+                "SkillDescription": "이 유닛은 스턴되지 않으며, 전장에서 증원군으로 보내질 수 없다.\n\n이 유닛의 공격은 데미지 감소 효과를 무시하며, 가디언에 의해 전환될 수 없고, 스텔스 상태 효과나 다중 타겟 공격을 무시하는 패시브 효과를 가진 타겟도 공격할 수 있다.\n\n전투 진입 후, 이 유닛은 50TU 동안 화염 상태가 되지 않는다.\n- 이 유닛이 전장에서 얻은 첫 3턴이 끝날 때마다, 이 유닛은 강화된다.\n강화된 유닛은 공격으로 인한 데미지가 50% 감소한다. 이 감소는 강화를 특정적으로 무시하지 않는 공격에 의해 무시될 수 없다. 강화는 적용 후 데미지를 3회 감소시킨 후 제거되며, 재적용 시 초기화된다. 이는 상태 효과가 아니다."
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegularBoss",
+                "SkillTitle": "괴물의 영역",
+                "SkillDescription": "이 유닛이 1 HP 이상인 동안 적의 공격이나 상태 효과로 인해 패배할 경우, 대신 1 HP로 생존한다. n\n적이 가디언이 아닌 아군을 공격으로 적중할 때마다, 해당 아군은 200TU 동안 메가 포이즌 상태가 되고 약화된다. 이 효과는 가디언이 아닌 아군이 적중할 때마다 한 번씩 발동한다. 약화된 유닛은 다음 턴 종료까지 공격력이 0.75배로 감소한다. 약화 효과는 영향 받은 유닛의 공격력이 다른 효과로 증가한 경우 약화될 수 있으며, 격분 효과로 덮어쓸 수 있다.\n\n이 유닛의 전투 진입 시, 적 팀에 소환되지 않은 유닛(증원군 포함)이 5기 이상 있는 경우, 이 유닛은 전장에 있는 암속성 또는 지속성 아군 1기당 적 증원군의 랜덤 위치에 임포스터 1기를 추가한다."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "탐식검": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "황혼의 아이기스": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125
+                    }
+                },
+                "맹독의 달": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss01": {
+        "Name": "브륀힐드",
+        "FullName": "브륀힐드",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "대검",
+        "forFilter_Element": "Death",
+        "Element": "암속성",
+        "Cost": 999,
+        "Atk_Base": 1400,
+        "Hp_Base": 20100,
+        "Speed": 628,
+        "Power": 325200,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "보팔 엣지",
+                "SkillDescription": "랜덤 적 1기에 1000% 데미지. 사용자로부터 모든 화염 및 포이즌 상태 효과(작열 화염, 리썰 포이즌 포함)를 제거한다. 그런 다음 사용자에게 원타임 화염 면역, 원타임 수면 면역, 원타임 포이즌 면역이 부여된다. 각 면역은 명명된 효과의 적용을 1회 막은 다음 제거된다. 동일한 면역은 중첩되지 않는다.\n\n이 공격이 보스나 신기루가 아닌 타겟을 적중하고, 데미지 후 타겟의 최대 HP가 10% 이하 남을 경우, 해당 타겟은 즉시 패배한다(성공 시 사용자는 공격으로 타겟을 물리친 것으로 간주된다). 이 효과는 복수 패시브 스킬, 부활 패시브 스킬, 그리고 적의 패배를 막는 모든 패시브 스킬이나 액티브 스킬의 효과를 무시한다.",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "발할라의 포옹",
+                "SkillDescription": "사용자는 전장의 모든 적으로부터 스텔스 쉴드, 원타임 포이즌 면역, 원타임 즉사 면역을 모두 빼앗는다. 그런 다음 전장의 적 1기당 적 팀으로부터 기력을 최대 1 빼앗는다. 빼앗은 효과는 사용자가 이미 가지고 있더라도, 타겟에게서 제거된다.\n\n그런 다음 랜덤 적 2기에 200TU 동안 메가 포이즌 상태 효과를 부여한다. 이는 해당 유닛의 다른 상태 효과를 덮어쓴다. 메가 포이즌은 일반 포이즌의 20배 데미지를 주며, 일반 포이즌이나 슈퍼 포이즌으로 덮어쓸 수 없다.\n\n이 스킬은 사용 후 50TU 동안 잠긴다. 전장의 소환되지 않은 아군이 어떤 원인에 의해 패배하거나 희생될 때마다 이 잠금은 제거된다.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "발할라의 자비",
+                "SkillDescription": "사용자에게 충전이 3회 부여된다. 특정 스킬은 충전 횟수의 영향을 받거나 충전을 소모할 수 있다. 한 유닛은 최대 3회 충전할 수 있으며, 전장을 떠나는 유닛의 모든 충전은 제거된다.\n\n그런 다음, 적 1기 이상을 공격으로 물리친 다른 모든 아군에게 현재 TU를 감소시켜 즉시 다음 턴을 부여한다. 턴을 부여하는 액티브 스킬은 해당 아군이 턴을 가진 후까지 사용할 수 없으며, 이 스킬은 그러한 턴에 사용할 수 있다. 공격으로 적을 0기 물리친 전장의 다른 모든 아군에게는 슈퍼 스텔스와 강렬한 분노가 부여된다. 강렬한 분노는 다음 3턴 동안 유닛의 공격력을 1.5배 증가시키며, 기존의 약화 또는 격분 효과를 덮어쓴다. 이는 다른 격분 효과로는 덮어쓸 수 없으나, 약화 효과로는 덮어쓸 수 있다.\n\n사용자가 보유한 충전이 없는 경우에만 사용할 수 있다. 전투당 1회 사용 가능.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "최고의 발키리",
+                "SkillDescription": "이 유닛은 전장에서 증원군으로 보낼 수 없다.\n\n이 유닛의 공격은 데미지 감소 효과를 무시한다.\n\n이 유닛은 충전 1회, 원타임 화염 면역, 원타임 수면 면역, 원타임 포이즌 면역, 슈퍼 스텔스 효과를 가지고 강화 상태로 전투에 진입한다. 슈퍼 스텔스는 다른 상태 효과를 덮어쓴다. 슈퍼 스텔스 상태 유닛은 타겟 1기 이상에 데미지를 주는 적의 공격을 무시한다. 슈퍼 스텔스는 적용 후 적의 공격을 3회 무시하면 제거되며, 일반 스텔스를 제외한 다른 상태 효과로 덮어쓸 수 있다. 데미지는 슈퍼 스텔스를 제거하지 않는다.\n\n이 유닛이 공격으로 소환되지 않은 적을 물리치면, 이 유닛은 적 팀으로부터 기력을 최대 3 빼앗는다. n\n이 유닛이 충전 상태일 때, 전장의 소환되지 않은 적이 어떤 원인에 의해 패배하거나 희생될 때마다, 이 유닛은 즉시 충전 1회를 소모하여 TU를 0으로 감소시킨다. TU 오더에 영향을 주는 효과(예: 가장 낮은 TU 타겟을 타겟하는 스턴)는 이 추가 턴을 방해할 수 있다."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "보팔 엣지": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "발할라의 포옹": {
+                    "BaseWeight": 500
+                },
+                "발할라의 자비": {
+                    "BaseWeight": 250
+                }
+            }
+        }
+    },
+    "BrunhildRegularBoss03": {
+        "Name": "브륀힐드",
+        "FullName": "브륀힐드",
+        "Family": "BrunhildRegularBoss",
+        "Profile": "",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "대검",
+        "forFilter_Element": "Death",
+        "Element": "암속성",
+        "Cost": 999,
+        "Atk_Base": 3000,
+        "Hp_Base": 178000,
+        "Speed": 628,
+        "Power": 2316000,
+        "Visible": false,
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackABrunhildRegularBoss",
+                "SkillTitle": "보팔 엣지",
+                "SkillDescription": "랜덤 적 1기에 1000% 데미지. 사용자로부터 모든 화염 및 포이즌 상태 효과(작열 화염, 리썰 포이즌 포함)를 제거한다. 그런 다음 사용자에게 원타임 화염 면역, 원타임 수면 면역, 원타임 포이즌 면역이 부여된다. 각 면역은 명명된 효과의 적용을 1회 막은 다음 제거된다. 동일한 면역은 중첩되지 않는다.\n\n이 공격이 보스나 신기루가 아닌 타겟을 적중하고, 데미지 후 타겟의 최대 HP가 10% 이하 남을 경우, 해당 타겟은 즉시 패배한다(성공 시 사용자는 공격으로 타겟을 물리친 것으로 간주된다). 이 효과는 복수 패시브 스킬, 부활 패시브 스킬, 그리고 적의 패배를 막는 모든 패시브 스킬이나 액티브 스킬의 효과를 무시한다.",
+                "TU": 75,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "EnemyBuffABrunhildRegularBoss",
+                "SkillTitle": "발할라의 포옹",
+                "SkillDescription": "사용자는 전장의 모든 적으로부터 스텔스 쉴드, 원타임 포이즌 면역, 원타임 즉사 면역을 모두 빼앗는다. 그런 다음 전장의 적 1기당 적 팀으로부터 기력을 최대 1 빼앗는다. 빼앗은 효과는 사용자가 이미 가지고 있더라도, 타겟에게서 제거된다.\n\n그런 다음 랜덤 적 2기에 200TU 동안 메가 포이즌 상태 효과를 부여한다. 이는 해당 유닛의 다른 상태 효과를 덮어쓴다. 메가 포이즌은 일반 포이즌의 20배 데미지를 주며, 일반 포이즌이나 슈퍼 포이즌으로 덮어쓸 수 없다.\n\n이 스킬은 사용 후 50TU 동안 잠긴다. 전장의 소환되지 않은 아군이 어떤 원인에 의해 패배하거나 희생될 때마다 이 잠금은 제거된다.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "BigBuffABrunhildRegularBoss",
+                "SkillTitle": "발할라의 자비",
+                "SkillDescription": "사용자에게 충전이 3회 부여된다. 특정 스킬은 충전 횟수의 영향을 받거나 충전을 소모할 수 있다. 한 유닛은 최대 3회 충전할 수 있으며, 전장을 떠나는 유닛의 모든 충전은 제거된다.\n\n그런 다음, 적 1기 이상을 공격으로 물리친 다른 모든 아군에게 현재 TU를 감소시켜 즉시 다음 턴을 부여한다. 턴을 부여하는 액티브 스킬은 해당 아군이 턴을 가진 후까지 사용할 수 없으며, 이 스킬은 그러한 턴에 사용할 수 있다. 공격으로 적을 0기 물리친 전장의 다른 모든 아군에게는 슈퍼 스텔스와 강렬한 분노가 부여된다. 강렬한 분노는 다음 3턴 동안 유닛의 공격력을 1.5배 증가시키며, 기존의 약화 또는 격분 효과를 덮어쓴다. 이는 다른 격분 효과로는 덮어쓸 수 없으나, 약화 효과로는 덮어쓸 수 있다.\n\n사용자가 보유한 충전이 없는 경우에만 사용할 수 있다. 전투당 1회 사용 가능.",
+                "TU": 1,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "StrongGermanicLadyPassiveABrunhildRegularBoss",
+                "SkillTitle": "최고의 발키리",
+                "SkillDescription": "이 유닛은 전장에서 증원군으로 보낼 수 없다.\n\n이 유닛의 공격은 데미지 감소 효과를 무시한다.\n\n이 유닛은 충전 1회, 원타임 화염 면역, 원타임 수면 면역, 원타임 포이즌 면역, 슈퍼 스텔스 효과를 가지고 강화 상태로 전투에 진입한다. 슈퍼 스텔스는 다른 상태 효과를 덮어쓴다. 슈퍼 스텔스 상태 유닛은 타겟 1기 이상에 데미지를 주는 적의 공격을 무시한다. 슈퍼 스텔스는 적용 후 적의 공격을 3회 무시하면 제거되며, 일반 스텔스를 제외한 다른 상태 효과로 덮어쓸 수 있다. 데미지는 슈퍼 스텔스를 제거하지 않는다.\n\n이 유닛이 공격으로 소환되지 않은 적을 물리치면, 이 유닛은 적 팀으로부터 기력을 최대 3 빼앗는다. n\n이 유닛이 충전 상태일 때, 전장의 소환되지 않은 적이 어떤 원인에 의해 패배하거나 희생될 때마다, 이 유닛은 즉시 충전 1회를 소모하여 TU를 0으로 감소시킨다. TU 오더에 영향을 주는 효과(예: 가장 낮은 TU 타겟을 타겟하는 스턴)는 이 추가 턴을 방해할 수 있다."
+            },
+            {
+                "SkillCodename": "PoeticFightingPassiveABrunhildRegularBoss",
+                "SkillTitle": "난투 처녀",
+                "SkillDescription": "이 유닛이 1 HP 이상인 동안 적의 공격이나 상태 효과로 패배할 경우, 대신 1 HP로 생존한다.\n\n전장에 중독 상태 적이 있는 동안, 이 유닛은 스턴되지 않는다.\n\n이 유닛이 공격으로 데미지를 입고 턴 종료 후까지 생존하면, 아군은 기력을 1 얻는다. \n\n전장의 소환되지 않은 유닛이 어떤 원인에 의해 패배하거나 희생될 때마다, 이 유닛은 강화된다. 강화된 유닛은 공격으로 인한 데미지가 50% 감소한다. 이 감소는 강화를 특정적으로 무시하지 않는 공격으로는 무시되지 않는다. 강화는 적용 후 데미지를 3회 감소시킨 후 제거되며, 재적용 시 초기화된다. 이는 상태 효과가 아니다."
+            }
+        ],
+        "AiLogic": {
+            "PickWeight": 1,
+            "SkillUse": {
+                "보팔 엣지": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "HasProtectorNotLowHPInTeam": 5
+                    }
+                },
+                "발할라의 포옹": {
+                    "BaseWeight": 500
+                },
+                "발할라의 자비": {
+                    "BaseWeight": 250
+                }
+            }
+        }
     }
 }
