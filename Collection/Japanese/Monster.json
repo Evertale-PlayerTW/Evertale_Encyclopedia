@@ -11592,6 +11592,17 @@
                     "TwoFaceDemon01"
                 ],
                 "RelationshipBuff": "攻撃力+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -11941,6 +11952,17 @@
                     "TwoFaceDemon01"
                 ],
                 "RelationshipBuff": "攻撃力+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -13890,6 +13912,17 @@
                     "MartialArtistGirl01"
                 ],
                 "RelationshipBuff": "攻撃力+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -14254,6 +14287,17 @@
                     "MartialArtistGirl01"
                 ],
                 "RelationshipBuff": "攻撃力+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -61992,6 +62036,17 @@
                     "HighAngelSoldier01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -62246,6 +62301,17 @@
                     "SpearGirlWarrior01",
                     "PinkHairWitch01",
                     "HighAngelSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
                 ],
                 "RelationshipBuff": "HP+3%"
             }
@@ -149248,7 +149314,7 @@
         "Hp_Base": 5485,
         "Speed": 605,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "この天才を呼ぶなんて\nなかなか見る目ありますね♪",
         "LeaderSkill": {
             "SkillCodename": "AttackAndHPUp6Fire",
@@ -149621,6 +149687,794 @@
                     "RoseElf01"
                 ],
                 "RelationshipBuff": "攻撃力+2%"
+            }
+        }
+    },
+    "OdinDark01": {
+        "Name": "オーディン",
+        "Name2": "黒蝕の全能者",
+        "FullName": "オーディン - 黒蝕の全能者",
+        "Family": "OdinDark",
+        "Profile": "オーディンは常に遠い未来を見通していた。自身が統べる世界の秩序を守るため、彼女には過去を振り返る余裕などなかった。――いや、余裕がなかったのではない。振り返ろうとさえしなかったのだ。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "槍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 28,
+        "Atk_Base": 1153,
+        "Hp_Base": 5445,
+        "Speed": 610,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "もう、見捨てたりしない\nボクがずっとそばにいるよ",
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpDeathD",
+            "SkillTitle": "攻撃力アップ（闇）",
+            "SkillDescription": "闇属性の味方の攻撃力を15%増加させる。"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDark",
+                "SkillTitle": "レイヴンストライク",
+                "SkillDescription": "敵1体に200%ダメージ。この攻撃のダメージ量は、使用者が場に出てから毒状態の敵に攻撃を当てた回数に応じて、1回につき200%ずつ増加する（最大800%増加）。一度の攻撃で複数の毒状態の敵に攻撃を当てた場合、その敵の数だけ回数に加算される。\n\nその後、敵のスピリットを、場にいる毒状態の敵（攻撃対象を除く）1体につき1ずつ減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDark",
+                "SkillTitle": "魔眼解放",
+                "SkillDescription": "敵全員に250%ダメージ。この攻撃のダメージ量は、このキャラが場に出てからこのスキルを使用するごとに250%ずつ増加していく（最大750%増加）。\n\nこのターンの開始時に場に洗脳されている敵がいなかった場合、この攻撃が当たった毒状態の敵全員を「洗脳」する。\n\n場に毒状態の敵が2体以上いる時のみ使用可能。このスキルは使用後、50TUの間ロックされる。\n\n-洗脳されているキャラにターンが回った時、そのターンは眠り状態の時のようにスキップされる。また、そのキャラを洗脳しているキャラのTUが0になり、さらに悪影響のある状態変化が解除される。「洗脳」は状態変化ではなく、状態変化を上書きしたり状態変化に上書きされることがない。また、クリア系の効果でも解除されない。ボスは洗脳されない。洗脳は効果が発動するか、洗脳しているキャラが戦闘不能になるなど場から離れると解除される。",
+                "TU": 50,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDark",
+                "SkillTitle": "鴉の葬列",
+                "SkillDescription": "場にいる敵全員の「ワンタイムアンチポイズン」および燃焼状態（燃焼(20倍回復)状態なども含む）を解除する。\n\nその後、敵全員に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルは使用後、25TUの間ロックされる。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "-1"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDark",
+                "SkillTitle": "黒蝕の全能者",
+                "SkillDescription": "・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラは、場に自身以外の味方がいる時、スタンの効果を受けない。\n\n・敵味方問わず任意のターン終了後に、場にいる毒状態の敵が1体以下であれば、毒状態でないランダムな敵1体に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-与えたダメージと同量分、自身のHPが回復する。\n-対象のダメージ減少効果を無視する。\n-対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n・このキャラが攻撃で敵を戦闘不能にした時、場にいる毒状態でない敵全員に「裏切りマーカー」を付与する（一度の攻撃で複数体を戦闘不能にした場合でも、発動は一度のみ）。\n-裏切りマーカーを持つキャラにターンが回り、そのキャラがそのターンの後まで生き残った時、ランダムな（そのキャラにとっての）敵2体のTUを減少させて次のターンを与える。その後、裏切りマーカーは解除される。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。裏切りマーカーは状態変化ではなく、状態変化を上書きしたり状態変化に上書きされることがない。裏切りマーカーは重複せず、ボスには付与されず、また、クリア系の効果でも解除されない。裏切りマーカーを持つキャラが場を離れると、裏切りマーカーは解除される。"
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDark",
+                "SkillTitle": "万象の叡智",
+                "SkillDescription": "・このキャラは場に出た時、自身に「ワンタイムアンチスリープ」、「ワンタイムアンチバーン」、「ワンタイムアンチポイズン」を付与する。\n-「ワンタイムアンチ～」は対応する効果および状態変化の付与を一度だけ無効化し、その後解除される。同じ効果は重複しない。\n\n・毒状態の敵にターンが回るたびに、このキャラは自身にチャージを1個付与し、またHPを最大値の50%分回復する。\n-チャージは最大3個まで貯まる。このキャラが場から離れた時、チャージは0に戻る。\n\n・このキャラは場に出てから50TUの間、以下の効果を得る。\n-敵（ボスを除く）による、ダメージを伴わず対象を戦闘不能にする効果で戦闘不能にならない。\n-敵の攻撃で受けるダメージが50%減少する。\n\n・このキャラは、場に毒状態の敵が2体以上いる状態で敵にターンが回るたびに、そのターンの終了後、20%の確率で自身のTUを0にし、その後、自身の（敵のスキルの効果で付与された）麻痺を全て解除する。この効果では「タイムストップ」の効果による麻痺は解除できない。この効果が発動する確率はこのキャラの覚醒数が1上がるごとに20%上昇し、4覚醒だと100%になる。この効果が10TU以内に3回発動した場合、その後この効果は50TUの間ロックされる。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "最大HPアップLv3",
+                "SkillDescription": "最大HP1200増加。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "攻撃力アップLv3",
+                "SkillDescription": "攻撃力300増加。"
+            },
+            {
+                "SkillCodename": "FireMinusDamageLv3",
+                "SkillTitle": "火耐性Lv3",
+                "SkillDescription": "火属性のキャラの攻撃で受けるダメージ量を10%減少。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefGreatSword",
+                "SkillTitle": "免許皆伝:大剣",
+                "SkillDescription": "大剣も得意武器として扱うことができる。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "大剣"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "元最高神、オーディンだよ。\nこの黒い力が気になるかい？\n少し、訳ありでね。\n\n未来なら視える。\nでも選ぶのは、いつだって今だ。\nさあ、一緒に見に行こうか。"
+            ],
+            "Login": [
+                "おかえり"
+            ],
+            "Tap": [
+                "この黒い力？",
+                "今は違うよ",
+                "アップルパイは"
+            ],
+            "Idle": [
+                "眠ったのかい？"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "2EnemiesPoisonedAlt": 1.05,
+                "AllEnemiesPoisonedAlt": 1.1,
+                "Has5GoodGirlBuff": 1.1,
+                "Has4GoodGirlBuffExactly": 1.1
+            },
+            "SkillUse": {
+                "レイヴンストライク": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "魔眼解放": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "鴉の葬列": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
+            }
+        }
+    },
+    "OdinDark02": {
+        "Name": "オーディン",
+        "Name2": "黒蝕の全能者",
+        "FullName": "オーディン - 黒蝕の全能者",
+        "Family": "OdinDark",
+        "Profile": "全てを見通す彼女には、常に「正解」が分かっていた。二人が死ぬより、一人が死ぬ未来。千人を救うより、一つの国を守る未来。その選択に、躊躇いなどなかった。",
+        "AscendedId": "OdinDark03",
+        "Profile_Ascended": "かつて彼女は、多くを救うため一人のヴァルキリーを見捨てた。それが「正解」だったから。けれど死後の世界で再会した時、今度こそ彼女を見捨てないと決めた。たとえ己の魂が砕けようとも――「正解」ではなく、自分が救いたい者を救うために。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "槍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 34,
+        "Atk_Base": 1472,
+        "Hp_Base": 7060,
+        "Speed": 610,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpDeathD",
+            "SkillTitle": "攻撃力アップ（闇）",
+            "SkillDescription": "闇属性の味方の攻撃力を15%増加させる。"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDark",
+                "SkillTitle": "レイヴンストライク",
+                "SkillDescription": "敵1体に200%ダメージ。この攻撃のダメージ量は、使用者が場に出てから毒状態の敵に攻撃を当てた回数に応じて、1回につき200%ずつ増加する（最大800%増加）。一度の攻撃で複数の毒状態の敵に攻撃を当てた場合、その敵の数だけ回数に加算される。\n\nその後、敵のスピリットを、場にいる毒状態の敵（攻撃対象を除く）1体につき1ずつ減少させ、減少した敵のスピリットと同量分、味方のスピリットを増加させる。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDark",
+                "SkillTitle": "魔眼解放",
+                "SkillDescription": "敵全員に250%ダメージ。この攻撃のダメージ量は、このキャラが場に出てからこのスキルを使用するごとに250%ずつ増加していく（最大750%増加）。\n\nこのターンの開始時に場に洗脳されている敵がいなかった場合、この攻撃が当たった毒状態の敵全員を「洗脳」する。\n\n場に毒状態の敵が2体以上いる時のみ使用可能。このスキルは使用後、50TUの間ロックされる。\n\n-洗脳されているキャラにターンが回った時、そのターンは眠り状態の時のようにスキップされる。また、そのキャラを洗脳しているキャラのTUが0になり、さらに悪影響のある状態変化が解除される。「洗脳」は状態変化ではなく、状態変化を上書きしたり状態変化に上書きされることがない。また、クリア系の効果でも解除されない。ボスは洗脳されない。洗脳は効果が発動するか、洗脳しているキャラが戦闘不能になるなど場から離れると解除される。",
+                "TU": 50,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDark",
+                "SkillTitle": "鴉の葬列",
+                "SkillDescription": "場にいる敵全員の「ワンタイムアンチポイズン」および燃焼状態（燃焼(20倍回復)状態なども含む）を解除する。\n\nその後、敵全員に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\nこのスキルは使用後、25TUの間ロックされる。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "StrongBuffAOdinDark",
+                "SkillTitle": "万法帰一",
+                "SkillDescription": "場にいるランダムな敵1体の「ワンタイムアンチ即死」を解除し、その後、対象を即座に戦闘不能にする（この時、使用者は対象を攻撃で倒したとみなされる）。ボス、および「幻影」のパッシブスキルを持つキャラは、この効果の対象にならない。この効果は対象のリベンジ系及び蘇生系のパッシブスキルの効果を無視し、また、アイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する。\n\n使用者がチャージを3個持っており、かつ、ボスでなく「幻影」のパッシブスキルも持たない敵が場にいる時のみ使用可能。1回のバトルにつき1回しか使用できない。",
+                "TU": 10,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDark",
+                "SkillTitle": "黒蝕の全能者",
+                "SkillDescription": "・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラは、場に自身以外の味方がいる時、スタンの効果を受けない。\n\n・敵味方問わず任意のターン終了後に、場にいる毒状態の敵が1体以下であれば、毒状態でないランダムな敵1体に状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-与えたダメージと同量分、自身のHPが回復する。\n-対象のダメージ減少効果を無視する。\n-対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n・このキャラが攻撃で敵を戦闘不能にした時、場にいる毒状態でない敵全員に「裏切りマーカー」を付与する（一度の攻撃で複数体を戦闘不能にした場合でも、発動は一度のみ）。\n-裏切りマーカーを持つキャラにターンが回り、そのキャラがそのターンの後まで生き残った時、ランダムな（そのキャラにとっての）敵2体のTUを減少させて次のターンを与える。その後、裏切りマーカーは解除される。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。裏切りマーカーは状態変化ではなく、状態変化を上書きしたり状態変化に上書きされることがない。裏切りマーカーは重複せず、ボスには付与されず、また、クリア系の効果でも解除されない。裏切りマーカーを持つキャラが場を離れると、裏切りマーカーは解除される。"
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDark",
+                "SkillTitle": "万象の叡智",
+                "SkillDescription": "・このキャラは場に出た時、自身に「ワンタイムアンチスリープ」、「ワンタイムアンチバーン」、「ワンタイムアンチポイズン」を付与する。\n-「ワンタイムアンチ～」は対応する効果および状態変化の付与を一度だけ無効化し、その後解除される。同じ効果は重複しない。\n\n・毒状態の敵にターンが回るたびに、このキャラは自身にチャージを1個付与し、またHPを最大値の50%分回復する。\n-チャージは最大3個まで貯まる。このキャラが場から離れた時、チャージは0に戻る。\n\n・このキャラは場に出てから50TUの間、以下の効果を得る。\n-敵（ボスを除く）による、ダメージを伴わず対象を戦闘不能にする効果で戦闘不能にならない。\n-敵の攻撃で受けるダメージが50%減少する。\n\n・このキャラは、場に毒状態の敵が2体以上いる状態で敵にターンが回るたびに、そのターンの終了後、20%の確率で自身のTUを0にし、その後、自身の（敵のスキルの効果で付与された）麻痺を全て解除する。この効果では「タイムストップ」の効果による麻痺は解除できない。この効果が発動する確率はこのキャラの覚醒数が1上がるごとに20%上昇し、4覚醒だと100%になる。この効果が10TU以内に3回発動した場合、その後この効果は50TUの間ロックされる。この効果が発動するタイミングと、ターン間に発動する他の効果のタイミングは前後する場合がある。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "最大HPアップLv3",
+                "SkillDescription": "最大HP1200増加。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "攻撃力アップLv3",
+                "SkillDescription": "攻撃力300増加。"
+            },
+            {
+                "SkillCodename": "FireMinusDamageLv3",
+                "SkillTitle": "火耐性Lv3",
+                "SkillDescription": "火属性のキャラの攻撃で受けるダメージ量を10%減少。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefGreatSword",
+                "SkillTitle": "免許皆伝:大剣",
+                "SkillDescription": "大剣も得意武器として扱うことができる。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "大剣"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "元最高神、オーディンだよ。\nこの黒い力が気になるかい？\n少し、訳ありでね。\n\n未来なら視える。\nでも選ぶのは、いつだって今だ。\nさあ、一緒に見に行こうか。"
+            ],
+            "Login": [
+                "おかえり"
+            ],
+            "Tap": [
+                "この黒い力？",
+                "今は違うよ",
+                "アップルパイは"
+            ],
+            "Idle": [
+                "眠ったのかい？"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "2EnemiesPoisonedAlt": 1.05,
+                "AllEnemiesPoisonedAlt": 1.1,
+                "Has5GoodGirlBuff": 1.1,
+                "Has4GoodGirlBuffExactly": 1.1
+            },
+            "SkillUse": {
+                "レイヴンストライク": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "魔眼解放": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "鴉の葬列": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                },
+                "万法帰一": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsNotInstantKillImmuneOrMirage": 100,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
+            }
+        }
+    },
+    "FafnirRegular01": {
+        "Name": "ファフニール",
+        "Name2": "煉獄の死竜",
+        "FullName": "ファフニール - 煉獄の死竜",
+        "Family": "FafnirRegular",
+        "Profile": "ファフニールは幼い頃から、父が誇らしげに語るオーディンに憧れていた。すべてを見通す最高神。誰よりもアースガルズの未来を考えている方。そして、父が命を懸けてでも守りたいと願う方。いつか自分も、オーディン様の役に立ちたいと思っていた。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "大斧",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 28,
+        "Atk_Base": 660,
+        "Hp_Base": 10829,
+        "Speed": 235,
+        "Power": 169548,
+        "Visible": false,
+        "GachaIntro": "あはっ、捕まえたつもり？\n逆だよ、ざぁこ♡",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Death",
+            "SkillTitle": "攻撃力&HPアップ（闇）",
+            "SkillDescription": "闇属性の味方の攻撃力を10%増加、最大HPを7%増加させる。"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegular",
+                "SkillTitle": "グレイプニル",
+                "SkillDescription": "敵1体に500%ダメージ。使用者は攻撃で与えたダメージと同量分、自身のHPを回復する。この攻撃は対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n攻撃を受けた対象が毒状態だった場合、20%の確率で、使用者以外の場にいる味方全員のTUを0にして次のターンを与え、その味方全員の（敵のスキルの効果で付与された）麻痺を全て解除する。この効果が発動する確率はこのキャラの覚醒数が1上がるごとに20%上昇し、4覚醒だと100%になる。TUを減少させて麻痺を解除する効果は、使用者が場に出てから3回までしか発動しない（発動の抽選に成功した場合、対象となる味方がいなくても発動回数に含まれる）。このスキルで与えられたターンには、その味方は「ギフトターン」系のスキルを使用できない。このスキルは、TUを0にする効果で与えられたターンでも使用可能で、そのようなターンに使用した場合においても、TUを0にする効果は発動する。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegular",
+                "SkillTitle": "邪竜結晶",
+                "SkillDescription": "場にいる味方全員に「ワンタイムアンチ即死」、状態変化「ステルス(3回)」および「ステルスシールド」を付与する。対象の既存の状態変化は上書きされる。\n\nその後、「場に出てから攻撃で敵を1体以上倒している」という条件を満たす味方全員に「メタル化」を付与する。\n\n「場にステルス状態でない味方が2体以上いる」「場にワンタイムアンチ即死状態でない味方が2体以上いる」のいずれかを満たしている時のみ使用可能。1回のバトルにつき5回までしか使用できない。\n\n-ワンタイムアンチ即死は、（ボスを除く）敵による、ダメージを伴わず対象を戦闘不能にする効果の対象になった時にそれを一度だけ無効化し、その後解除される。この効果は無視されない。ワンタイムアンチ即死状態は重複しない。\n-ステルス(3回)状態のキャラは、2体以上を対象にした攻撃が当たらなくなる。ステルス(3回)状態はダメージを受けても解除されず、効果が3回発動すると解除される。ステルス(3回)状態は、通常のステルス状態に上書きされない。\n-ステルスシールドを持つキャラは、自身がステルス状態のとき、それがステルス状態以外の状態変化に上書きされるのを一度だけ無効化する。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegular",
+                "SkillTitle": "ルナティックレイン",
+                "SkillDescription": "ランダムな敵2体に1000%ダメージ。\n\nこの攻撃でダメージを受けた対象の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n場に毒状態でない敵が2体以上いる時のみ使用可能。このスキルを10TU以内に3回使用した場合、その後このスキルは50TUの間ロックされる。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "EnemyBuffAFafnirRegular",
+                "SkillTitle": "竜哭",
+                "SkillDescription": "場にいるランダムな敵1体を即座に戦闘不能にする。この効果は1回の使用で4回発動する。ただし、このスキルを使用した時点で場に出ていた敵のみが効果の対象となる。また、ボス、およびこのバトル中にスキルの効果で召喚されたキャラは対象にならない。\n\nこの効果はブロックされず、対象のリベンジ系及び蘇生系のパッシブスキルの効果を無視し、また、アイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する。この効果で戦闘不能になった敵について、使用者はその全てを攻撃で倒したとみなされる。\n\nこのキャラが場に出てから、場にいるキャラ（敵味方問わず、このバトル中にスキルの効果で召喚されたキャラを除く）が合計3体以上戦闘不能になるとロックが解除される。1回のバトルにつき1回のみ使用可能。",
+                "TU": 50,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegular",
+                "SkillTitle": "煉獄の死竜",
+                "SkillDescription": "・このキャラはスタンの効果を受けない。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-対象のダメージ減少効果を無視する。\n-ブロックされない。\n-ステルス状態の効果や、複数体を対象にした攻撃が当たらなくなる効果を無視する。\n\n・敵味方問わず任意のターン終了後に、場にブロック中の味方がいなければ、このキャラは自身が戦闘不能になるまでブロック状態になる。\n-ブロック中は、他の味方1体、もしくは2体を対象にした攻撃の一つを100%の確率で代わりに受ける。この効果はダメージを与えないスキルには発動しない。\n\n・このキャラは場に出てから50TUの間、以下の効果を得る。\n-燃焼状態にならない。\n-敵（ボスを除く）による、ダメージを伴わず対象を戦闘不能にする効果で戦闘不能にならない。\n\n・このキャラは、場に出てから自身にターンが回るたびに、そのターンの終了時に自身に「メタル化」を付与する。この効果は場に出てから3回目の自身のターンまで発動する。\n-メタル化されたキャラが敵の攻撃で受けるダメージは50%減少する。このダメージ減少効果は、「メタル化を無視する」と明示されている場合を除き無視されない。メタル化は、ダメージ減少効果が3回発動すると解除される。メタル化されたキャラにさらにメタル化が付与された場合、発動回数がリセットされ、また残り3回発動するようになる。メタル化は状態変化ではない。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "攻撃力アップLv3",
+                "SkillDescription": "攻撃力300増加。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "最大HPアップLv3",
+                "SkillDescription": "最大HP1200増加。"
+            },
+            {
+                "SkillCodename": "AxeMinusDamageLv3",
+                "SkillTitle": "斧耐性Lv3",
+                "SkillDescription": "斧を装備したキャラの攻撃で受けるダメージ量を10%減少。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefHammer",
+                "SkillTitle": "免許皆伝:ハンマー",
+                "SkillDescription": "ハンマーも得意武器として扱うことができる。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "ハンマー"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "あたしは死の竜ファフニール。\n最強の竜の娘なんだから。\n勘違いすんな、命令は聞かないよ！\n\nでもまあ、暇なら付き合う。\n宝物に手ぇ出したら許さないから。\n……あと、あたしのこと忘れんなよ。"
+            ],
+            "Login": [
+                "遅いっ！"
+            ],
+            "Tap": [
+                "パパは青い花が",
+                "「宝物」ってのは",
+                "オーディン？"
+            ],
+            "Idle": [
+                "寝てんの？"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "AlwaysTrue": 1.01,
+                "1EnemyPoisonedNotFafnirRegularEnemyMarked3": 1.05
+            },
+            "SkillUse": {
+                "グレイプニル": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "邪竜結晶": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125,
+                        "NoAlliesIsInstantKillImmunityOnce": 125
+                    }
+                },
+                "ルナティックレイン": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                },
+                "竜哭": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "1EnemyIsNotSummonedAndNotBoss": 150,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
+            }
+        }
+    },
+    "FafnirRegular02": {
+        "Name": "ファフニール",
+        "Name2": "煉獄の死竜",
+        "FullName": "ファフニール - 煉獄の死竜",
+        "Family": "FafnirRegular",
+        "Profile": "父は青い花が好きだった。高い枝に実る黄金色の果実が好きだった。本当は戦うことよりも、娘と過ごす時間を愛していた――ファフニールは、そんな父のことを片時も忘れたことがない。",
+        "AscendedId": "FafnirRegular03",
+        "Profile_Ascended": "失ってしまうくらいなら、永遠に縛ってしまえばいい――たとえその愛し方が歪んでいても、彼女にとって「忘れない」ことだけが、忘れられた者たちへの愛の証だった。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "大斧",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 34,
+        "Atk_Base": 774,
+        "Hp_Base": 14173,
+        "Speed": 235,
+        "Power": 216516,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Death",
+            "SkillTitle": "攻撃力&HPアップ（闇）",
+            "SkillDescription": "闇属性の味方の攻撃力を10%増加、最大HPを7%増加させる。"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegular",
+                "SkillTitle": "グレイプニル",
+                "SkillDescription": "敵1体に500%ダメージ。使用者は攻撃で与えたダメージと同量分、自身のHPを回復する。この攻撃は対象のアイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する（ボスの持つスキルは除く）。\n\n攻撃を受けた対象が毒状態だった場合、20%の確率で、使用者以外の場にいる味方全員のTUを0にして次のターンを与え、その味方全員の（敵のスキルの効果で付与された）麻痺を全て解除する。この効果が発動する確率はこのキャラの覚醒数が1上がるごとに20%上昇し、4覚醒だと100%になる。TUを減少させて麻痺を解除する効果は、使用者が場に出てから3回までしか発動しない（発動の抽選に成功した場合、対象となる味方がいなくても発動回数に含まれる）。このスキルで与えられたターンには、その味方は「ギフトターン」系のスキルを使用できない。このスキルは、TUを0にする効果で与えられたターンでも使用可能で、そのようなターンに使用した場合においても、TUを0にする効果は発動する。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegular",
+                "SkillTitle": "邪竜結晶",
+                "SkillDescription": "場にいる味方全員に「ワンタイムアンチ即死」、状態変化「ステルス(3回)」および「ステルスシールド」を付与する。対象の既存の状態変化は上書きされる。\n\nその後、「場に出てから攻撃で敵を1体以上倒している」という条件を満たす味方全員に「メタル化」を付与する。\n\n「場にステルス状態でない味方が2体以上いる」「場にワンタイムアンチ即死状態でない味方が2体以上いる」のいずれかを満たしている時のみ使用可能。1回のバトルにつき5回までしか使用できない。\n\n-ワンタイムアンチ即死は、（ボスを除く）敵による、ダメージを伴わず対象を戦闘不能にする効果の対象になった時にそれを一度だけ無効化し、その後解除される。この効果は無視されない。ワンタイムアンチ即死状態は重複しない。\n-ステルス(3回)状態のキャラは、2体以上を対象にした攻撃が当たらなくなる。ステルス(3回)状態はダメージを受けても解除されず、効果が3回発動すると解除される。ステルス(3回)状態は、通常のステルス状態に上書きされない。\n-ステルスシールドを持つキャラは、自身がステルス状態のとき、それがステルス状態以外の状態変化に上書きされるのを一度だけ無効化する。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegular",
+                "SkillTitle": "ルナティックレイン",
+                "SkillDescription": "ランダムな敵2体に1000%ダメージ。\n\nこの攻撃でダメージを受けた対象の燃焼状態（燃焼(20倍回復)状態なども含む）を解除し、状態変化「毒(20倍)」(200TU持続)を付与する。対象の既存の状態変化は上書きされる。\n\n場に毒状態でない敵が2体以上いる時のみ使用可能。このスキルを10TU以内に3回使用した場合、その後このスキルは50TUの間ロックされる。\n\n-毒(20倍)状態のキャラは、ターン経過で通常の毒状態の20倍のダメージを受ける。毒(20倍)状態は、通常の毒状態および毒(4倍)状態に上書きされない。",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "EnemyBuffAFafnirRegular",
+                "SkillTitle": "竜哭",
+                "SkillDescription": "場にいるランダムな敵1体を即座に戦闘不能にする。この効果は1回の使用で4回発動する。ただし、このスキルを使用した時点で場に出ていた敵のみが効果の対象となる。また、ボス、およびこのバトル中にスキルの効果で召喚されたキャラは対象にならない。\n\nこの効果はブロックされず、対象のリベンジ系及び蘇生系のパッシブスキルの効果を無視し、また、アイアンハートなど、HPが1を下回るダメージを耐えるパッシブスキル及びアクティブスキルの効果を無視する。この効果で戦闘不能になった敵について、使用者はその全てを攻撃で倒したとみなされる。\n\nこのキャラが場に出てから、場にいるキャラ（敵味方問わず、このバトル中にスキルの効果で召喚されたキャラを除く）が合計3体以上戦闘不能になるとロックが解除される。1回のバトルにつき1回のみ使用可能。",
+                "TU": 50,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegular",
+                "SkillTitle": "煉獄の死竜",
+                "SkillDescription": "・このキャラはスタンの効果を受けない。\n\n・このキャラは、スキルの効果でチームの控えに戻されない。\n\n・このキャラの攻撃は、以下の効果を持つ。\n-対象のダメージ減少効果を無視する。\n-ブロックされない。\n-ステルス状態の効果や、複数体を対象にした攻撃が当たらなくなる効果を無視する。\n\n・敵味方問わず任意のターン終了後に、場にブロック中の味方がいなければ、このキャラは自身が戦闘不能になるまでブロック状態になる。\n-ブロック中は、他の味方1体、もしくは2体を対象にした攻撃の一つを100%の確率で代わりに受ける。この効果はダメージを与えないスキルには発動しない。\n\n・このキャラは場に出てから50TUの間、以下の効果を得る。\n-燃焼状態にならない。\n-敵（ボスを除く）による、ダメージを伴わず対象を戦闘不能にする効果で戦闘不能にならない。\n\n・このキャラは、場に出てから自身にターンが回るたびに、そのターンの終了時に自身に「メタル化」を付与する。この効果は場に出てから3回目の自身のターンまで発動する。\n-メタル化されたキャラが敵の攻撃で受けるダメージは50%減少する。このダメージ減少効果は、「メタル化を無視する」と明示されている場合を除き無視されない。メタル化は、ダメージ減少効果が3回発動すると解除される。メタル化されたキャラにさらにメタル化が付与された場合、発動回数がリセットされ、また残り3回発動するようになる。メタル化は状態変化ではない。"
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegular",
+                "SkillTitle": "ワスレナグサ",
+                "SkillDescription": "・このキャラのHPが1より多い状態から、敵の攻撃や状態変化によってHPが0になるダメージを受けた時、HPを1残して生き残る。\n\n・このキャラはブロック中でない時、攻撃力が1.5倍される。この効果はアンガー系の効果と重複しない。\n\n・このキャラが敵の攻撃でダメージを受け、そのターンの後まで生き残った時、自身のHPを最大値の50%分回復し、自身に状態変化「ステルス(3回)」を付与する。既存の状態変化は上書きされる。\n\n・敵がブロック中でない味方に攻撃を当てた時、攻撃した敵に状態変化「毒(20倍)」(200TU持続)および「怯え」を付与する。対象の既存の状態変化、および「アンガー」系、「怯え」系の効果は上書きされる。この効果は、攻撃が当たったブロック中でない味方1体につき1回発動する。\n-怯え状態のキャラは次のターンの攻撃力が0.75倍され、その後怯え状態は解除される。他の効果によって攻撃力が増加している場合、怯えによる効果は減少することがある。\n\n・このキャラが場に出た時、以下の効果が発動する。\n-味方（このバトル中にスキルの効果で召喚されたキャラを除く）が控えを含めて5体以上いる場合、自身の分身を味方の控えの最後尾に1体出現させる。召喚されるファフニールのレベル、上限解放、覚醒数、潜在能力、ブースト、熟練度、装備している武器やアクセサリーは全て、このキャラと同じになる。\n-敵（このバトル中にスキルの効果で召喚されたキャラを除く）が控えを含めて5体以上いる場合、場にいる闇属性または地属性の味方1体につき、「インポスター」を1体、敵の控えのランダムな位置に出現させる。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "攻撃力アップLv3",
+                "SkillDescription": "攻撃力300増加。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "最大HPアップLv3",
+                "SkillDescription": "最大HP1200増加。"
+            },
+            {
+                "SkillCodename": "AxeMinusDamageLv3",
+                "SkillTitle": "斧耐性Lv3",
+                "SkillDescription": "斧を装備したキャラの攻撃で受けるダメージ量を10%減少。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefHammer",
+                "SkillTitle": "免許皆伝:ハンマー",
+                "SkillDescription": "ハンマーも得意武器として扱うことができる。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "ハンマー"
+            }
+        },
+        "Conjures": [
+            "FafnirRegular02",
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "あたしは死の竜ファフニール。\n最強の竜の娘なんだから。\n勘違いすんな、命令は聞かないよ！\n\nでもまあ、暇なら付き合う。\n宝物に手ぇ出したら許さないから。\n……あと、あたしのこと忘れんなよ。"
+            ],
+            "Login": [
+                "遅いっ！"
+            ],
+            "Tap": [
+                "パパは青い花が",
+                "「宝物」ってのは",
+                "オーディン？"
+            ],
+            "Idle": [
+                "寝てんの？"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "AlwaysTrue": 1.01,
+                "1EnemyPoisonedNotFafnirRegularEnemyMarked3": 1.05
+            },
+            "SkillUse": {
+                "グレイプニル": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "邪竜結晶": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125,
+                        "NoAlliesIsInstantKillImmunityOnce": 125
+                    }
+                },
+                "ルナティックレイン": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                },
+                "竜哭": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "1EnemyIsNotSummonedAndNotBoss": 150,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神なる竜の証",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     }

@@ -1,6 +1,6 @@
 {
   "Version": 23,
-  "Time": 1797551027,
+  "Time": 1797986834,
   "AnimationData": {
     "AnimationData": [
       {
@@ -51309,6 +51309,30 @@
       },
       {
         "config": "default",
+        "attack": "SingleAttackAOdinDark",
+        "class": "AnimConfig",
+        "overrideAttackName": "OdinDarkAttack1"
+      },
+      {
+        "config": "default",
+        "attack": "SpecialAttackAOdinDark",
+        "class": "AnimConfig",
+        "overrideAttackName": "OdinDarkSp"
+      },
+      {
+        "config": "default",
+        "attack": "EnemyBuffAOdinDark",
+        "class": "AnimConfig",
+        "overrideAttackName": "OdinDarkBuff"
+      },
+      {
+        "config": "default",
+        "attack": "StrongBuffAOdinDark",
+        "class": "AnimConfig",
+        "overrideAttackName": "OdinDarkStun1"
+      },
+      {
+        "config": "default",
         "attack": "SingleAttackAFafnirRegularBoss",
         "class": "AnimConfig",
         "overrideAttackName": "FafnirAttack1"
@@ -51422,9 +51446,7 @@
         "zoomOutDuration": 0.4,
         "cameraShake": "Large",
         "cameraShakeDuration": 0.5,
-        "endOfTurnDelay": 0.9,
-        "fadeMonsterDelay": 0,
-        "fadeMonsterDuration": 2.8
+        "endOfTurnDelay": 0.9
       },
       {
         "config": "default",
@@ -51457,6 +51479,30 @@
         "endOfTurnDelay": 1,
         "fadeMonsterDelay": 0.2,
         "fadeMonsterDuration": 3
+      },
+      {
+        "config": "default",
+        "attack": "SingleAttackAFafnirRegular",
+        "class": "AnimConfig",
+        "overrideAttackName": "FafnirAttack1"
+      },
+      {
+        "config": "default",
+        "attack": "AllyBuffAFafnirRegular",
+        "class": "AnimConfig",
+        "overrideAttackName": "FafnirBuff"
+      },
+      {
+        "config": "default",
+        "attack": "SpecialAttackAFafnirRegular",
+        "class": "AnimConfig",
+        "overrideAttackName": "FafnirSP"
+      },
+      {
+        "config": "default",
+        "attack": "EnemyBuffAFafnirRegular",
+        "class": "AnimConfig",
+        "overrideAttackName": "FafnirRoar"
       },
       {
         "config": "default",

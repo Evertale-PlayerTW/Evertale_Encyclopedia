@@ -11590,6 +11590,17 @@
                     "TwoFaceDemon01"
                 ],
                 "RelationshipBuff": "攻擊力+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
             }
         }
     },
@@ -11939,6 +11950,17 @@
                     "TwoFaceDemon01"
                 ],
                 "RelationshipBuff": "攻擊力+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
             }
         }
     },
@@ -13888,6 +13910,17 @@
                     "MartialArtistGirl01"
                 ],
                 "RelationshipBuff": "攻擊力+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
             }
         }
     },
@@ -14252,6 +14285,17 @@
                     "MartialArtistGirl01"
                 ],
                 "RelationshipBuff": "攻擊力+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
             }
         }
     },
@@ -61990,6 +62034,17 @@
                     "HighAngelSoldier01"
                 ],
                 "RelationshipBuff": "生命值+3%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
             }
         }
     },
@@ -62244,6 +62299,17 @@
                     "SpearGirlWarrior01",
                     "PinkHairWitch01",
                     "HighAngelSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
                 ],
                 "RelationshipBuff": "生命值+3%"
             }
@@ -139019,29 +139085,29 @@
         "ActiveSkill": [
             {
                 "SkillCodename": "SingleAttackASnowWhiteNew",
-                "SkillTitle": "靈魂碎片",
-                "SkillDescription": "對敵單體造成400%傷害。若使用者已入場不小於100TU，改為700%傷害；使用者已入場不小於200TU則改為1000%傷害。此攻擊無視非BOSS敵人的防止擊敗效果、傷害減免、反擊姿態與皮膚被動效果。\n\n命中目標將移除睡眠與燃燒狀態（含深度睡眠、超級治癒燃燒），並賦予999TU致命毒，此效果將覆蓋敵人其他狀態。\n\n隨後在敵方增援隊列隨機位置加入一隻黑盾衛，本回合開始時無敵方增援則不發動。\n\n致命毒將覆蓋受影響敵人的其他狀態，僅可被燃燒或匿蹤狀態覆蓋，無法被淨化；傷害為普通毒的2倍，無視防止擊敗效果（防止中毒傷害擊敗、防止非攻擊傷害擊敗除外），無法對燃燒狀態單位與BOSS生效。",
+                "SkillTitle": "蓄力之箭",
+                "SkillDescription": "對1個敵人造成400%的傷害。若使用者已入場不小於100TU，則改為造成700%的傷害；若使用者已入場不小於200TU，則改為造成1000%的傷害。此技能無視目標的減傷效果、「反擊態勢」狀態效果及反彈被動技能與非BOSS目標防止被擊敗的效果或被動技能。\n移除目標的任何睡眠與燃燒狀態，並使其陷入持續999TU的致命毒狀態。致命毒會覆蓋目標身上的其他狀態效果。\n若當前回合開始時敵方有援軍，則召喚1個「黑盾衛」至敵方援軍隊伍的隨機位置。\n致命毒所造成的傷害是中毒的2倍，可被燃燒或匿蹤狀態效果覆蓋，但不會被其他狀態覆蓋或被「淨化」類的技能清除。致命毒無視目標防止被擊敗的效果或被動技能，除非該效果能防止目標被中毒或非攻擊傷害擊敗。致命毒對BOSS類或處於燃燒狀態的單位無效。",
                 "TU": 50,
                 "Spirit": "+2"
             },
             {
                 "SkillCodename": "BloodyBuffASnowWhiteNew",
-                "SkillTitle": "血液循環",
-                "SkillDescription": "若己方增援末尾有盾衛，將犧牲該盾衛，並根據盾衛的屬性發動以下效果：\n-水、火、光屬性：全體非火屬性敵人進入燃燒狀態，隨後全體敵人進入100TU睡眠狀態（即使已在戰場上進入過睡眠狀態仍可生效），此效果將覆蓋單位其他狀態。\n-風、土、闇屬性：全體己方單位當前TU減少50，並獲得超級匿蹤與匿蹤護盾。\n\n若未犧牲盾衛，則在己方增援末尾加入3隻超級盾衛（隨機為超級黑盾衛和、或超級白盾衛）。\n\n此技能使用後必須等50TU後才能再次使用。對燃燒狀態單位造成傷害或受到其傷害的單位，也將進入燃燒狀態。超級匿蹤將覆蓋其他狀態，處於超級匿蹤的單位無視針對2個以上目標的敵方攻擊；生效後無視3次敵方攻擊即解除，可被除普通匿蹤外的其他狀態覆蓋，受到傷害不會解除。匿蹤護盾可擋住匿蹤狀態下單位即將受到的1次非匿蹤狀態效果。",
+                "SkillTitle": "獻祭循環",
+                "SkillDescription": "若己方援軍隊尾有盾衛，則犧牲該盾衛，並根據其屬性觸發以下效果：\n·水、火或光屬性：使場上所有非火屬性的敵人陷入燃燒狀態。然後讓場上所有敵人睡眠100TU，進場後已經陷入過睡眠狀態的敵方單位亦可生效。燃燒與睡眠會覆蓋目標身上的其他狀態效果。\n·雷、地或暗屬性：場上所有己方單位當前TU減少50TU，並獲得匿蹤（3次）狀態與匿蹤護盾效果。\n若未犧牲盾衛，則召喚3個超級盾衛至己方援軍隊尾（每個盾衛隨機為「超級黑盾衛」或「超級白盾衛」）。\n此技能使用後必須等50TU後才能再使用。\n一個單位在給予或受到一個處於燃燒狀態的單位傷害後也會陷入燃燒狀態。\n匿蹤（3次）會覆蓋身上的其他狀態效果。處於匿蹤（3次）狀態的單位無視於敵方此後三次的多體攻擊。匿蹤（3次）可被普通匿蹤以外的其他狀態效果覆蓋。即使處於匿蹤（3次）狀態的單位受到傷害此效果也不會被移除。匿蹤護盾效果將防止下一次此單位的隱匿狀態被其他狀態效果覆蓋。",
                 "TU": 1,
                 "Spirit": "-1"
             },
             {
                 "SkillCodename": "AllyBuffASnowWhiteNew",
-                "SkillTitle": "命運之雪",
-                "SkillDescription": "解除戰場上全體己方單位的中毒與睡眠狀態（含深度睡眠、致命毒），全體己方單位回復相當於使用者攻擊力500%的生命值。\n\n隨後擊敗戰場上1名隨機的、生命值不超過最大25%的非BOSS、非幻影敵人（視為使用者以攻擊擊敗該敵人）。此生命值門檻會隨著技能在戰場上的使用次數每次增加25%（使用3次及以上後，最高可對滿生命值敵人生效）。此副效果無視復仇、復活被動技能，以及所有可防止該隨機敵人被擊敗的被動、主動技能效果。\n\n使用者每次使用其他主動技能時解鎖此技能，每次使用後或使用者離開戰場後重新鎖定，每場戰鬥最多可使用10次。",
+                "SkillTitle": "光影交錯",
+                "SkillDescription": "移除場上所有己方單位的中毒與睡眠狀態（包括致命毒與深度睡眠），回覆相當於使用者攻擊力500%的生命值。\n立即擊敗場上隨機1個生命值不高於最大值25%的非BOSS非幻影敵方單位。使用者在場期間此技能每使用過一次，該閾值提升25%。此效果無視防止目標被擊敗的效果或被動技能，且不會觸發目標的詛咒與祝福或復活類被動技能。使用者被視為透過攻擊擊敗目標。\n此技能每次使用後或此單位進場後必須先用其他主動技能後才能再次使用。此技能在一場戰鬥中只能使用10次。",
                 "TU": 1,
                 "Spirit": "+1"
             },
             {
                 "SkillCodename": "SpecialAttackASnowWhiteNew",
-                "SkillTitle": "黃昏裁決",
-                "SkillDescription": "對隨機2名敵人造成800%傷害。此攻擊無視守衛者效果，無視非BOSS敵人的防止擊敗效果與傷害減免，可命中處於匿蹤狀態或擁有無視多體攻擊被動效果的目標。\n\n此單位在戰場上期間，戰場上有5個以上單位（含己方幻影單位）因任何原因被擊敗或犧牲後解鎖。",
+                "SkillTitle": "黃昏庭院",
+                "SkillDescription": "對隨機2個敵人造成800%的傷害。此技能無視「守衛者」類的效果、非BOSS單位防止目標被擊敗的效果或被動技能、目標的減傷效果和隱匿狀態。此技能無法被無視雙體或多體攻擊的被動技能效果無視。\n只有在使用者在場期間至少有5個單位（包括己方幻影單位）被擊敗或犧牲後才能使用。",
                 "TU": 70,
                 "Spirit": "-2"
             }
@@ -139049,8 +139115,8 @@
         "PassiveSkill": [
             {
                 "SkillCodename": "TokenPassiveSnowWhiteNew",
-                "SkillTitle": "命運之種",
-                "SkillDescription": "此單位無法從場上回到援軍隊伍。\n\n此單位不會進入中毒狀態，也不會被非BOSS敵人以無傷害的方式立即擊敗。\n\n每當有盾衛從己方增援進入戰場時，此單位有20%的機率，每提升1次覺醒額外增加20%機率（4次覺醒時最高可達100%），立即將自身TU歸0，並淨化自身（移除睡眠、燃燒、中毒等負面狀態）。\n\n此單位進入戰鬥時：\n-若己方隊伍（含增援）有5個以上非召喚單位，則戰場上每有1名非召喚的風、土、闇屬性己方單位，就在己方增援隨機位置加入1隻超級黑盾衛；每有1名非召喚的水、火、光屬性己方單位，就在己方增援隨機位置加入1隻超級白盾衛。\n-若敵方隊伍（含增援）有5個以上非召喚單位，則戰場上每有1名非召喚敵人，就在敵方增援隨機位置加入1隻黑盾衛。"
+                "SkillTitle": "聖黑的雪姬",
+                "SkillDescription": "此單位無法從場上回到援軍隊伍。\n此單位不會陷入中毒狀態，且不會被非BOSS敵方單位以無傷害的方式立即擊敗。\n每當一個盾衛從己方援軍隊伍進場時，此單位有20%的概率立即使自身TU歸零並淨化自身（移除睡眠、燃燒、中毒等負面狀態效果）。此單位每覺醒一次，此效果的觸發概率增加20%。\n此單位進場時，觸發以下效果：\n·若己方隊伍中有至少5個非召喚物單位，則場上每有1個非召喚物的雷、地或暗屬性隊友，召喚1個“超級黑盾衛”至己方援軍隊伍的隨機位置；場上每有1個非召喚物的水、火或光屬性隊友，召喚1個“超級白盾衛”至己方援軍隊伍的隨機位置。\n·若敵方隊伍中有至少5個非召喚物單位，則場上每有1個非召喚物的敵方單位，召喚1個“黑盾衛”至敵方援軍隊伍的隨機位置。"
             },
             {
                 "SkillCodename": "PlusHPBoostLv3",
@@ -139113,7 +139179,7 @@
                 "IsWorldDeathCounter5": 1.1
             },
             "SkillUse": {
-                "靈魂碎片": {
+                "蓄力之箭": {
                     "BaseWeight": 1,
                     "Source": {
                         "TimeInCombat200AndEnemyHasNoProtector": 10
@@ -139140,7 +139206,7 @@
                         "IsMegaHealingBurn": 1.01
                     }
                 },
-                "血液循環": {
+                "獻祭循環": {
                     "BaseWeight": 75,
                     "Source": {
                         "Spirit2OrLessIsWorldDeathCounter5": 0.001,
@@ -139148,13 +139214,13 @@
                         "TimeInCombat200": 100
                     }
                 },
-                "命運之雪": {
+                "光影交錯": {
                     "BaseWeight": 2000,
                     "Source": {
                         "TimeInCombat200": 100
                     }
                 },
-                "黃昏裁決": {
+                "黃昏庭院": {
                     "BaseWeight": 10,
                     "Source": {
                         "AllEnemiesImposters": 0,
@@ -139241,29 +139307,29 @@
         "ActiveSkill": [
             {
                 "SkillCodename": "SingleAttackASnowWhiteNew",
-                "SkillTitle": "靈魂碎片",
-                "SkillDescription": "對敵單體造成400%傷害。若使用者已入場不小於100TU，改為700%傷害；使用者已入場不小於200TU則改為1000%傷害。此攻擊無視非BOSS敵人的防止擊敗效果、傷害減免、反擊姿態與皮膚被動效果。\n\n命中目標將移除睡眠與燃燒狀態（含深度睡眠、超級治癒燃燒），並賦予999TU致命毒，此效果將覆蓋敵人其他狀態。\n\n隨後在敵方增援隊列隨機位置加入一隻黑盾衛，本回合開始時無敵方增援則不發動。\n\n致命毒將覆蓋受影響敵人的其他狀態，僅可被燃燒或匿蹤狀態覆蓋，無法被淨化；傷害為普通毒的2倍，無視防止擊敗效果（防止中毒傷害擊敗、防止非攻擊傷害擊敗除外），無法對燃燒狀態單位與BOSS生效。",
+                "SkillTitle": "蓄力之箭",
+                "SkillDescription": "對1個敵人造成400%的傷害。若使用者已入場不小於100TU，則改為造成700%的傷害；若使用者已入場不小於200TU，則改為造成1000%的傷害。此技能無視目標的減傷效果、「反擊態勢」狀態效果及反彈被動技能與非BOSS目標防止被擊敗的效果或被動技能。\n移除目標的任何睡眠與燃燒狀態，並使其陷入持續999TU的致命毒狀態。致命毒會覆蓋目標身上的其他狀態效果。\n若當前回合開始時敵方有援軍，則召喚1個「黑盾衛」至敵方援軍隊伍的隨機位置。\n致命毒所造成的傷害是中毒的2倍，可被燃燒或匿蹤狀態效果覆蓋，但不會被其他狀態覆蓋或被「淨化」類的技能清除。致命毒無視目標防止被擊敗的效果或被動技能，除非該效果能防止目標被中毒或非攻擊傷害擊敗。致命毒對BOSS類或處於燃燒狀態的單位無效。",
                 "TU": 50,
                 "Spirit": "+2"
             },
             {
                 "SkillCodename": "BloodyBuffASnowWhiteNew",
-                "SkillTitle": "血液循環",
-                "SkillDescription": "若己方增援末尾有盾衛，將犧牲該盾衛，並根據盾衛的屬性發動以下效果：\n-水、火、光屬性：全體非火屬性敵人進入燃燒狀態，隨後全體敵人進入100TU睡眠狀態（即使已在戰場上進入過睡眠狀態仍可生效），此效果將覆蓋單位其他狀態。\n-風、土、闇屬性：全體己方單位當前TU減少50，並獲得超級匿蹤與匿蹤護盾。\n\n若未犧牲盾衛，則在己方增援末尾加入3隻超級盾衛（隨機為超級黑盾衛和、或超級白盾衛）。\n\n此技能使用後必須等50TU後才能再次使用。對燃燒狀態單位造成傷害或受到其傷害的單位，也將進入燃燒狀態。超級匿蹤將覆蓋其他狀態，處於超級匿蹤的單位無視針對2個以上目標的敵方攻擊；生效後無視3次敵方攻擊即解除，可被除普通匿蹤外的其他狀態覆蓋，受到傷害不會解除。匿蹤護盾可擋住匿蹤狀態下單位即將受到的1次非匿蹤狀態效果。",
+                "SkillTitle": "獻祭循環",
+                "SkillDescription": "若己方援軍隊尾有盾衛，則犧牲該盾衛，並根據其屬性觸發以下效果：\n·水、火或光屬性：使場上所有非火屬性的敵人陷入燃燒狀態。然後讓場上所有敵人睡眠100TU，進場後已經陷入過睡眠狀態的敵方單位亦可生效。燃燒與睡眠會覆蓋目標身上的其他狀態效果。\n·雷、地或暗屬性：場上所有己方單位當前TU減少50TU，並獲得匿蹤（3次）狀態與匿蹤護盾效果。\n若未犧牲盾衛，則召喚3個超級盾衛至己方援軍隊尾（每個盾衛隨機為「超級黑盾衛」或「超級白盾衛」）。\n此技能使用後必須等50TU後才能再使用。\n一個單位在給予或受到一個處於燃燒狀態的單位傷害後也會陷入燃燒狀態。\n匿蹤（3次）會覆蓋身上的其他狀態效果。處於匿蹤（3次）狀態的單位無視於敵方此後三次的多體攻擊。匿蹤（3次）可被普通匿蹤以外的其他狀態效果覆蓋。即使處於匿蹤（3次）狀態的單位受到傷害此效果也不會被移除。匿蹤護盾效果將防止下一次此單位的隱匿狀態被其他狀態效果覆蓋。",
                 "TU": 1,
                 "Spirit": "-1"
             },
             {
                 "SkillCodename": "AllyBuffASnowWhiteNew",
-                "SkillTitle": "命運之雪",
-                "SkillDescription": "解除戰場上全體己方單位的中毒與睡眠狀態（含深度睡眠、致命毒），全體己方單位回復相當於使用者攻擊力500%的生命值。\n\n隨後擊敗戰場上1名隨機的、生命值不超過最大25%的非BOSS、非幻影敵人（視為使用者以攻擊擊敗該敵人）。此生命值門檻會隨著技能在戰場上的使用次數每次增加25%（使用3次及以上後，最高可對滿生命值敵人生效）。此副效果無視復仇、復活被動技能，以及所有可防止該隨機敵人被擊敗的被動、主動技能效果。\n\n使用者每次使用其他主動技能時解鎖此技能，每次使用後或使用者離開戰場後重新鎖定，每場戰鬥最多可使用10次。",
+                "SkillTitle": "光影交錯",
+                "SkillDescription": "移除場上所有己方單位的中毒與睡眠狀態（包括致命毒與深度睡眠），回覆相當於使用者攻擊力500%的生命值。\n立即擊敗場上隨機1個生命值不高於最大值25%的非BOSS非幻影敵方單位。使用者在場期間此技能每使用過一次，該閾值提升25%。此效果無視防止目標被擊敗的效果或被動技能，且不會觸發目標的詛咒與祝福或復活類被動技能。使用者被視為透過攻擊擊敗目標。\n此技能每次使用後或此單位進場後必須先用其他主動技能後才能再次使用。此技能在一場戰鬥中只能使用10次。",
                 "TU": 1,
                 "Spirit": "+1"
             },
             {
                 "SkillCodename": "SpecialAttackASnowWhiteNew",
-                "SkillTitle": "黃昏裁決",
-                "SkillDescription": "對隨機2名敵人造成800%傷害。此攻擊無視守衛者效果，無視非BOSS敵人的防止擊敗效果與傷害減免，可命中處於匿蹤狀態或擁有無視多體攻擊被動效果的目標。\n\n此單位在戰場上期間，戰場上有5個以上單位（含己方幻影單位）因任何原因被擊敗或犧牲後解鎖。",
+                "SkillTitle": "黃昏庭院",
+                "SkillDescription": "對隨機2個敵人造成800%的傷害。此技能無視「守衛者」類的效果、非BOSS單位防止目標被擊敗的效果或被動技能、目標的減傷效果和隱匿狀態。此技能無法被無視雙體或多體攻擊的被動技能效果無視。\n只有在使用者在場期間至少有5個單位（包括己方幻影單位）被擊敗或犧牲後才能使用。",
                 "TU": 70,
                 "Spirit": "-2"
             }
@@ -139271,13 +139337,13 @@
         "PassiveSkill": [
             {
                 "SkillCodename": "TokenPassiveSnowWhiteNew",
-                "SkillTitle": "命運之種",
-                "SkillDescription": "此單位無法從場上回到援軍隊伍。\n\n此單位不會進入中毒狀態，也不會被非BOSS敵人以無傷害的方式立即擊敗。\n\n每當有盾衛從己方增援進入戰場時，此單位有20%的機率，每提升1次覺醒額外增加20%機率（4次覺醒時最高可達100%），立即將自身TU歸0，並淨化自身（移除睡眠、燃燒、中毒等負面狀態）。\n\n此單位進入戰鬥時：\n-若己方隊伍（含增援）有5個以上非召喚單位，則戰場上每有1名非召喚的風、土、闇屬性己方單位，就在己方增援隨機位置加入1隻超級黑盾衛；每有1名非召喚的水、火、光屬性己方單位，就在己方增援隨機位置加入1隻超級白盾衛。\n-若敵方隊伍（含增援）有5個以上非召喚單位，則戰場上每有1名非召喚敵人，就在敵方增援隨機位置加入1隻黑盾衛。"
+                "SkillTitle": "聖黑的雪姬",
+                "SkillDescription": "此單位無法從場上回到援軍隊伍。\n此單位不會陷入中毒狀態，且不會被非BOSS敵方單位以無傷害的方式立即擊敗。\n每當一個盾衛從己方援軍隊伍進場時，此單位有20%的概率立即使自身TU歸零並淨化自身（移除睡眠、燃燒、中毒等負面狀態效果）。此單位每覺醒一次，此效果的觸發概率增加20%。\n此單位進場時，觸發以下效果：\n·若己方隊伍中有至少5個非召喚物單位，則場上每有1個非召喚物的雷、地或暗屬性隊友，召喚1個“超級黑盾衛”至己方援軍隊伍的隨機位置；場上每有1個非召喚物的水、火或光屬性隊友，召喚1個“超級白盾衛”至己方援軍隊伍的隨機位置。\n·若敵方隊伍中有至少5個非召喚物單位，則場上每有1個非召喚物的敵方單位，召喚1個“黑盾衛”至敵方援軍隊伍的隨機位置。"
             },
             {
                 "SkillCodename": "StrongPassiveSnowWhiteNew",
-                "SkillTitle": "黑與白",
-                "SkillDescription": "若此單位生命值高於1時，受到即將導致其被擊敗的敵方攻擊或狀態效果，將保留1點生命值存活。\n\n此單位進入戰鬥時，獲得燃燒護盾、睡眠護盾、暈眩護盾與超級匿蹤；每個自身回合結束時，再次獲得上述護盾與超級匿蹤。每種護盾可擋住1次對應的狀態效果，隨後解除，相同護盾無法疊加。\n\n此單位每獲得1次回合，將根據戰場上的己方單位數量，每有1名己方單位回復自身最大生命值的25%（戰場上有4名己方單位時，最高可回復100%）。\n\n此單位擁有30%傷害減免，戰場上或己方增援中每有1名己方盾衛，額外增加10%傷害減免（戰場上或增援中有4名盾衛時，最高可達70%）。\n\n若回合結束時此單位生命值低於最大的50%，且己方增援末尾有盾衛，將犧牲該盾衛，全體己方單位回復滿生命值並進入憤怒狀態，隨後此單位TU歸0。此效果將覆蓋單位身上其他憤怒技能的效果，憤怒狀態的單位攻擊力提升至1.5倍，持續到下一個自身回合結束。"
+                "SkillTitle": "復甦的魔女",
+                "SkillDescription": "若受到超過自己剩餘生命值的傷害，會以1點生命值倖存，僅當受到該傷害前的生命值大於1時才會生效。\n此單位進場時及每當此單位的回合結束時，獲得燃燒抵抗、睡眠抵抗、眩暈抵抗與匿蹤（3次）狀態。各類抵抗會防止一次各自負面狀態效果，之後該類抵抗會被移除。各類抵抗效果次數各自無法疊加。\n每當此單位的回合開始時，場上每有1個己方單位，此單位回復自身最大生命值的25%（場上有4個己方單位時至多回復100%）。\n此單位受到敵方攻擊的傷害減少30%。己方場上與援軍隊伍中每有1個盾衛，受到的傷害額外減少10%（有4個盾衛時至多減少70%）。\n若此單位在任意單位的回合結束時生命值低於最大值的50%且己方援軍隊尾存在“盾衛”，則犧牲該盾衛來回复場上所有己方單位最大生命值的100%並使其攻擊力增加為1.5倍直到其下個回合結束並使此單位TU歸零立即獲得一個回合。此效果會涵蓋原先的狂熱效果。"
             },
             {
                 "SkillCodename": "PlusHPBoostLv3",
@@ -139340,7 +139406,7 @@
                 "IsWorldDeathCounter5": 1.1
             },
             "SkillUse": {
-                "靈魂碎片": {
+                "蓄力之箭": {
                     "BaseWeight": 1,
                     "Source": {
                         "TimeInCombat200AndEnemyHasNoProtector": 10
@@ -139367,7 +139433,7 @@
                         "IsMegaHealingBurn": 1.01
                     }
                 },
-                "血液循環": {
+                "獻祭循環": {
                     "BaseWeight": 75,
                     "Source": {
                         "Spirit2OrLessIsWorldDeathCounter5": 0.001,
@@ -139375,13 +139441,13 @@
                         "TimeInCombat200": 100
                     }
                 },
-                "命運之雪": {
+                "光影交錯": {
                     "BaseWeight": 2000,
                     "Source": {
                         "TimeInCombat200": 100
                     }
                 },
-                "黃昏裁決": {
+                "黃昏庭院": {
                     "BaseWeight": 10,
                     "Source": {
                         "AllEnemiesImposters": 0,
@@ -149246,7 +149312,7 @@
         "Hp_Base": 5485,
         "Speed": 605,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "居然知道請本天才出馬，\n你還挺有眼光的嘛♪",
         "LeaderSkill": {
             "SkillCodename": "AttackAndHPUp6Fire",
@@ -149619,6 +149685,794 @@
                     "RoseElf01"
                 ],
                 "RelationshipBuff": "攻擊力+2%"
+            }
+        }
+    },
+    "OdinDark01": {
+        "Name": "奧丁",
+        "Name2": "黑蝕全能者",
+        "FullName": "奧丁 - 黑蝕全能者",
+        "Family": "OdinDark",
+        "Profile": "奧丁始終能看透遙遠的未來。為了維護自己所統治的世界的秩序，她無暇回首過去。——不，並非無暇回首。她甚至從未想過要回首過去。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "長槍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 28,
+        "Atk_Base": 1153,
+        "Hp_Base": 5445,
+        "Speed": 610,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "我不會再拋下你了\n我會一直陪在你身邊",
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpDeathD",
+            "SkillTitle": "闇屬性猛攻",
+            "SkillDescription": "所有闇屬性隊友的攻擊力會增加15%"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDark",
+                "SkillTitle": "渡鴉突襲",
+                "SkillDescription": "對1個敵人造成200%的傷害，使用者進場後每成功對處於中毒狀態的敵人造成一次傷害，傷害上升200%，至多上升為1000%；除目標外，敵方場上每存在1個處於中毒狀態的單位，抽取敵方1點靈氣。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDark",
+                "SkillTitle": "魔眼解放",
+                "SkillDescription": "對場上所有敵人造成250%的傷害，使用者進場後每使用過此技能一次，傷害上升250%，至多上升為1000%。若該回合開始時敵方場上不存在已被洗腦的單位，則洗腦所有受到傷害且處於中毒狀態的敵人。\n被洗腦的單位下一個回合開始時將失去該回合且使用者將被淨化並獲得一個回合，此後洗腦終止。洗腦不屬於狀態效果，無法被淨化，但會因使用者被擊敗或離場而終止。洗腦對BOSS類單位無效。\n僅當敵方場上存在至少2個處於中毒狀態的單位時才可使用。此技能使用後必須等50TU後才能再次使用。",
+                "TU": 50,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDark",
+                "SkillTitle": "群鴉送葬",
+                "SkillDescription": "移除場上所有敵方單位的中毒抵抗與任何燃燒狀態，並使其陷入持續200TU的急性劇毒狀態。此技能使用後必須等25TU後才能再使用。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "-1"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDark",
+                "SkillTitle": "黑蝕全能者",
+                "SkillDescription": "若受到超過自己剩餘生命值的傷害，會以1點生命值倖存，僅當受到該傷害前的生命值大於1時才會生效。\n此單位無法從場上回到援軍隊伍。若己方場上存在其他單位，此單位不會被眩暈。\n每當任意單位的回合結束後，若敵方場上存在至多1個處於中毒狀態的單位，則隨機使1個不處於中毒狀態的敵方單位陷入持續200TU的急性劇毒狀態。\n此單位回復所造成傷害100%的生命值。此單位的攻擊無視目標的減傷效果與非BOSS單位防止目標被擊敗的效果或被動技能。\n每當此單位的一次攻擊擊敗場上任意數量敵方單位後，使場上所有不處於中毒狀態的敵方單位獲得背叛標記。每當有被背叛標記的單位獲得回合並在該回合結束時仍然存活，移除背叛標記並使隨機2個該單位的敵方單位TU歸零順次獲得下一回合。一些影響TU的技能效果可能會改變此效果發動的時機。背叛標記不是狀態效果，無法被淨化。有背叛標記的單位離場時會移除背叛標記。背叛標記對BOSS類單位無效且無法疊加。"
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDark",
+                "SkillTitle": "萬象睿智",
+                "SkillDescription": "此單位進場時獲得睡眠抵抗、燃燒抵抗與中毒抵抗。各類抵抗會防止一次各自負面狀態效果，之後該類抵抗會被移除。各類抵抗效果次數各自無法疊加。\n每當處於中毒狀態的敵方單位獲得回合時，此單位獲得1個「能量值」並回覆最大生命值的50%。能量可用在特定技能。每個單位最多可累積3個能量值，單位離場時其所有能量值清零。\n此單位進場後50TU內獲得下述效果：\n·無法被非BOSS敵方單位以無傷害的方式立即擊敗。\n·受到敵方攻擊的傷害減少50%。\n若敵方單位的回合開始時敵方場上存在至少2個處於中毒狀態的單位，則在該回合結束後，此單位有20%的機率TU歸零立即獲得一個回合，並終止敵方效果對此單位主動技能的封鎖。此效果無法終止時間停止效果。此單位每覺醒一次，此效果的觸發機率增加20%。若此效果在10TU內觸發達到3次，則需要過50TU後才能再次觸發。一些影響TU的技能效果可能會改變此TU減少效果發動的時機。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "提升生命值Lv3",
+                "SkillDescription": "此單位的最大生命值增加1200。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "提升攻擊力Lv3",
+                "SkillDescription": "此單位的攻擊力增加300。"
+            },
+            {
+                "SkillCodename": "FireMinusDamageLv3",
+                "SkillTitle": "火系耐性Lv3",
+                "SkillDescription": "若此單位受到火屬性的敵人攻擊，所受到的傷害會減少10%。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefGreatSword",
+                "SkillTitle": "雙手劍大師",
+                "SkillDescription": "若此單位裝備雙手劍類型武器，武器技能會啟用。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "雙手劍"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "我是前任主神，奧丁。\n你很在意這股黑色的力量嗎？\n這其中有些隱情呢。\n\n我能看見未來。\n但做出選擇的時刻，永遠是現在。\n來吧，我們一起去看看吧。"
+            ],
+            "Login": [
+                "歡迎回來。今天我也看到了幾個不同的未來。\n不過，選擇哪一種就看你自己了。來吧，我們出發吧。"
+            ],
+            "Tap": [
+                "這股黑色的力量？是從托爾那裡借來的哦。\n雖然她本人說這是「情侶裝」……你不覺得有點不太對嗎？",
+                "知道未來會覺得無聊嗎？換作以前的我，的確會這麼說呢。\n現在可不一樣了。即便能預見未來，與誰同行，沿途的風景也會有所不同。",
+                "你喜歡蘋果派嗎？自從吃過一次佈倫希爾德做的蘋果派，我就一直念念不忘。\n我們約好了，下次她會以朋友的身份為我烤一個。"
+            ],
+            "Idle": [
+                "睡著了嗎？那就稍微休息一下吧。未來又不會跑掉。\n偶爾選擇什麼都不做，倒也不錯。"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "2EnemiesPoisonedAlt": 1.05,
+                "AllEnemiesPoisonedAlt": 1.1,
+                "Has5GoodGirlBuff": 1.1,
+                "Has4GoodGirlBuffExactly": 1.1
+            },
+            "SkillUse": {
+                "渡鴉突襲": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "魔眼解放": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "群鴉送葬": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
+            }
+        }
+    },
+    "OdinDark02": {
+        "Name": "奧丁",
+        "Name2": "黑蝕全能者",
+        "FullName": "奧丁 - 黑蝕全能者",
+        "Family": "OdinDark",
+        "Profile": "洞悉一切的她，始終知道什麼才是「正確答案」。比起兩人喪命，她會選擇僅有一人喪命的未來。比起拯救千人，她會選擇守護一個國家的未來。在做出這些選擇時，她從未有過絲毫猶豫。",
+        "AscendedId": "OdinDark03",
+        "Profile_Ascended": "曾經，為了拯救更多的人，她捨棄了一名女武神。因為那是「正確答案」。然而，當兩人在死後的世界重逢時，她下定決心，這次絕對不會再拋下她。即便自己的靈魂因此破碎——也要拋開“正確答案”，去拯救自己想要拯救的人。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "長槍",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 34,
+        "Atk_Base": 1472,
+        "Hp_Base": 7060,
+        "Speed": 610,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpDeathD",
+            "SkillTitle": "闇屬性猛攻",
+            "SkillDescription": "所有闇屬性隊友的攻擊力會增加15%"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDark",
+                "SkillTitle": "渡鴉突襲",
+                "SkillDescription": "對1個敵人造成200%的傷害，使用者進場後每成功對處於中毒狀態的敵人造成一次傷害，傷害上升200%，至多上升為1000%；除目標外，敵方場上每存在1個處於中毒狀態的單位，抽取敵方1點靈氣。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDark",
+                "SkillTitle": "魔眼解放",
+                "SkillDescription": "對場上所有敵人造成250%的傷害，使用者進場後每使用過此技能一次，傷害上升250%，至多上升為1000%。若該回合開始時敵方場上不存在已被洗腦的單位，則洗腦所有受到傷害且處於中毒狀態的敵人。\n被洗腦的單位下一個回合開始時將失去該回合且使用者將被淨化並獲得一個回合，此後洗腦終止。洗腦不屬於狀態效果，無法被淨化，但會因使用者被擊敗或離場而終止。洗腦對BOSS類單位無效。\n僅當敵方場上存在至少2個處於中毒狀態的單位時才可使用。此技能使用後必須等50TU後才能再次使用。",
+                "TU": 50,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDark",
+                "SkillTitle": "群鴉送葬",
+                "SkillDescription": "移除場上所有敵方單位的中毒抵抗與任何燃燒狀態，並使其陷入持續200TU的急性劇毒狀態。此技能使用後必須等25TU後才能再使用。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "StrongBuffAOdinDark",
+                "SkillTitle": "萬法歸一",
+                "SkillDescription": "移除敵方場上隨機1個非BOSS非幻影單位身上的速敗抵抗並立即擊敗該單位。此效果無視於防止目標被擊敗的效果或被動技能，且不會觸發目標的詛咒與祝福或復活類被動技能。使用者被視為透過攻擊擊敗目標。\n使用者必須有3個「能量值」且有有效目標才能使用此技能。此技能在一場戰鬥中只能使用一次。",
+                "TU": 10,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDark",
+                "SkillTitle": "黑蝕全能者",
+                "SkillDescription": "若受到超過自己剩餘生命值的傷害，會以1點生命值倖存，僅當受到該傷害前的生命值大於1時才會生效。\n此單位無法從場上回到援軍隊伍。若己方場上存在其他單位，此單位不會被眩暈。\n每當任意單位的回合結束後，若敵方場上存在至多1個處於中毒狀態的單位，則隨機使1個不處於中毒狀態的敵方單位陷入持續200TU的急性劇毒狀態。\n此單位回復所造成傷害100%的生命值。此單位的攻擊無視目標的減傷效果與非BOSS單位防止目標被擊敗的效果或被動技能。\n每當此單位的一次攻擊擊敗場上任意數量敵方單位後，使場上所有不處於中毒狀態的敵方單位獲得背叛標記。每當有被背叛標記的單位獲得回合並在該回合結束時仍然存活，移除背叛標記並使隨機2個該單位的敵方單位TU歸零順次獲得下一回合。一些影響TU的技能效果可能會改變此效果發動的時機。背叛標記不是狀態效果，無法被淨化。有背叛標記的單位離場時會移除背叛標記。背叛標記對BOSS類單位無效且無法疊加。"
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDark",
+                "SkillTitle": "萬象睿智",
+                "SkillDescription": "此單位進場時獲得睡眠抵抗、燃燒抵抗與中毒抵抗。各類抵抗會防止一次各自負面狀態效果，之後該類抵抗會被移除。各類抵抗效果次數各自無法疊加。\n每當處於中毒狀態的敵方單位獲得回合時，此單位獲得1個「能量值」並回覆最大生命值的50%。能量可用在特定技能。每個單位最多可累積3個能量值，單位離場時其所有能量值清零。\n此單位進場後50TU內獲得下述效果：\n·無法被非BOSS敵方單位以無傷害的方式立即擊敗。\n·受到敵方攻擊的傷害減少50%。\n若敵方單位的回合開始時敵方場上存在至少2個處於中毒狀態的單位，則在該回合結束後，此單位有20%的機率TU歸零立即獲得一個回合，並終止敵方效果對此單位主動技能的封鎖。此效果無法終止時間停止效果。此單位每覺醒一次，此效果的觸發機率增加20%。若此效果在10TU內觸發達到3次，則需要過50TU後才能再次觸發。一些影響TU的技能效果可能會改變此TU減少效果發動的時機。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "提升生命值Lv3",
+                "SkillDescription": "此單位的最大生命值增加1200。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "提升攻擊力Lv3",
+                "SkillDescription": "此單位的攻擊力增加300。"
+            },
+            {
+                "SkillCodename": "FireMinusDamageLv3",
+                "SkillTitle": "火系耐性Lv3",
+                "SkillDescription": "若此單位受到火屬性的敵人攻擊，所受到的傷害會減少10%。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefGreatSword",
+                "SkillTitle": "雙手劍大師",
+                "SkillDescription": "若此單位裝備雙手劍類型武器，武器技能會啟用。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "雙手劍"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "我是前任主神，奧丁。\n你很在意這股黑色的力量嗎？\n這其中有些隱情呢。\n\n我能看見未來。\n但做出選擇的時刻，永遠是現在。\n來吧，我們一起去看看吧。"
+            ],
+            "Login": [
+                "歡迎回來。今天我也看到了幾個不同的未來。\n不過，選擇哪一種就看你自己了。來吧，我們出發吧。"
+            ],
+            "Tap": [
+                "這股黑色的力量？是從托爾那裡借來的哦。\n雖然她本人說這是「情侶裝」……你不覺得有點不太對嗎？",
+                "知道未來會覺得無聊嗎？換作以前的我，的確會這麼說呢。\n現在可不一樣了。即便能預見未來，與誰同行，沿途的風景也會有所不同。",
+                "你喜歡蘋果派嗎？自從吃過一次佈倫希爾德做的蘋果派，我就一直念念不忘。\n我們約好了，下次她會以朋友的身份為我烤一個。"
+            ],
+            "Idle": [
+                "睡著了嗎？那就稍微休息一下吧。未來又不會跑掉。\n偶爾選擇什麼都不做，倒也不錯。"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "2EnemiesPoisonedAlt": 1.05,
+                "AllEnemiesPoisonedAlt": 1.1,
+                "Has5GoodGirlBuff": 1.1,
+                "Has4GoodGirlBuffExactly": 1.1
+            },
+            "SkillUse": {
+                "渡鴉突襲": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "魔眼解放": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "群鴉送葬": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                },
+                "萬法歸一": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsNotInstantKillImmuneOrMirage": 100,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
+            }
+        }
+    },
+    "FafnirRegular01": {
+        "Name": "法夫納",
+        "Name2": "煉獄死龍",
+        "FullName": "法夫納 - 煉獄死龍",
+        "Family": "FafnirRegular",
+        "Profile": "法夫納從小便憧憬著父親每每提起時都滿臉自豪的奧丁。洞悉一切的主神。比任何人都更關心阿斯嘉德未來的人。也是父親就算賭上性命也想守護的人。她一直希望，自己有朝一日也能為奧丁大人效力。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "雙手斧",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 28,
+        "Atk_Base": 660,
+        "Hp_Base": 10829,
+        "Speed": 235,
+        "Power": 169548,
+        "Visible": false,
+        "GachaIntro": "啊哈，你以為抓到我了？\n恰恰相反哦，雜～魚",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Death",
+            "SkillTitle": "闇屬性強化",
+            "SkillDescription": "所有闇屬性隊友的攻擊力會增加10%而最大生命值也會增加7%"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegular",
+                "SkillTitle": "格萊普尼爾",
+                "SkillDescription": "對1個敵人造成500%的傷害。使用者回復所造成傷害100%的生命值。此技能無視非BOSS目標防止被擊敗的效果或被動技能。\n當此技能成功對處於中毒狀態的敵方單位造成傷害時，有20%的機率使場上其他己方單位解除敵方技能效果造成的主動技能封鎖且TU歸零，使其順次獲得下一回合。使用者每覺醒一次，此效果的觸發機率增加20%。使用者每次進場後，此效果只能觸發3次。在由此技能而獲得的回合無法使用給予其他隊友回合的主動技能。使用者在因此類技能而獲得回合時仍可使用此技能。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegular",
+                "SkillTitle": "邪龍結晶",
+                "SkillDescription": "使場上所有己方單位獲得速敗抵抗、匿蹤（3次）狀態與匿蹤護盾效果，並使透過攻擊擊敗過至少1個敵人的單位金屬化。\n僅當己方場上存在至少2個不處於匿蹤狀態的單位或至少2個沒有速敗抵抗的單位時才可使用。此技能在一場戰鬥中只能使用五次。\n速敗抵抗會防止一次敵方非BOSS單位無傷害立即擊敗類效果對該單位的生效，之後速敗抵抗會被移除。速敗抵抗效果不會被無視，次數無法疊加。匿蹤（3次）會覆蓋身上的其他狀態效果，且可被普通匿蹤以外的其他狀態效果覆蓋。處於匿蹤（3次）狀態的單位無視於敵方此後三次的多體攻擊。即使處於匿蹤（3次）狀態的單位受到傷害此效果也不會被移除。匿蹤護盾效果將防止下一次此單位的匿蹤狀態被其他狀態效果覆蓋。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegular",
+                "SkillTitle": "瘋狂之雨",
+                "SkillDescription": "對場上隨機2個敵人造成1000%的傷害。移除受到此攻擊傷害的目標的任何燃燒狀態並使其陷入持續200TU的急性劇毒狀態。\n僅當敵方場上存在至少2個不處於中毒狀態的單位時才可使用。若此技能在10TU內使用達到3次，則有50TU的冷卻時間。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "EnemyBuffAFafnirRegular",
+                "SkillTitle": "龍哭",
+                "SkillDescription": "立即擊敗敵方場上隨機1個非BOSS非召喚物單位。此效果在援軍進場前觸發4次。此技能無視「守衛者」類的效果與防止目標被擊敗的效果或被動技能，且不會觸發目標的詛咒與祝福或復活類被動技能。使用者被視為透過攻擊擊敗目標。\n僅當使用者在場期間至少3隻非召喚物單位被擊敗或犧牲後才能使用。此技能在一場戰鬥中只能使用一次。",
+                "TU": 50,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegular",
+                "SkillTitle": "煉獄死龍",
+                "SkillDescription": "此單位不會被眩暈，且無法從場上回到援軍隊伍。\n此單位的攻擊無視「守衛者」類的效果、目標的減傷效果與匿蹤狀態。此技能無法被無視雙體或多體攻擊的被動技能效果無視。\n每當任意單位的回合結束後，若己方場上不存在守衛者，則此單位直到被擊敗為止成為守衛者。在此單位成為守衛者的期間，當敵方使用單體或雙體類攻擊時，此單位會以100%的機率將一個攻擊目標強制改為自身。不直接造成傷害的技能不會被改變目標。\n此單位進場後獲得下述效果：\n·50TU內不會陷入燃燒狀態，且無法被非BOSS敵方單位以無傷害的方式立即擊敗。\n·每當此單位進場後的前三個回合結束時，此單位金屬化。\n金屬化會使該單位此後三次遭受敵方攻擊時所受的傷害減少50%，之後金屬化會被移除。金屬化的減傷效果不會被不能無視金屬化的攻擊無視。已處於金屬化的單位再次金屬化時次數重置為三次，金屬化不屬於狀態效果。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "提升攻擊力Lv3",
+                "SkillDescription": "此單位的攻擊力增加300。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "提升生命值Lv3",
+                "SkillDescription": "此單位的最大生命值增加1200。"
+            },
+            {
+                "SkillCodename": "AxeMinusDamageLv3",
+                "SkillTitle": "單手斧類耐性LV3",
+                "SkillDescription": "若此單位受到裝備單手斧的敵人攻擊，所受到的傷害會減少10%。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefHammer",
+                "SkillTitle": "大槌大師",
+                "SkillDescription": "若此單位裝備大槌類型武器，武器技能會啟用。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "大槌"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "我是死之龍法夫納。\n我可是最強之龍的女兒。\n別搞錯了，我可不會聽你的命令！\n\n不過嘛，有空的話就陪陪你吧。\n要是敢打我寶物的主意，我可饒不了你。\n……還有，不准忘了我啊。"
+            ],
+            "Login": [
+                "太慢了！我才沒在等你。……今天去哪？\n要是去有趣的地方，我也跟著你去好了。"
+            ],
+            "Tap": [
+                "爸爸以前很喜歡藍色的花。他又強大，又溫柔……\n可每次我差點踩到花的時候，他都會真的生氣。是條奇怪的龍吧。",
+                "「寶物」可不只有金銀。還有名字、聲音、回憶之類的。\n……所以你要是敢擅自忘掉，我就把你揍飛。",
+                "奧丁？我還在生她的氣。也沒打算輕易原諒她。\n不過……她說這次會好好聽我講爸爸的事。所以我只是在盯著她而已。"
+            ],
+            "Idle": [
+                "睡著了嗎？……哼。那我就待在這裡陪你到睡醒吧。\n畢竟一個人的話，怎麼說呢……挺無聊的嘛。"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "AlwaysTrue": 1.01,
+                "1EnemyPoisonedNotFafnirRegularEnemyMarked3": 1.05
+            },
+            "SkillUse": {
+                "格萊普尼爾": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "邪龍結晶": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125,
+                        "NoAlliesIsInstantKillImmunityOnce": 125
+                    }
+                },
+                "瘋狂之雨": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                },
+                "龍哭": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "1EnemyIsNotSummonedAndNotBoss": 150,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
+            }
+        }
+    },
+    "FafnirRegular02": {
+        "Name": "法夫納",
+        "Name2": "煉獄死龍",
+        "FullName": "法夫納 - 煉獄死龍",
+        "Family": "FafnirRegular",
+        "Profile": "父親喜歡藍色的花。喜歡結在高高枝頭上的金色果實。其實，比起戰鬥，他更珍惜與女兒共度的時光──法夫納從未有一刻忘記這樣的父親。",
+        "AscendedId": "FafnirRegular03",
+        "Profile_Ascended": "與其失去，不如永遠束縛在身邊——縱使這種愛的方式早已扭曲，對她而言，唯有“不忘”，才是她對那些被遺忘之人心懷愛意的證明。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "雙手斧",
+        "forFilter_Element": "Death",
+        "Element": "闇",
+        "Cost": 34,
+        "Atk_Base": 774,
+        "Hp_Base": 14173,
+        "Speed": 235,
+        "Power": 216516,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Death",
+            "SkillTitle": "闇屬性強化",
+            "SkillDescription": "所有闇屬性隊友的攻擊力會增加10%而最大生命值也會增加7%"
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegular",
+                "SkillTitle": "格萊普尼爾",
+                "SkillDescription": "對1個敵人造成500%的傷害。使用者回復所造成傷害100%的生命值。此技能無視非BOSS目標防止被擊敗的效果或被動技能。\n當此技能成功對處於中毒狀態的敵方單位造成傷害時，有20%的機率使場上其他己方單位解除敵方技能效果造成的主動技能封鎖且TU歸零，使其順次獲得下一回合。使用者每覺醒一次，此效果的觸發機率增加20%。使用者每次進場後，此效果只能觸發3次。在由此技能而獲得的回合無法使用給予其他隊友回合的主動技能。使用者在因此類技能而獲得回合時仍可使用此技能。",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegular",
+                "SkillTitle": "邪龍結晶",
+                "SkillDescription": "使場上所有己方單位獲得速敗抵抗、匿蹤（3次）狀態與匿蹤護盾效果，並使透過攻擊擊敗過至少1個敵人的單位金屬化。\n僅當己方場上存在至少2個不處於匿蹤狀態的單位或至少2個沒有速敗抵抗的單位時才可使用。此技能在一場戰鬥中只能使用五次。\n速敗抵抗會防止一次敵方非BOSS單位無傷害立即擊敗類效果對該單位的生效，之後速敗抵抗會被移除。速敗抵抗效果不會被無視，次數無法疊加。匿蹤（3次）會覆蓋身上的其他狀態效果，且可被普通匿蹤以外的其他狀態效果覆蓋。處於匿蹤（3次）狀態的單位無視於敵方此後三次的多體攻擊。即使處於匿蹤（3次）狀態的單位受到傷害此效果也不會被移除。匿蹤護盾效果將防止下一次此單位的匿蹤狀態被其他狀態效果覆蓋。",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegular",
+                "SkillTitle": "瘋狂之雨",
+                "SkillDescription": "對場上隨機2個敵人造成1000%的傷害。移除受到此攻擊傷害的目標的任何燃燒狀態並使其陷入持續200TU的急性劇毒狀態。\n僅當敵方場上存在至少2個不處於中毒狀態的單位時才可使用。若此技能在10TU內使用達到3次，則有50TU的冷卻時間。\n急性劇毒所造成的傷害是中毒的20倍，不會被其他中毒或劇毒狀態覆蓋且會覆蓋對象身上的其他狀態效果。",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "EnemyBuffAFafnirRegular",
+                "SkillTitle": "龍哭",
+                "SkillDescription": "立即擊敗敵方場上隨機1個非BOSS非召喚物單位。此效果在援軍進場前觸發4次。此技能無視「守衛者」類的效果與防止目標被擊敗的效果或被動技能，且不會觸發目標的詛咒與祝福或復活類被動技能。使用者被視為透過攻擊擊敗目標。\n僅當使用者在場期間至少3隻非召喚物單位被擊敗或犧牲後才能使用。此技能在一場戰鬥中只能使用一次。",
+                "TU": 50,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegular",
+                "SkillTitle": "煉獄死龍",
+                "SkillDescription": "此單位不會被眩暈，且無法從場上回到援軍隊伍。\n此單位的攻擊無視「守衛者」類的效果、目標的減傷效果與匿蹤狀態。此技能無法被無視雙體或多體攻擊的被動技能效果無視。\n每當任意單位的回合結束後，若己方場上不存在守衛者，則此單位直到被擊敗為止成為守衛者。在此單位成為守衛者的期間，當敵方使用單體或雙體類攻擊時，此單位會以100%的機率將一個攻擊目標強制改為自身。不直接造成傷害的技能不會被改變目標。\n此單位進場後獲得下述效果：\n·50TU內不會陷入燃燒狀態，且無法被非BOSS敵方單位以無傷害的方式立即擊敗。\n·每當此單位進場後的前三個回合結束時，此單位金屬化。\n金屬化會使該單位此後三次遭受敵方攻擊時所受的傷害減少50%，之後金屬化會被移除。金屬化的減傷效果不會被不能無視金屬化的攻擊無視。已處於金屬化的單位再次金屬化時次數重置為三次，金屬化不屬於狀態效果。"
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegular",
+                "SkillTitle": "勿忘我",
+                "SkillDescription": "若受到超過自己剩餘生命值的傷害，會以1點生命值倖存，僅當受到該傷害前的生命值大於1時才會生效。\n不為守衛者的此單位攻擊力增加為1.5倍。此效果不會和其他「狂熱」效果累加。\n如果此單位受到一次攻擊傷害並在當前回合結束之後仍然存活，此單位回復最大生命值的50%並獲得匿蹤（3次）狀態。\n敵方單位每對一個非守衛者的己方單位造成傷害，使該敵人陷入持續200TU的急性劇毒狀態且攻擊力降低為0.75倍直到其下個回合結束。虛弱的效果可能會因其他提升攻擊力的效果而減弱。虛弱效果可被狂熱效果覆蓋。\n此單位進場時，觸發以下效果：\n·若己方隊伍中的非召喚物不低於5個，召喚另一個「法夫納」至己方援軍隊尾。法夫納的等級、突破、覺醒、增幅、潛能、昇華、武器和飾品都與此單位相同。\n·若敵方隊伍中的非召喚物不低於5個，則場上每有1個暗或地屬性己方單位，召喚1個「冒牌貨」至敵方援軍隊伍的隨機位置。"
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "提升攻擊力Lv3",
+                "SkillDescription": "此單位的攻擊力增加300。"
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "提升生命值Lv3",
+                "SkillDescription": "此單位的最大生命值增加1200。"
+            },
+            {
+                "SkillCodename": "AxeMinusDamageLv3",
+                "SkillTitle": "單手斧類耐性LV3",
+                "SkillDescription": "若此單位受到裝備單手斧的敵人攻擊，所受到的傷害會減少10%。"
+            },
+            {
+                "SkillCodename": "AddWeaponPrefHammer",
+                "SkillTitle": "大槌大師",
+                "SkillDescription": "若此單位裝備大槌類型武器，武器技能會啟用。"
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "大槌"
+            }
+        },
+        "Conjures": [
+            "FafnirRegular02",
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "我是死之龍法夫納。\n我可是最強之龍的女兒。\n別搞錯了，我可不會聽你的命令！\n\n不過嘛，有空的話就陪陪你吧。\n要是敢打我寶物的主意，我可饒不了你。\n……還有，不准忘了我啊。"
+            ],
+            "Login": [
+                "太慢了！我才沒在等你。……今天去哪？\n要是去有趣的地方，我也跟著你去好了。"
+            ],
+            "Tap": [
+                "爸爸以前很喜歡藍色的花。他又強大，又溫柔……\n可每次我差點踩到花的時候，他都會真的生氣。是條奇怪的龍吧。",
+                "「寶物」可不只有金銀。還有名字、聲音、回憶之類的。\n……所以你要是敢擅自忘掉，我就把你揍飛。",
+                "奧丁？我還在生她的氣。也沒打算輕易原諒她。\n不過……她說這次會好好聽我講爸爸的事。所以我只是在盯著她而已。"
+            ],
+            "Idle": [
+                "睡著了嗎？……哼。那我就待在這裡陪你到睡醒吧。\n畢竟一個人的話，怎麼說呢……挺無聊的嘛。"
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "AlwaysTrue": 1.01,
+                "1EnemyPoisonedNotFafnirRegularEnemyMarked3": 1.05
+            },
+            "SkillUse": {
+                "格萊普尼爾": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "邪龍結晶": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125,
+                        "NoAlliesIsInstantKillImmunityOnce": 125
+                    }
+                },
+                "瘋狂之雨": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                },
+                "龍哭": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "1EnemyIsNotSummonedAndNotBoss": 150,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "神龍之證",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "生命值+3%"
             }
         }
     }

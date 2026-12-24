@@ -11590,6 +11590,17 @@
                     "TwoFaceDemon01"
                 ],
                 "RelationshipBuff": "ATT+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
             }
         }
     },
@@ -11939,6 +11950,17 @@
                     "TwoFaceDemon01"
                 ],
                 "RelationshipBuff": "ATT+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
             }
         }
     },
@@ -13888,6 +13910,17 @@
                     "MartialArtistGirl01"
                 ],
                 "RelationshipBuff": "ATT+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
             }
         }
     },
@@ -14252,6 +14285,17 @@
                     "MartialArtistGirl01"
                 ],
                 "RelationshipBuff": "ATT+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
             }
         }
     },
@@ -61990,6 +62034,17 @@
                     "HighAngelSoldier01"
                 ],
                 "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
             }
         }
     },
@@ -62244,6 +62299,17 @@
                     "SpearGirlWarrior01",
                     "PinkHairWitch01",
                     "HighAngelSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
                 ],
                 "RelationshipBuff": "PV+3%"
             }
@@ -148810,7 +148876,7 @@
         "ActiveSkill": [
             {
                 "SkillCodename": "SingleAttackARoundTableModern",
-                "SkillTitle": "Limite Bruciante",
+                "SkillTitle": "Scadenza Bruciante",
                 "SkillDescription": "500% di danno a 1 nemico.\n\nPoi, se il bersaglio colpito è ustionato, rimuove Ustione dal bersaglio e gli infligge Ustione Rovente per 100TU.\n\nUstione Rovente infligge 4 volte il danno della normale Ustione. Ustione Rovente sostituisce altri effetti di stato, non può essere sostituita da Ustione e non può essere purificata. Tutte le unità che attaccano o sono attaccate da un'unità con Ustione Rovente ottengono l'effetto di stato Ustione.",
                 "TU": 50,
                 "Spirit": "+1"
@@ -148900,7 +148966,7 @@
                 "AllEnemiesIsBurning": 1.1
             },
             "SkillUse": {
-                "Limite Bruciante": {
+                "Scadenza Bruciante": {
                     "BaseWeight": 1,
                     "Source": {
                         "NoEnemyIsBurningOrSleeping": 10,
@@ -149014,7 +149080,7 @@
         "ActiveSkill": [
             {
                 "SkillCodename": "SingleAttackARoundTableModern",
-                "SkillTitle": "Limite Bruciante",
+                "SkillTitle": "Scadenza Bruciante",
                 "SkillDescription": "500% di danno a 1 nemico.\n\nPoi, se il bersaglio colpito è ustionato, rimuove Ustione dal bersaglio e gli infligge Ustione Rovente per 100TU.\n\nUstione Rovente infligge 4 volte il danno della normale Ustione. Ustione Rovente sostituisce altri effetti di stato, non può essere sostituita da Ustione e non può essere purificata. Tutte le unità che attaccano o sono attaccate da un'unità con Ustione Rovente ottengono l'effetto di stato Ustione.",
                 "TU": 50,
                 "Spirit": "+1"
@@ -149035,7 +149101,7 @@
             },
             {
                 "SkillCodename": "SpecialAttackARoundTableModern",
-                "SkillTitle": "Fendente Finale",
+                "SkillTitle": "Licenziamento",
                 "SkillDescription": "1100% di danno a 1 nemico. Questo attacco ignora gli effetti di riduzione del danno nemici, le abilità passive di contatto e l'effetto di stato Opposizione.\n\nSi sblocca dopo che l'unità ha attaccato 3 volte con altri attacchi. Dopo l'utilizzo o se l'unità abbandona il campo, l'abilità torna bloccata. Utilizzabile 5 volte per battaglia.",
                 "TU": 100,
                 "Spirit": "-2"
@@ -149111,7 +149177,7 @@
                 "AllEnemiesIsBurning": 1.1
             },
             "SkillUse": {
-                "Limite Bruciante": {
+                "Scadenza Bruciante": {
                     "BaseWeight": 1,
                     "Source": {
                         "NoEnemyIsBurningOrSleeping": 10,
@@ -149180,7 +149246,7 @@
                         "IsHealingBurnEffectAndIsProtectingNotRTModernTriggered": 0.5
                     }
                 },
-                "Fendente Finale": {
+                "Licenziamento": {
                     "BaseWeight": 5,
                     "Source": {
                         "NoEnemyIsBurningOrSleeping": 10,
@@ -149246,7 +149312,7 @@
         "Hp_Base": 5485,
         "Speed": 605,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "Hai chiamato un vero genio, sai!\nE tra geni ci si riconosce ♪",
         "LeaderSkill": {
             "SkillCodename": "AttackAndHPUp6Fire",
@@ -149279,8 +149345,8 @@
         "PassiveSkill": [
             {
                 "SkillCodename": "ImAWizardPassiveAMerlinModern",
-                "SkillTitle": "Cybergiullare",
-                "SkillDescription": "L'unità entra in battaglia con Mega Ustione Curativa per 100TU.\n\nSe questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere sconfitta subendo danno dall'effetto di stato Ustione e non può essere mandata tra i rinforzi dal campo. Se è ustionata, l'unità non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n\nGli attacchi dell'unità curano l'unità del 100% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nOgni volta che un nemico con Ustione Rovente ottiene il turno, alla fine del turno, l'unità ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di azzerare i TU. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU.\n\nUn'unità con Mega Ustione Curativa si cura a ogni turno di 20 volte le cure della normale Ustione Curativa. Sostituisce altri effetti di stato, tra cui Ustione Curativa, e non può essere sostituito da Ustione, Veleno o Sonno, né può essere purificato. Tutte le unità che attaccano o sono attaccate da un'unità con Mega Ustione Curativa ottengono l'effetto di stato Ustione. Un'unità con Mega Ustione Curativa ottiene Ustione Curativa per 300TU al termine di Mega Ustione Curativa."
+                "SkillTitle": "Cyberdiavoletta",
+                "SkillDescription": "L'unità entra in battaglia con Mega Ustione Curativa per 100TU.\n\nSe questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere sconfitta subendo danno dall'effetto di stato Ustione e non può essere mandata tra i rinforzi dal campo. Se è ustionata, l'unità non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n\nGli attacchi dell'unità curano l'unità del 100% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nOgni volta che un nemico con Ustione Rovente ottiene il turno, alla fine del turno, l'unità ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di azzerare i propri TU. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU.\n\nUn'unità con Mega Ustione Curativa si cura a ogni turno di 20 volte le cure della normale Ustione Curativa. Sostituisce altri effetti di stato, tra cui Ustione Curativa, e non può essere sostituito da Ustione, Veleno o Sonno, né può essere purificato. Tutte le unità che attaccano o sono attaccate da un'unità con Mega Ustione Curativa ottengono l'effetto di stato Ustione. Un'unità con Mega Ustione Curativa ottiene Ustione Curativa per 300TU al termine di Mega Ustione Curativa."
             },
             {
                 "SkillCodename": "PowerToUsPassiveAMerlinModern",
@@ -149467,8 +149533,8 @@
         "PassiveSkill": [
             {
                 "SkillCodename": "ImAWizardPassiveAMerlinModern",
-                "SkillTitle": "Cybergiullare",
-                "SkillDescription": "L'unità entra in battaglia con Mega Ustione Curativa per 100TU.\n\nSe questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere sconfitta subendo danno dall'effetto di stato Ustione e non può essere mandata tra i rinforzi dal campo. Se è ustionata, l'unità non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n\nGli attacchi dell'unità curano l'unità del 100% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nOgni volta che un nemico con Ustione Rovente ottiene il turno, alla fine del turno, l'unità ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di azzerare i TU. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU.\n\nUn'unità con Mega Ustione Curativa si cura a ogni turno di 20 volte le cure della normale Ustione Curativa. Sostituisce altri effetti di stato, tra cui Ustione Curativa, e non può essere sostituito da Ustione, Veleno o Sonno, né può essere purificato. Tutte le unità che attaccano o sono attaccate da un'unità con Mega Ustione Curativa ottengono l'effetto di stato Ustione. Un'unità con Mega Ustione Curativa ottiene Ustione Curativa per 300TU al termine di Mega Ustione Curativa."
+                "SkillTitle": "Cyberdiavoletta",
+                "SkillDescription": "L'unità entra in battaglia con Mega Ustione Curativa per 100TU.\n\nSe questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere sconfitta subendo danno dall'effetto di stato Ustione e non può essere mandata tra i rinforzi dal campo. Se è ustionata, l'unità non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n\nGli attacchi dell'unità curano l'unità del 100% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nOgni volta che un nemico con Ustione Rovente ottiene il turno, alla fine del turno, l'unità ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di azzerare i propri TU. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU.\n\nUn'unità con Mega Ustione Curativa si cura a ogni turno di 20 volte le cure della normale Ustione Curativa. Sostituisce altri effetti di stato, tra cui Ustione Curativa, e non può essere sostituito da Ustione, Veleno o Sonno, né può essere purificato. Tutte le unità che attaccano o sono attaccate da un'unità con Mega Ustione Curativa ottengono l'effetto di stato Ustione. Un'unità con Mega Ustione Curativa ottiene Ustione Curativa per 300TU al termine di Mega Ustione Curativa."
             },
             {
                 "SkillCodename": "PowerToUsPassiveAMerlinModern",
@@ -149619,6 +149685,794 @@
                     "RoseElf01"
                 ],
                 "RelationshipBuff": "ATT+2%"
+            }
+        }
+    },
+    "OdinDark01": {
+        "Name": "Odino",
+        "Name2": "Eclissata ma Onnipotente",
+        "FullName": "Odino - Eclissata ma Onnipotente",
+        "Family": "OdinDark",
+        "Profile": "Lo sguardo di Odino era sempre fisso sul lontano futuro. Per preservare l'ordine del mondo che governava, non aveva tempo da perdere con il passato. O perlomeno, questo è ciò che raccontava a se stessa. La verità era che non ci aveva mai nemmeno provato.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Lancia",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 28,
+        "Atk_Base": 1153,
+        "Hp_Base": 5445,
+        "Speed": 610,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "Non abbandonerò mai più nessuno.\nSarò con te fino alla fine.",
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpDeathD",
+            "SkillTitle": "ATT+ (Oscurità)",
+            "SkillDescription": "Nelle unità alleate di tipo Oscurità l'attacco aumenta del 15%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDark",
+                "SkillTitle": "Assalto del Corvo",
+                "SkillDescription": "200% di danno a 1 nemico, più il 200% di danno per ogni volta che l'unità ha colpito un nemico avvelenato con un attacco da quando è entrata in campo (fino al 1000% di danno totale dopo aver colpito 4 nemici avvelenati con attacchi).\n\nPoi, sottrae fino a 1 Spirito dalla squadra nemica per ogni nemico avvelenato in campo diverso dal bersaglio.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDark",
+                "SkillTitle": "Tempesta Ipnotica",
+                "SkillDescription": "250% di danno a tutti i nemici, più il 250% per ogni volta che l'abilità è stata attivata da quando l'unità è entrata in campo (fino al 1000% di danno totale).\n\nSe non ci sono nemici ipnotizzati all'inizio del turno, ipnotizza tutti i nemici avvelenati. Il nemico ipnotizzato utilizzerà il suo turno successivo per fornire il turno all'ipnotizzatore e purificarlo (il turno andrà perduto come se stesse dormendo), poi l'ipnosi terminerà. Ipnosi non è un effetto di stato e non può essere curato da abilità di tipo Purifica, ma viene annullato se l'unità viene sconfitta o abbandona il campo. Ipnosi non ha effetto sui boss.\n\nUtilizzabile se ci sono almeno 2 nemici avvelenati in campo. Questa abilità è bloccata per 50TU dopo l'uso.",
+                "TU": 50,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDark",
+                "SkillTitle": "Piume Corruttrici",
+                "SkillDescription": "Rimuove Protezione Veleno e Ustione (inclusa Mega Ustione Curativa) dalle unità nemiche in campo.\n\nPoi, infligge Mega Veleno a tutti i nemici per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o dal Super Veleno.\n\nQuesta abilità è bloccata per 25TU dopo l'uso.",
+                "TU": 1,
+                "Spirit": "-1"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDark",
+                "SkillTitle": "Eclissi di Odino",
+                "SkillDescription": "Se questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere mandata tra i rinforzi dal campo. L'unità è immune a Stordimento se c'è un altro alleato in campo.\n\nAlla fine di ogni turno, se ci sono meno di 2 nemici avvelenati in campo, l'unità infligge Mega Veleno a un nemico casuale non avvelenato in campo per 200TU.\n\nGli attacchi dell'unità curano l'unità del 100% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nQuando l'unità sconfigge un numero qualsiasi di nemici con un attacco da quando è entrata in campo, fornisce Controimboscata a tutti i nemici non avvelenati in campo. Quando è il turno di un'unità con Controimboscata e sopravvive fino alla fine del turno, 2 unità casuali della squadra ottengono immediatamente il turno azzerando i loro TU, poi Controimboscata è rimossa. Queste riduzioni dei TU possono attivarsi prima o dopo altri effetti che modificano l'ordine dei TU. Controimboscata non è un effetto di stato. Controimboscata non si accumula, non ha effetto sulle unità boss e non può essere purificata. Un'unità perde Controimboscata se viene sconfitta o abbandona il campo."
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDark",
+                "SkillTitle": "Saggezza Cosmica",
+                "SkillDescription": "L'unità entra in battaglia con Protezione Sonno, Protezione Ustione e Protezione Veleno. Ogni Protezione impedisce un'applicazione del proprio effetto, poi è rimossa. Protezioni identiche non si accumulano.\n\nOgni volta che un nemico avvelenato ottiene il turno, l'unità ottiene una Carica e recupera il 50% degli HP massimi. Alcune abilità sono influenzate dalle Cariche e potrebbero consumarle. Un'unità può accumulare un massimo di 3 Cariche e le perde tutte quando abbandona il campo.\n\nPer 50TU dopo essere entrata in battaglia, l'unità:\n- Non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n- Ha una riduzione danni del 50% dagli attacchi ricevuti.\n\nOgni volta che un nemico ottiene il turno mentre ci sono almeno 2 nemici avvelenati, alla fine di quel turno, l'unità ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di azzerare i TU, poi mette fine agli effetti nemici che stanno disattivando le sue abilità attive. Non può mettere fine agli effetti di Tempo Immobile. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Lv3",
+                "SkillDescription": "Aumenta di 1200 gli HP di questa unità."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attacco+ Lv3",
+                "SkillDescription": "Aumenta di 300 l'Attacco di questa unità."
+            },
+            {
+                "SkillCodename": "FireMinusDamageLv3",
+                "SkillTitle": "Resist. Fuoco Lv3",
+                "SkillDescription": "10% di danno in meno dagli attacchi delle unità di tipo Fuoco."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefGreatSword",
+                "SkillTitle": "Maestria Spadone",
+                "SkillDescription": "Può usare le abilità degli Spadoni oltre a quelle del suo tipo di arma."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "Spadone"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Eccomi, sono l'ex Dio Supremo, Odino.\nTi preoccupa l'oscuro potere che emano? Per dirla in breve, era un'offerta che non potevo rifiutare.\n\nQuanto al futuro, posso ancora vederlo, ma non lo sceglierò mai al posto del \"qui e ora\".\n\nVieni, andiamo a vedere insieme cos'ha da offrire il presente."
+            ],
+            "Login": [
+                "Bentornato. Ho osservato esiti diversi per oggi. Sta a te sceglierne uno. Bene, partiamo senza indugio."
+            ],
+            "Tap": [
+                "Questo oscuro potere? Me l'ha prestato Thor. Ha detto che ora abbiamo \"i vestiti coordinati\", ma... non trovi sia ben diverso da quel... poco che indossa lei?",
+                "Se conoscere il futuro porta alla noia? In passato avrei risposto di sì, senza dubbio. Ma ora non più. Anche se ho visto il futuro, il cammino per arrivarci cambia a seconda di chi mi accompagna.",
+                "Ti piacciono le torte di mele? Ho assaggiato quella di Brunilde e il suo sapore mi è rimasto impresso. Ha accettato di prepararmene un'altra per festeggiare la nostra amicizia."
+            ],
+            "Idle": [
+                "Ti sei addormentato? Allora dovresti riposare. Il futuro può attendere. A volte, scegliere di non fare nulla non è poi così male."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "2EnemiesPoisonedAlt": 1.05,
+                "AllEnemiesPoisonedAlt": 1.1,
+                "Has5GoodGirlBuff": 1.1,
+                "Has4GoodGirlBuffExactly": 1.1
+            },
+            "SkillUse": {
+                "Assalto del Corvo": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Tempesta Ipnotica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Piume Corruttrici": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
+            }
+        }
+    },
+    "OdinDark02": {
+        "Name": "Odino",
+        "Name2": "Eclissata ma Onnipotente",
+        "FullName": "Odino - Eclissata ma Onnipotente",
+        "Family": "OdinDark",
+        "Profile": "Odino poteva vedere ogni esito, perciò conosceva sempre la risposta \"giusta\". Un futuro in cui moriva una persona invece di due. Un futuro in cui un'intera nazione veniva salvata al prezzo di mille vite. E faceva quelle scelte senza esitazione.",
+        "AscendedId": "OdinDark03",
+        "Profile_Ascended": "Odino una volta abbandonò una Valchiria per salvarne molte altre; era la scelta \"giusta\". Ma quando si rincontrarono nell'aldilà, Odino giurò che non l'avrebbe mai più abbandonata. Anche a costo di frantumare la propria anima nel nulla, stavolta avrebbe salvato la persona che desiderava salvare, a prescindere dal fatto che fosse la scelta \"giusta\".",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Lancia",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 34,
+        "Atk_Base": 1472,
+        "Hp_Base": 7060,
+        "Speed": 610,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpDeathD",
+            "SkillTitle": "ATT+ (Oscurità)",
+            "SkillDescription": "Nelle unità alleate di tipo Oscurità l'attacco aumenta del 15%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDark",
+                "SkillTitle": "Assalto del Corvo",
+                "SkillDescription": "200% di danno a 1 nemico, più il 200% di danno per ogni volta che l'unità ha colpito un nemico avvelenato con un attacco da quando è entrata in campo (fino al 1000% di danno totale dopo aver colpito 4 nemici avvelenati con attacchi).\n\nPoi, sottrae fino a 1 Spirito dalla squadra nemica per ogni nemico avvelenato in campo diverso dal bersaglio.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDark",
+                "SkillTitle": "Tempesta Ipnotica",
+                "SkillDescription": "250% di danno a tutti i nemici, più il 250% per ogni volta che l'abilità è stata attivata da quando l'unità è entrata in campo (fino al 1000% di danno totale).\n\nSe non ci sono nemici ipnotizzati all'inizio del turno, ipnotizza tutti i nemici avvelenati. Il nemico ipnotizzato utilizzerà il suo turno successivo per fornire il turno all'ipnotizzatore e purificarlo (il turno andrà perduto come se stesse dormendo), poi l'ipnosi terminerà. Ipnosi non è un effetto di stato e non può essere curato da abilità di tipo Purifica, ma viene annullato se l'unità viene sconfitta o abbandona il campo. Ipnosi non ha effetto sui boss.\n\nUtilizzabile se ci sono almeno 2 nemici avvelenati in campo. Questa abilità è bloccata per 50TU dopo l'uso.",
+                "TU": 50,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDark",
+                "SkillTitle": "Piume Corruttrici",
+                "SkillDescription": "Rimuove Protezione Veleno e Ustione (inclusa Mega Ustione Curativa) dalle unità nemiche in campo.\n\nPoi, infligge Mega Veleno a tutti i nemici per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o dal Super Veleno.\n\nQuesta abilità è bloccata per 25TU dopo l'uso.",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "StrongBuffAOdinDark",
+                "SkillTitle": "Fine Destinata",
+                "SkillDescription": "Colpisce 1 nemico casuale senza Effimerità e che non è un boss in campo. Rimuove Protezione Morte da quel nemico e lo sconfigge immediatamente (il bersaglio conta come sconfitto dall'unità con un attacco). Questo effetto secondario ignora le abilità passive di Vendetta, le abilità passive di Rinascita e le abilità passive e gli effetti che impedirebbero al nemico casuale di essere sconfitto.\n\nUtilizzabile solo se l'unità ha 3 Cariche accumulate e se c'è un bersaglio valido. Un solo uso per battaglia.",
+                "TU": 10,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDark",
+                "SkillTitle": "Eclissi di Odino",
+                "SkillDescription": "Se questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nL'unità non può essere mandata tra i rinforzi dal campo. L'unità è immune a Stordimento se c'è un altro alleato in campo.\n\nAlla fine di ogni turno, se ci sono meno di 2 nemici avvelenati in campo, l'unità infligge Mega Veleno a un nemico casuale non avvelenato in campo per 200TU.\n\nGli attacchi dell'unità curano l'unità del 100% del danno inflitto totale, ignorano gli effetti di riduzione del danno e gli effetti dei nemici che non sono boss che impedirebbero ai bersagli di essere sconfitti.\n\nQuando l'unità sconfigge un numero qualsiasi di nemici con un attacco da quando è entrata in campo, fornisce Controimboscata a tutti i nemici non avvelenati in campo. Quando è il turno di un'unità con Controimboscata e sopravvive fino alla fine del turno, 2 unità casuali della squadra ottengono immediatamente il turno azzerando i loro TU, poi Controimboscata è rimossa. Queste riduzioni dei TU possono attivarsi prima o dopo altri effetti che modificano l'ordine dei TU. Controimboscata non è un effetto di stato. Controimboscata non si accumula, non ha effetto sulle unità boss e non può essere purificata. Un'unità perde Controimboscata se viene sconfitta o abbandona il campo."
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDark",
+                "SkillTitle": "Saggezza Cosmica",
+                "SkillDescription": "L'unità entra in battaglia con Protezione Sonno, Protezione Ustione e Protezione Veleno. Ogni Protezione impedisce un'applicazione del proprio effetto, poi è rimossa. Protezioni identiche non si accumulano.\n\nOgni volta che un nemico avvelenato ottiene il turno, l'unità ottiene una Carica e recupera il 50% degli HP massimi. Alcune abilità sono influenzate dalle Cariche e potrebbero consumarle. Un'unità può accumulare un massimo di 3 Cariche e le perde tutte quando abbandona il campo.\n\nPer 50TU dopo essere entrata in battaglia, l'unità:\n- Non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n- Ha una riduzione danni del 50% dagli attacchi ricevuti.\n\nOgni volta che un nemico ottiene il turno mentre ci sono almeno 2 nemici avvelenati, alla fine di quel turno, l'unità ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di azzerare i TU, poi mette fine agli effetti nemici che stanno disattivando le sue abilità attive. Non può mettere fine agli effetti di Tempo Immobile. Se la riduzione dei TU si attiva 3 volte entro 10TU, la riduzione dei TU non può riattivarsi fino all'avanzamento di 50TU. La riduzione dei TU può attivarsi prima o dopo altri effetti che modificano l'ordine dei TU."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Lv3",
+                "SkillDescription": "Aumenta di 1200 gli HP di questa unità."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attacco+ Lv3",
+                "SkillDescription": "Aumenta di 300 l'Attacco di questa unità."
+            },
+            {
+                "SkillCodename": "FireMinusDamageLv3",
+                "SkillTitle": "Resist. Fuoco Lv3",
+                "SkillDescription": "10% di danno in meno dagli attacchi delle unità di tipo Fuoco."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefGreatSword",
+                "SkillTitle": "Maestria Spadone",
+                "SkillDescription": "Può usare le abilità degli Spadoni oltre a quelle del suo tipo di arma."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "Spadone"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Eccomi, sono l'ex Dio Supremo, Odino.\nTi preoccupa l'oscuro potere che emano? Per dirla in breve, era un'offerta che non potevo rifiutare.\n\nQuanto al futuro, posso ancora vederlo, ma non lo sceglierò mai al posto del \"qui e ora\".\n\nVieni, andiamo a vedere insieme cos'ha da offrire il presente."
+            ],
+            "Login": [
+                "Bentornato. Ho osservato esiti diversi per oggi. Sta a te sceglierne uno. Bene, partiamo senza indugio."
+            ],
+            "Tap": [
+                "Questo oscuro potere? Me l'ha prestato Thor. Ha detto che ora abbiamo \"i vestiti coordinati\", ma... non trovi sia ben diverso da quel... poco che indossa lei?",
+                "Se conoscere il futuro porta alla noia? In passato avrei risposto di sì, senza dubbio. Ma ora non più. Anche se ho visto il futuro, il cammino per arrivarci cambia a seconda di chi mi accompagna.",
+                "Ti piacciono le torte di mele? Ho assaggiato quella di Brunilde e il suo sapore mi è rimasto impresso. Ha accettato di prepararmene un'altra per festeggiare la nostra amicizia."
+            ],
+            "Idle": [
+                "Ti sei addormentato? Allora dovresti riposare. Il futuro può attendere. A volte, scegliere di non fare nulla non è poi così male."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "2EnemiesPoisonedAlt": 1.05,
+                "AllEnemiesPoisonedAlt": 1.1,
+                "Has5GoodGirlBuff": 1.1,
+                "Has4GoodGirlBuffExactly": 1.1
+            },
+            "SkillUse": {
+                "Assalto del Corvo": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Tempesta Ipnotica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Piume Corruttrici": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                },
+                "Fine Destinata": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsNotInstantKillImmuneOrMirage": 100,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
+            }
+        }
+    },
+    "FafnirRegular01": {
+        "Name": "Fafnir",
+        "Name2": "Drago Letale del Purgatorio",
+        "FullName": "Fafnir - Drago Letale del Purgatorio",
+        "Family": "FafnirRegular",
+        "Profile": "Fafnir ha ammirato fin da piccola Odino, di cui suo padre parlava con tanto orgoglio. L'onniveggente dea suprema, colei che si preoccupava del futuro di Asgard più di chiunque altro e la persona che suo padre era disposto a proteggere a costo della vita. Fafnir sperava che un giorno anche lei avrebbe potuto servire la nobile Odino.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Grand'Ascia",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 28,
+        "Atk_Base": 660,
+        "Hp_Base": 10829,
+        "Speed": 235,
+        "Power": 169548,
+        "Visible": false,
+        "GachaIntro": "Ah! Pensi di avermi presa?\nSono io che ho preso te, perdente.",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Death",
+            "SkillTitle": "ATT+ HP+ (Oscurità)",
+            "SkillDescription": "Nelle unità alleate di tipo Oscurità l'attacco aumenta del 10% e gli HP massimi del 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegular",
+                "SkillTitle": "Lama Banchettante",
+                "SkillDescription": "500% di danno a 1 nemico. Cura l'unità del 100% del danno inflitto totale. Questo attacco ignora gli effetti dei nemici che non sono boss che impedirebbero al bersaglio di essere sconfitto.\n\nQuando questo attacco colpisce un nemico avvelenato, ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di fornire immediatamente il turno successivo a tutti gli altri alleati azzerando i loro TU e di mettere fine agli effetti nemici che stanno disattivando le abilità attive. L'unità può attivare con successo questo effetto solo 3 volte da quanto è entrata in campo. Le abilità attive che forniscono turni non possono essere usate finché tutti gli alleati coinvolti non hanno completato il proprio turno. Questa abilità può essere utilizzata in tali turni.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegular",
+                "SkillTitle": "Egida Mortale",
+                "SkillDescription": "Tutti gli alleati in campo ottengono Protezione Morte, Super Invisibilità e Scudo Invisibile.\n\nPoi, tutti gli alleati in campo che hanno sconfitto almeno 1 nemico con attacchi ottengono Fortificazione.\n\nUtilizzabile se ci sono almeno 2 alleati non invisibili in campo o 2 alleati senza Protezione Morte in campo. Utilizzabile 5 volte per battaglia.\n\nLa Protezione Morte impedisce una volta all'unità di venire sconfitta senza danno da un nemico che non è un boss, poi viene rimossa. La Protezione Morte non può essere ignorata e non si accumula. Super Invisibilità sostituisce altri effetti di stato. Le unità con Super Invisibilità non subiscono danno se bersagliate da attacchi diretti a più di 1 unità. Super Invisibilità è rimosso dopo aver ignorato 3 attacchi nemici e può essere sostituito da altri effetti di stato, tranne la normale Invisibilità. Il danno non rimuove Super Invisibilità. Scudo Invisibile impedisce un'applicazione di un effetto di stato diverso da Invisibilità sull'unità invisibile.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegular",
+                "SkillTitle": "Luna Tossica",
+                "SkillDescription": "1000% di danno a 2 nemici casuali.\n\nRimuove Ustione (inclusa Mega Ustione Curativa) dai nemici colpiti dall'attacco e infligge loro Mega Veleno per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o da Super Veleno.\n\nUtilizzabile se ci sono almeno 2 nemici non avvelenati in campo. Se l'abilità è utilizzata 3 volte in 10TU, è bloccata per 50TU.",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "EnemyBuffAFafnirRegular",
+                "SkillTitle": "Abisso Ruggente",
+                "SkillDescription": "Sconfigge immediatamente 1 nemico non invocato e che non è un boss casuale. L'effetto si attiva 4 volte. L'effetto si attiva prima che i rinforzi nemici sostituiscano le unità sconfitte da questa abilità.\n\nQuesti effetti ignorano le abilità passive di Vendetta, le abilità passive di Rinascita, le abilità passive o gli effetti che impedirebbero ai bersagli di essere sconfitti, e non possono essere reindirizzati sui Guardiani. Ogni bersaglio conta come sconfitto dall'unità con attacchi se sconfitto da questi effetti.\n\nSi sblocca dopo che almeno 3 unità non invocate in campo vengono sconfitte o sacrificate mentre l'unità è in campo. Un solo uso per battaglia.",
+                "TU": 50,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegular",
+                "SkillTitle": "Drago Purgatorio",
+                "SkillDescription": "L'unità è immune a Stordimento e non può essere mandata tra i rinforzi dal campo.\n\nGli attacchi dell'unità ignorano gli effetti di riduzione del danno, non possono essere reindirizzati sui Guardiani e possono colpire bersagli invisibili o che hanno effetti passivi che ignorano gli attacchi multipli.\n\nAlla fine di ogni turno, se non c'è un alleato Guardiano in campo, l'unità diventa un Guardiano finché non è sconfitta. Per qualsiasi attacco diretto contro 1 o 2 alleati mentre l'unità è un Guardiano, c'è il 100% di probabilità che un colpo venga deviato contro l'unità Guardiano. L'effetto non si applica ad abilità che non infliggono danno.\n\nDopo essere entrata in battaglia:\n- Per 50TU, l'unità è immune a Ustione e non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n- Alla fine di ognuno dei primi 3 turni dell'unità da quando è scesa in campo, l'unità ha Fortificazione.\nUn'unità fortificata ha una riduzione danni del 50% dagli attacchi ricevuti. Questa riduzione non può essere ignorata dagli attacchi che non ignorano specificamente Fortificazione. Fortificazione riduce i danni 3 volte, poi è rimosso, e si ripristina se riottenuto. Questo non è un effetto di stato."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attacco+ Lv3",
+                "SkillDescription": "Aumenta di 300 l'Attacco di questa unità."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Lv3",
+                "SkillDescription": "Aumenta di 1200 gli HP di questa unità."
+            },
+            {
+                "SkillCodename": "AxeMinusDamageLv3",
+                "SkillTitle": "Resist. Ascia Lv3",
+                "SkillDescription": "10% di danno in meno dagli attacchi delle unità che hanno equipaggiato un'Ascia."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefHammer",
+                "SkillTitle": "Maestria Martello",
+                "SkillDescription": "Può usare le abilità dei Martelli oltre a quelle del suo tipo di arma."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Martello"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Sono Fafnir, l'ultimo Drago della Morte.\nIl mio papà era il drago più forte che sia mai esistito.\nE tanto per essere chiari, io non prendo ordini!\n...ma se non ho niente di meglio da fare, valuterò l'idea di accompagnarti.\nUn'altra cosa: non osare toccare i miei tesori, o te ne pentirai!\n...E, ehm, un'ultima cosa... Non dimenticarti mai di me, ok?"
+            ],
+            "Login": [
+                "Sei in ritardo! Ma non è che ti stessi aspettando, non fraintendere... Allora, dove pensi di andare oggi?\nSe sembra divertente, magari vengo con te."
+            ],
+            "Tap": [
+                "Il mio papà amava i fiori blu. Era così forte e gentile... Ogni volta che stavo per calpestare uno dei suoi fiori, si arrabbiava tantissimo con me. Piuttosto strano per un drago, vero?",
+                "I \"tesori\" possono essere ben più che oro e argento. Nomi, voci, ricordi... Sono tutti preziosi. Perciò non osare dimenticarti i tuoi tesori, o ti gonfio di botte.",
+                "Odino? La odio ancora. Non ho intenzione di perdonarla per tutto quello che ha fatto.\nMa... ha detto che voleva davvero ascoltarmi parlare del mio papà. Quindi per ora mi limiterò a tenerla d'occhio."
+            ],
+            "Idle": [
+                "Dormi? ...oh. Immagino di poterti tenere compagnia finché non ti svegli.\nStare tutta sola è, beh... un po' noioso."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "AlwaysTrue": 1.01,
+                "1EnemyPoisonedNotFafnirRegularEnemyMarked3": 1.05
+            },
+            "SkillUse": {
+                "Lama Banchettante": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Egida Mortale": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125,
+                        "NoAlliesIsInstantKillImmunityOnce": 125
+                    }
+                },
+                "Luna Tossica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                },
+                "Abisso Ruggente": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "1EnemyIsNotSummonedAndNotBoss": 150,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
+            }
+        }
+    },
+    "FafnirRegular02": {
+        "Name": "Fafnir",
+        "Name2": "Drago Letale del Purgatorio",
+        "FullName": "Fafnir - Drago Letale del Purgatorio",
+        "Family": "FafnirRegular",
+        "Profile": "Suo padre amava i fiori blu, così come i frutti dorati che crescevano sui rami più alti. E in verità amava trascorrere il tempo con la figlia più di quanto avesse mai amato combattere. Era fatto così il padre che Fafnir non ha mai dimenticato, nemmeno per un istante.",
+        "AscendedId": "FafnirRegular03",
+        "Profile_Ascended": "...meglio legarli a sé per sempre che rischiare di perderli del tutto. Sebbene fosse indubbiamente una forma di affetto molto distorta, Fafnir credeva davvero che l'unico modo per dimostrare il proprio amore a coloro che il mondo aveva dimenticato fosse \"non dimenticarli mai\", cosa che garantiva costringendoli a restare con lei per l'eternità.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Grand'Ascia",
+        "forFilter_Element": "Death",
+        "Element": "Oscurità",
+        "Cost": 34,
+        "Atk_Base": 774,
+        "Hp_Base": 14173,
+        "Speed": 235,
+        "Power": 216516,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Death",
+            "SkillTitle": "ATT+ HP+ (Oscurità)",
+            "SkillDescription": "Nelle unità alleate di tipo Oscurità l'attacco aumenta del 10% e gli HP massimi del 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegular",
+                "SkillTitle": "Lama Banchettante",
+                "SkillDescription": "500% di danno a 1 nemico. Cura l'unità del 100% del danno inflitto totale. Questo attacco ignora gli effetti dei nemici che non sono boss che impedirebbero al bersaglio di essere sconfitto.\n\nQuando questo attacco colpisce un nemico avvelenato, ha il 20% di probabilità, più un ulteriore 20% per risveglio (fino al 100% con 4 risvegli), di fornire immediatamente il turno successivo a tutti gli altri alleati azzerando i loro TU e di mettere fine agli effetti nemici che stanno disattivando le abilità attive. L'unità può attivare con successo questo effetto solo 3 volte da quanto è entrata in campo. Le abilità attive che forniscono turni non possono essere usate finché tutti gli alleati coinvolti non hanno completato il proprio turno. Questa abilità può essere utilizzata in tali turni.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegular",
+                "SkillTitle": "Egida Mortale",
+                "SkillDescription": "Tutti gli alleati in campo ottengono Protezione Morte, Super Invisibilità e Scudo Invisibile.\n\nPoi, tutti gli alleati in campo che hanno sconfitto almeno 1 nemico con attacchi ottengono Fortificazione.\n\nUtilizzabile se ci sono almeno 2 alleati non invisibili in campo o 2 alleati senza Protezione Morte in campo. Utilizzabile 5 volte per battaglia.\n\nLa Protezione Morte impedisce una volta all'unità di venire sconfitta senza danno da un nemico che non è un boss, poi viene rimossa. La Protezione Morte non può essere ignorata e non si accumula. Super Invisibilità sostituisce altri effetti di stato. Le unità con Super Invisibilità non subiscono danno se bersagliate da attacchi diretti a più di 1 unità. Super Invisibilità è rimosso dopo aver ignorato 3 attacchi nemici e può essere sostituito da altri effetti di stato, tranne la normale Invisibilità. Il danno non rimuove Super Invisibilità. Scudo Invisibile impedisce un'applicazione di un effetto di stato diverso da Invisibilità sull'unità invisibile.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegular",
+                "SkillTitle": "Luna Tossica",
+                "SkillDescription": "1000% di danno a 2 nemici casuali.\n\nRimuove Ustione (inclusa Mega Ustione Curativa) dai nemici colpiti dall'attacco e infligge loro Mega Veleno per 200TU. Sostituisce altri effetti di stato. Mega Veleno infligge 20 volte il danno del normale Veleno e non può essere sostituito dal normale Veleno o da Super Veleno.\n\nUtilizzabile se ci sono almeno 2 nemici non avvelenati in campo. Se l'abilità è utilizzata 3 volte in 10TU, è bloccata per 50TU.",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "EnemyBuffAFafnirRegular",
+                "SkillTitle": "Abisso Ruggente",
+                "SkillDescription": "Sconfigge immediatamente 1 nemico non invocato e che non è un boss casuale. L'effetto si attiva 4 volte. L'effetto si attiva prima che i rinforzi nemici sostituiscano le unità sconfitte da questa abilità.\n\nQuesti effetti ignorano le abilità passive di Vendetta, le abilità passive di Rinascita, le abilità passive o gli effetti che impedirebbero ai bersagli di essere sconfitti, e non possono essere reindirizzati sui Guardiani. Ogni bersaglio conta come sconfitto dall'unità con attacchi se sconfitto da questi effetti.\n\nSi sblocca dopo che almeno 3 unità non invocate in campo vengono sconfitte o sacrificate mentre l'unità è in campo. Un solo uso per battaglia.",
+                "TU": 50,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegular",
+                "SkillTitle": "Drago Purgatorio",
+                "SkillDescription": "L'unità è immune a Stordimento e non può essere mandata tra i rinforzi dal campo.\n\nGli attacchi dell'unità ignorano gli effetti di riduzione del danno, non possono essere reindirizzati sui Guardiani e possono colpire bersagli invisibili o che hanno effetti passivi che ignorano gli attacchi multipli.\n\nAlla fine di ogni turno, se non c'è un alleato Guardiano in campo, l'unità diventa un Guardiano finché non è sconfitta. Per qualsiasi attacco diretto contro 1 o 2 alleati mentre l'unità è un Guardiano, c'è il 100% di probabilità che un colpo venga deviato contro l'unità Guardiano. L'effetto non si applica ad abilità che non infliggono danno.\n\nDopo essere entrata in battaglia:\n- Per 50TU, l'unità è immune a Ustione e non può essere sconfitta immediatamente senza subire danno dai nemici che non sono boss.\n- Alla fine di ognuno dei primi 3 turni dell'unità da quando è scesa in campo, l'unità ha Fortificazione.\nUn'unità fortificata ha una riduzione danni del 50% dagli attacchi ricevuti. Questa riduzione non può essere ignorata dagli attacchi che non ignorano specificamente Fortificazione. Fortificazione riduce i danni 3 volte, poi è rimosso, e si ripristina se riottenuto. Questo non è un effetto di stato."
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegular",
+                "SkillTitle": "Dominio del Drago",
+                "SkillDescription": "Se questa unità subisce un attacco o un effetto di stato tale da sconfiggerla quando ha più di 1 HP, sopravvive con 1 HP.\n\nFinché l'unità non è un Guardiano, il suo attacco è aumentato a 1,5x. L'aumento dell'attacco non si accumula con effetti di Provocazione.\n\nSe subisce danno da un attacco e sopravvive fino alla fine del turno, l'unità recupera il 50% degli HP massimi e ottiene Super Invisibilità.\n\nOgni volta che un nemico colpisce un alleato non Guardiano con un attacco, subisce Mega Veleno per 200TU ed è indebolito. Si attiva una volta per ogni attacco a un alleato non Guardiano. L'attacco delle unità indebolite è ridotto allo 0,75x fino alla fine del loro turno successivo. Debolezza risulta meno efficace se l'unità colpita ha l'attacco aumentato da altri effetti e può essere sostituito da effetti di Provocazione.\n\nQuando l'unità entra in campo:\n- Se ci sono almeno 5 unità non invocate nella squadra alleata (inclusi i rinforzi), aggiunge un'altra unità Fafnir all'ultimo posto tra i rinforzi alleati. Il livello, la trasmodazione, il risveglio, i bonus, il potenziale, la maestria, le armi e gli accessori di questa unità Fafnir corrispondono a quelli dell'unità.\n- Se ci sono almeno 5 unità non invocate nella squadra nemica (inclusi i rinforzi), aggiunge 1 Impostore in un posto casuale tra i rinforzi nemici per ogni alleato di tipo Oscurità o Terra in campo."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Attacco+ Lv3",
+                "SkillDescription": "Aumenta di 300 l'Attacco di questa unità."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Lv3",
+                "SkillDescription": "Aumenta di 1200 gli HP di questa unità."
+            },
+            {
+                "SkillCodename": "AxeMinusDamageLv3",
+                "SkillTitle": "Resist. Ascia Lv3",
+                "SkillDescription": "10% di danno in meno dagli attacchi delle unità che hanno equipaggiato un'Ascia."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefHammer",
+                "SkillTitle": "Maestria Martello",
+                "SkillDescription": "Può usare le abilità dei Martelli oltre a quelle del suo tipo di arma."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Martello"
+            }
+        },
+        "Conjures": [
+            "FafnirRegular02",
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "Sono Fafnir, l'ultimo Drago della Morte.\nIl mio papà era il drago più forte che sia mai esistito.\nE tanto per essere chiari, io non prendo ordini!\n...ma se non ho niente di meglio da fare, valuterò l'idea di accompagnarti.\nUn'altra cosa: non osare toccare i miei tesori, o te ne pentirai!\n...E, ehm, un'ultima cosa... Non dimenticarti mai di me, ok?"
+            ],
+            "Login": [
+                "Sei in ritardo! Ma non è che ti stessi aspettando, non fraintendere... Allora, dove pensi di andare oggi?\nSe sembra divertente, magari vengo con te."
+            ],
+            "Tap": [
+                "Il mio papà amava i fiori blu. Era così forte e gentile... Ogni volta che stavo per calpestare uno dei suoi fiori, si arrabbiava tantissimo con me. Piuttosto strano per un drago, vero?",
+                "I \"tesori\" possono essere ben più che oro e argento. Nomi, voci, ricordi... Sono tutti preziosi. Perciò non osare dimenticarti i tuoi tesori, o ti gonfio di botte.",
+                "Odino? La odio ancora. Non ho intenzione di perdonarla per tutto quello che ha fatto.\nMa... ha detto che voleva davvero ascoltarmi parlare del mio papà. Quindi per ora mi limiterò a tenerla d'occhio."
+            ],
+            "Idle": [
+                "Dormi? ...oh. Immagino di poterti tenere compagnia finché non ti svegli.\nStare tutta sola è, beh... un po' noioso."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "AlwaysTrue": 1.01,
+                "1EnemyPoisonedNotFafnirRegularEnemyMarked3": 1.05
+            },
+            "SkillUse": {
+                "Lama Banchettante": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Egida Mortale": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125,
+                        "NoAlliesIsInstantKillImmunityOnce": 125
+                    }
+                },
+                "Luna Tossica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                },
+                "Abisso Ruggente": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "1EnemyIsNotSummonedAndNotBoss": 150,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinità Draconica",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "PV+3%"
             }
         }
     }

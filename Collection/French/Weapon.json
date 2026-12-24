@@ -22708,7 +22708,7 @@
         "Hp_Base": 3040,
         "Speed": 0,
         "Power": 32250,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc4AllAlliesBurning",
@@ -22733,7 +22733,7 @@
         "Hp_Base": 3630,
         "Speed": 0,
         "Power": 39000,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc5AllAlliesBurning",
@@ -22759,12 +22759,166 @@
         "Hp_Base": 3945,
         "Speed": 0,
         "Power": 42000,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc6AllAlliesBurning",
                 "SkillTitle": "Finesse+",
                 "SkillDescription": "Réduction de 10% des coûts de TU et réduit les dégâts provenant des attaques ennemies de 10% tant que tous les alliés possèdent l'effet de statut de Brûlure."
+            }
+        ],
+        "ExtraEvoInitialCount": 2
+    },
+    "OdinDarkSpear01": {
+        "Name": "Valfodr",
+        "FullName": "Valfodr",
+        "Family": "OdinDarkSpear",
+        "Profile": "Une lance divine imprégnée de la force de l'Arbre du Monde. Toute âme frappée par sa lame est renvoyée sans résistance vers l'Arbre du Monde pour renaître.",
+        "Rarity": "SSR",
+        "Stars": "★★★★☆☆",
+        "Stars_Curr": 4,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "Lance",
+        "Cost": 11,
+        "Atk_Base": 455,
+        "Hp_Base": 3100,
+        "Speed": 0,
+        "Power": 32250,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp4PoisonedEnemy2",
+                "SkillTitle": "Coût TU Réduit",
+                "SkillDescription": "Réduction de 10% des coûts de TU si l'ennemi a au moins 2 unités empoisonnées."
+            }
+        ]
+    },
+    "OdinDarkSpear02": {
+        "Name": "Valfodr",
+        "FullName": "Valfodr",
+        "Family": "OdinDarkSpear",
+        "Profile": "Une lance divine imprégnée de la force de l'Arbre du Monde. Toute âme frappée par sa lame est renvoyée sans résistance vers l'Arbre du Monde pour renaître.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "Lance",
+        "Cost": 17,
+        "Atk_Base": 572,
+        "Hp_Base": 3640,
+        "Speed": 0,
+        "Power": 39000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp5PoisonedEnemy2",
+                "SkillTitle": "Coût TU Réduit",
+                "SkillDescription": "Réduction de 15% des coûts de TU si l'ennemi a au moins 2 unités empoisonnées."
+            }
+        ],
+        "ExtraEvoInitialCount": 1
+    },
+    "OdinDarkSpear03": {
+        "Name": "Valfodr",
+        "FullName": "Valfodr",
+        "Family": "OdinDarkSpear",
+        "Profile": "Une lance divine imprégnée de la force de l'Arbre du Monde. Toute âme frappée par sa lame est renvoyée sans résistance vers l'Arbre du Monde pour renaître.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "Lance",
+        "Cost": 23,
+        "Atk_Base": 603,
+        "Hp_Base": 3985,
+        "Speed": 0,
+        "Power": 42000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp6PoisonedEnemy2",
+                "SkillTitle": "Coût TU Réduit",
+                "SkillDescription": "Réduction de 20% des coûts de TU si l'ennemi a au moins 2 unités empoisonnées."
+            }
+        ],
+        "ExtraEvoInitialCount": 2
+    },
+    "FafnirGreatAxe01": {
+        "Name": "Gnitaheath",
+        "FullName": "Gnitaheath",
+        "Family": "FafnirGreatAxe",
+        "Profile": "Quiconque brandissant cette hache maudite développera une soif pour tout ce qui existe au monde, inconscient qu'à la fin, la hache dévorera son existence même.",
+        "Rarity": "SSR",
+        "Stars": "★★★★☆☆",
+        "Stars_Curr": 4,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "G.Hache",
+        "Cost": 11,
+        "Atk_Base": 524,
+        "Hp_Base": 2755,
+        "Speed": 0,
+        "Power": 32250,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp4TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "Attaque +",
+                "SkillDescription": "Bonus de 7% aux attaques contre les unités empoisonnées ou qui ont 50% ou moins de leur PV max."
+            }
+        ]
+    },
+    "FafnirGreatAxe02": {
+        "Name": "Gnitaheath",
+        "FullName": "Gnitaheath",
+        "Family": "FafnirGreatAxe",
+        "Profile": "Quiconque brandissant cette hache maudite développera une soif pour tout ce qui existe au monde, inconscient qu'à la fin, la hache dévorera son existence même.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "G.Hache",
+        "Cost": 17,
+        "Atk_Base": 629,
+        "Hp_Base": 3355,
+        "Speed": 0,
+        "Power": 39000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp5TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "Attaque +",
+                "SkillDescription": "Bonus de 10% aux attaques contre les unités empoisonnées ou qui ont 50% ou moins de leur PV max."
+            }
+        ],
+        "ExtraEvoInitialCount": 1
+    },
+    "FafnirGreatAxe03": {
+        "Name": "Gnitaheath",
+        "FullName": "Gnitaheath",
+        "Family": "FafnirGreatAxe",
+        "Profile": "Quiconque brandissant cette hache maudite développera une soif pour tout ce qui existe au monde, inconscient qu'à la fin, la hache dévorera son existence même.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "G.Hache",
+        "Cost": 23,
+        "Atk_Base": 687,
+        "Hp_Base": 3565,
+        "Speed": 0,
+        "Power": 42000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp6TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "Attaque +",
+                "SkillDescription": "Bonus de 15% aux attaques contre les unités empoisonnées ou qui ont 50% ou moins de leur PV max."
             }
         ],
         "ExtraEvoInitialCount": 2

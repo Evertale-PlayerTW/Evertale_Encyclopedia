@@ -1,6 +1,6 @@
 {
 	"Version": 23,
-    "Time": 1797916131,
+    "Time": 1798006744,
 	"MonsterConditions": {
 	"IsFire": {
 		"class": "MonsterConditions",
@@ -6931,70 +6931,75 @@
 				"buffStackNames": ["Burn"],
 				"or":{
 					"class": "MonsterConditions",
-					"monsterTags": ["StunImmuneWith2AirAllies"],
-					"myTeamMonsterConditionMatchesNeeded":{
-							"IsAir": 2
-					},
+					"monsterTags": ["StunImmunityIfNotAlone"],
+					"allyTeamSize": 2,
 					"or":{
 						"class": "MonsterConditions",
-						"monsterTags": ["StunImmuneVs1AirEnemy"],
-						"checkEnemyTeamOfMonster": true,
-						"enemyTeamMonsterConditionMatchesNeeded": {
-								"IsAir": 1
+						"monsterTags": ["StunImmuneWith2AirAllies"],
+						"myTeamMonsterConditionMatchesNeeded":{
+								"IsAir": 2
 						},
 						"or":{
 							"class": "MonsterConditions",
-							"monsterTags": ["StunImmuneFromThorns"],
-							"myTeamMonsterConditionMatchesNeeded":{
-								"IsThorned": 1
+							"monsterTags": ["StunImmuneVs1AirEnemy"],
+							"checkEnemyTeamOfMonster": true,
+							"enemyTeamMonsterConditionMatchesNeeded": {
+									"IsAir": 1
 							},
 							"or":{
 								"class": "MonsterConditions",
-								"monsterTags": ["StunImmuneIfBeastAlly"],
-								"checkReinforcementsForTeamConditionMatches": true,
+								"monsterTags": ["StunImmuneFromThorns"],
 								"myTeamMonsterConditionMatchesNeeded":{
-									"IsBeastRegular": 1
+									"IsThorned": 1
 								},
 								"or":{
 									"class": "MonsterConditions",
-									"monsterTags": ["StunImmuneIfAnyBurningAllies"],
+									"monsterTags": ["StunImmuneIfBeastAlly"],
+									"checkReinforcementsForTeamConditionMatches": true,
 									"myTeamMonsterConditionMatchesNeeded":{
-										"IsBurning": 1
+										"IsBeastRegular": 1
 									},
 									"or":{
 										"class": "MonsterConditions",
-										"monsterTags": ["StunImmuneIfEnemyIsFireBurnBlastOrForce"],
-										"checkEnemyTeamOfMonster": true,
-										"enemyTeamMonsterConditionMatchesNeeded": {
-												"IsBurnBlastOrForceOrFire": 1
+										"monsterTags": ["StunImmuneIfAnyBurningAllies"],
+										"myTeamMonsterConditionMatchesNeeded":{
+											"IsBurning": 1
 										},
 										"or":{
 											"class": "MonsterConditions",
-											"monsterTags": ["StunImmuneIfAllyIsFireBurnBlastOrForce"],
-											"myTeamMonsterConditionMatchesNeeded": {
+											"monsterTags": ["StunImmuneIfEnemyIsFireBurnBlastOrForce"],
+											"checkEnemyTeamOfMonster": true,
+											"enemyTeamMonsterConditionMatchesNeeded": {
 													"IsBurnBlastOrForceOrFire": 1
 											},
 											"or":{
 												"class": "MonsterConditions",
-												"monsterTags": ["StunImmuneIfPoisonedEnemy"],
-												"checkEnemyTeamOfMonster": true,
-												"enemyTeamMonsterConditionMatchesNeeded": {
-														"IsPoisoned": 1
+												"monsterTags": ["StunImmuneIfAllyIsFireBurnBlastOrForce"],
+												"myTeamMonsterConditionMatchesNeeded": {
+														"IsBurnBlastOrForceOrFire": 1
 												},
 												"or":{
 													"class": "MonsterConditions",
-													"monsterTags": ["StunImmunityIfNotBurning"],
-													"not":{
-														"class": "MonsterConditions",
-														"buffStackNames": ["Burn"]
+													"monsterTags": ["StunImmuneIfPoisonedEnemy"],
+													"checkEnemyTeamOfMonster": true,
+													"enemyTeamMonsterConditionMatchesNeeded": {
+															"IsPoisoned": 1
 													},
 													"or":{
 														"class": "MonsterConditions",
-														"monsterTags": ["StunImmuneIfHoldGroundPlusTriggered"],
-														"buffStackNames": ["BlockDeathUntilNextTurn"],
-														"not": {
+														"monsterTags": ["StunImmunityIfNotBurning"],
+														"not":{
 															"class": "MonsterConditions",
-															"buffStackNames": ["HoldGroundOnceForHoldGroundPlus"]
+															"buffStackNames": ["Burn"]
+														},
+														"or":{
+															"class": "MonsterConditions",
+															"monsterTags": ["StunImmuneIfHoldGroundPlusTriggered"],
+															"buffStackNames": ["BlockDeathUntilNextTurn"],
+															"not": {
+																"class": "MonsterConditions",
+																"buffStackNames": ["HoldGroundOnceForHoldGroundPlus"]
+															}	
 														}	
 													}	
 												}	
@@ -33129,6 +33134,64 @@
 	"IsStealthShield":{
 		"class": "MonsterConditions",
 		"buffStackNames": ["StealthShieldOnce"]
+	},
+	"IsCharged3And1EnemyIsNotBossAndNotMirage": {
+		"class": "MonsterConditions",
+		"buffStackNames": ["StoreEnergy"],
+		"buffStackCounts": [3],
+		"and":{
+			"class": "MonsterConditions",
+				"checkEnemyTeamOfMonster": true,
+				"enemyTeamMonsterConditionMatchesNeeded": {
+					"IsNotBossAndNotMirage": 1
+			}
+		}
+	},
+	"AllEnemiesInstantKillImmune":{
+		"class": "MonsterConditions",
+		"not":{
+			"class": "MonsterConditions",
+			"checkEnemyTeamOfMonster": true,
+			"enemyTeamMonsterConditionMatchesNeeded": {
+				"IsNotInstantKillImmune": 1
+			}
+		}
+	},
+	"AllEnemiesInstantKillImmuneAlt":{
+		"class": "MonsterConditions",
+		"not":{
+			"class": "MonsterConditions",
+			"checkEnemyTeamOfMonster": true,
+			"enemyTeamMonsterConditionMatchesNeeded": {
+				"IsNotInstantKillImmune": 1
+			}
+		}
+	},
+	"IsNotInstantKillImmune": {
+		"class": "MonsterConditions",
+		"not": {
+			"class": "MonsterConditions",
+			"monsterTags": ["InstantKillImmune"]
+		}
+	},
+	"2AlliesDontHaveStealthOrInstantDeathWards":{
+		"class": "MonsterConditions",
+		"myTeamMonsterConditionMatchesNeeded": {
+			"IsNotStealth": 2
+		},
+		"or":{
+			"class": "MonsterConditions",
+			"myTeamMonsterConditionMatchesNeeded":{
+				"NoInstantDeathWard": 2
+			}
+		}
+	},
+	"1EnemyIsNotSummonedAndNotBoss":{
+		"class": "MonsterConditions",
+		"checkEnemyTeamOfMonster": true,
+		"enemyTeamMonsterConditionMatchesNeeded": {
+			"IsNotSummonedAndNotBoss": 1
+		}
 	}
 }
 }

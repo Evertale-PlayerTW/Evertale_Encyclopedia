@@ -22708,7 +22708,7 @@
         "Hp_Base": 3040,
         "Speed": 0,
         "Power": 32250,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc4AllAlliesBurning",
@@ -22733,7 +22733,7 @@
         "Hp_Base": 3630,
         "Speed": 0,
         "Power": 39000,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc5AllAlliesBurning",
@@ -22759,12 +22759,166 @@
         "Hp_Base": 3945,
         "Speed": 0,
         "Power": 42000,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc6AllAlliesBurning",
                 "SkillTitle": "靈巧提升",
                 "SkillDescription": "若場上所有己方單位都處於燃燒狀態，則此單位所有技能的TU減少10%且受到敵方攻擊的傷害減少10%。"
+            }
+        ],
+        "ExtraEvoInitialCount": 2
+    },
+    "OdinDarkSpear01": {
+        "Name": "瓦爾法德爾",
+        "FullName": "瓦爾法德爾",
+        "Family": "OdinDarkSpear",
+        "Profile": "寄宿著世界樹之力的神槍。凡遭此槍一擊的靈魂，都會毫無抵抗地回歸世界樹的懷抱。",
+        "Rarity": "SSR",
+        "Stars": "★★★★☆☆",
+        "Stars_Curr": 4,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "長槍",
+        "Cost": 11,
+        "Atk_Base": 455,
+        "Hp_Base": 3100,
+        "Speed": 0,
+        "Power": 32250,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp4PoisonedEnemy2",
+                "SkillTitle": "TU減少",
+                "SkillDescription": "若場上有至少2個敵人處於中毒狀態，此單位所有技能的TU會減少10%。"
+            }
+        ]
+    },
+    "OdinDarkSpear02": {
+        "Name": "瓦爾法德爾",
+        "FullName": "瓦爾法德爾",
+        "Family": "OdinDarkSpear",
+        "Profile": "寄宿著世界樹之力的神槍。凡遭此槍一擊的靈魂，都會毫無抵抗地回歸世界樹的懷抱。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "長槍",
+        "Cost": 17,
+        "Atk_Base": 572,
+        "Hp_Base": 3640,
+        "Speed": 0,
+        "Power": 39000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp5PoisonedEnemy2",
+                "SkillTitle": "TU減少",
+                "SkillDescription": "若場上有至少2個敵人處於中毒狀態，此單位所有技能的TU會減少15%。"
+            }
+        ],
+        "ExtraEvoInitialCount": 1
+    },
+    "OdinDarkSpear03": {
+        "Name": "瓦爾法德爾",
+        "FullName": "瓦爾法德爾",
+        "Family": "OdinDarkSpear",
+        "Profile": "寄宿著世界樹之力的神槍。凡遭此槍一擊的靈魂，都會毫無抵抗地回歸世界樹的懷抱。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "長槍",
+        "Cost": 23,
+        "Atk_Base": 603,
+        "Hp_Base": 3985,
+        "Speed": 0,
+        "Power": 42000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp6PoisonedEnemy2",
+                "SkillTitle": "TU減少",
+                "SkillDescription": "若場上有至少2個敵人處於中毒狀態，此單位所有技能的TU會減少20%。"
+            }
+        ],
+        "ExtraEvoInitialCount": 2
+    },
+    "FafnirGreatAxe01": {
+        "Name": "格尼塔荒原",
+        "FullName": "格尼塔荒原",
+        "Family": "FafnirGreatAxe",
+        "Profile": "握住這柄魔斧之人，將渴求世間的一切──卻渾然不知，到頭來自己的一切也將被吞噬殆盡。",
+        "Rarity": "SSR",
+        "Stars": "★★★★☆☆",
+        "Stars_Curr": 4,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "雙手斧",
+        "Cost": 11,
+        "Atk_Base": 524,
+        "Hp_Base": 2755,
+        "Speed": 0,
+        "Power": 32250,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp4TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "提升攻擊力",
+                "SkillDescription": "若攻擊目標處於中毒狀態或生命值不高於50%，則造成7%的額外傷害。"
+            }
+        ]
+    },
+    "FafnirGreatAxe02": {
+        "Name": "格尼塔荒原",
+        "FullName": "格尼塔荒原",
+        "Family": "FafnirGreatAxe",
+        "Profile": "握住這柄魔斧之人，將渴求世間的一切──卻渾然不知，到頭來自己的一切也將被吞噬殆盡。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "雙手斧",
+        "Cost": 17,
+        "Atk_Base": 629,
+        "Hp_Base": 3355,
+        "Speed": 0,
+        "Power": 39000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp5TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "提升攻擊力",
+                "SkillDescription": "若攻擊目標處於中毒狀態或生命值不高於50%，則造成10%的額外傷害。"
+            }
+        ],
+        "ExtraEvoInitialCount": 1
+    },
+    "FafnirGreatAxe03": {
+        "Name": "格尼塔荒原",
+        "FullName": "格尼塔荒原",
+        "Family": "FafnirGreatAxe",
+        "Profile": "握住這柄魔斧之人，將渴求世間的一切──卻渾然不知，到頭來自己的一切也將被吞噬殆盡。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "雙手斧",
+        "Cost": 23,
+        "Atk_Base": 687,
+        "Hp_Base": 3565,
+        "Speed": 0,
+        "Power": 42000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp6TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "提升攻擊力",
+                "SkillDescription": "若攻擊目標處於中毒狀態或生命值不高於50%，則造成15%的額外傷害。"
             }
         ],
         "ExtraEvoInitialCount": 2

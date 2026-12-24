@@ -22636,7 +22636,7 @@
             {
                 "SkillCodename": "AttackUp4Enemy0Spirit",
                 "SkillTitle": "Aumento Attacco",
-                "SkillDescription": "15% di attacco extra se i nemici hanno 0 Spiriti."
+                "SkillDescription": "15% di attacco extra se i nemici hanno 0 Spirito."
             }
         ]
     },
@@ -22661,7 +22661,7 @@
             {
                 "SkillCodename": "AttackUp5Enemy0Spirit",
                 "SkillTitle": "Aumento Attacco",
-                "SkillDescription": "25% di attacco extra se i nemici hanno 0 Spiriti."
+                "SkillDescription": "25% di attacco extra se i nemici hanno 0 Spirito."
             }
         ],
         "ExtraEvoInitialCount": 1
@@ -22687,7 +22687,7 @@
             {
                 "SkillCodename": "AttackUp6Enemy0Spirit",
                 "SkillTitle": "Aumento Attacco",
-                "SkillDescription": "35% di attacco extra se i nemici hanno 0 Spiriti."
+                "SkillDescription": "35% di attacco extra se i nemici hanno 0 Spirito."
             }
         ],
         "ExtraEvoInitialCount": 2
@@ -22708,7 +22708,7 @@
         "Hp_Base": 3040,
         "Speed": 0,
         "Power": 32250,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc4AllAlliesBurning",
@@ -22733,7 +22733,7 @@
         "Hp_Base": 3630,
         "Speed": 0,
         "Power": 39000,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc5AllAlliesBurning",
@@ -22759,12 +22759,166 @@
         "Hp_Base": 3945,
         "Speed": 0,
         "Power": 42000,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc6AllAlliesBurning",
                 "SkillTitle": "Aumento Finezza",
                 "SkillDescription": "Riduzione del costo in TU del 10% e dei danni subiti dagli attacchi nemici del 10% se tutti gli alleati sono ustionati."
+            }
+        ],
+        "ExtraEvoInitialCount": 2
+    },
+    "OdinDarkSpear01": {
+        "Name": "Valfodr",
+        "FullName": "Valfodr",
+        "Family": "OdinDarkSpear",
+        "Profile": "Una lancia divina intrisa del potere dell'Albero del Mondo. Ogni anima colpita dalla sua lama ritorna senza opporre resistenza all'Albero del Mondo, per rinascere ancora.",
+        "Rarity": "SSR",
+        "Stars": "★★★★☆☆",
+        "Stars_Curr": 4,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "Lancia",
+        "Cost": 11,
+        "Atk_Base": 455,
+        "Hp_Base": 3100,
+        "Speed": 0,
+        "Power": 32250,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp4PoisonedEnemy2",
+                "SkillTitle": "Riduz. Costo TU",
+                "SkillDescription": "Riduzione del costo in TU del 10% se 2 o più nemici sono avvelenati."
+            }
+        ]
+    },
+    "OdinDarkSpear02": {
+        "Name": "Valfodr",
+        "FullName": "Valfodr",
+        "Family": "OdinDarkSpear",
+        "Profile": "Una lancia divina intrisa del potere dell'Albero del Mondo. Ogni anima colpita dalla sua lama ritorna senza opporre resistenza all'Albero del Mondo, per rinascere ancora.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "Lancia",
+        "Cost": 17,
+        "Atk_Base": 572,
+        "Hp_Base": 3640,
+        "Speed": 0,
+        "Power": 39000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp5PoisonedEnemy2",
+                "SkillTitle": "Riduz. Costo TU",
+                "SkillDescription": "Riduzione del costo in TU del 15% se 2 o più nemici sono avvelenati."
+            }
+        ],
+        "ExtraEvoInitialCount": 1
+    },
+    "OdinDarkSpear03": {
+        "Name": "Valfodr",
+        "FullName": "Valfodr",
+        "Family": "OdinDarkSpear",
+        "Profile": "Una lancia divina intrisa del potere dell'Albero del Mondo. Ogni anima colpita dalla sua lama ritorna senza opporre resistenza all'Albero del Mondo, per rinascere ancora.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "Lancia",
+        "Cost": 23,
+        "Atk_Base": 603,
+        "Hp_Base": 3985,
+        "Speed": 0,
+        "Power": 42000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp6PoisonedEnemy2",
+                "SkillTitle": "Riduz. Costo TU",
+                "SkillDescription": "Riduzione del costo in TU del 20% se 2 o più nemici sono avvelenati."
+            }
+        ],
+        "ExtraEvoInitialCount": 2
+    },
+    "FafnirGreatAxe01": {
+        "Name": "Gnitaheath",
+        "FullName": "Gnitaheath",
+        "Family": "FafnirGreatAxe",
+        "Profile": "Chiunque impugni questa ascia maledetta bramerà ogni cosa al mondo, ignaro che alla fine l'ascia divorerà ogni parte del suo essere.",
+        "Rarity": "SSR",
+        "Stars": "★★★★☆☆",
+        "Stars_Curr": 4,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "Grand'Ascia",
+        "Cost": 11,
+        "Atk_Base": 524,
+        "Hp_Base": 2755,
+        "Speed": 0,
+        "Power": 32250,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp4TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "Aumento Attacco",
+                "SkillDescription": "7% di attacco extra contro unità avvelenate o che hanno il 50% o meno degli HP massimi."
+            }
+        ]
+    },
+    "FafnirGreatAxe02": {
+        "Name": "Gnitaheath",
+        "FullName": "Gnitaheath",
+        "Family": "FafnirGreatAxe",
+        "Profile": "Chiunque impugni questa ascia maledetta bramerà ogni cosa al mondo, ignaro che alla fine l'ascia divorerà ogni parte del suo essere.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "Grand'Ascia",
+        "Cost": 17,
+        "Atk_Base": 629,
+        "Hp_Base": 3355,
+        "Speed": 0,
+        "Power": 39000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp5TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "Aumento Attacco",
+                "SkillDescription": "10% di attacco extra contro unità avvelenate o che hanno il 50% o meno degli HP massimi."
+            }
+        ],
+        "ExtraEvoInitialCount": 1
+    },
+    "FafnirGreatAxe03": {
+        "Name": "Gnitaheath",
+        "FullName": "Gnitaheath",
+        "Family": "FafnirGreatAxe",
+        "Profile": "Chiunque impugni questa ascia maledetta bramerà ogni cosa al mondo, ignaro che alla fine l'ascia divorerà ogni parte del suo essere.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "Grand'Ascia",
+        "Cost": 23,
+        "Atk_Base": 687,
+        "Hp_Base": 3565,
+        "Speed": 0,
+        "Power": 42000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp6TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "Aumento Attacco",
+                "SkillDescription": "15% di attacco extra contro unità avvelenate o che hanno il 50% o meno degli HP massimi."
             }
         ],
         "ExtraEvoInitialCount": 2

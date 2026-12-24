@@ -22708,7 +22708,7 @@
         "Hp_Base": 3040,
         "Speed": 0,
         "Power": 32250,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc4AllAlliesBurning",
@@ -22733,7 +22733,7 @@
         "Hp_Base": 3630,
         "Speed": 0,
         "Power": 39000,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc5AllAlliesBurning",
@@ -22759,12 +22759,166 @@
         "Hp_Base": 3945,
         "Speed": 0,
         "Power": 42000,
-        "Visible": false,
+        "Visible": true,
         "WeaponSkill": [
             {
                 "SkillCodename": "HasteUpDamageReduc6AllAlliesBurning",
                 "SkillTitle": "ダメージダウン&TU減少",
                 "SkillDescription": "場にいる味方全員が燃焼状態の時、敵の攻撃で受けるダメージが10%減少&自身のスキルTU10%減少。"
+            }
+        ],
+        "ExtraEvoInitialCount": 2
+    },
+    "OdinDarkSpear01": {
+        "Name": "ヴァルファズル",
+        "FullName": "ヴァルファズル",
+        "Family": "OdinDarkSpear",
+        "Profile": "世界樹の力を宿す神槍。その一撃を受けた魂は、抗うことなく世界樹のもとへと還る。",
+        "Rarity": "SSR",
+        "Stars": "★★★★☆☆",
+        "Stars_Curr": 4,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "槍",
+        "Cost": 11,
+        "Atk_Base": 455,
+        "Hp_Base": 3100,
+        "Speed": 0,
+        "Power": 32250,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp4PoisonedEnemy2",
+                "SkillTitle": "スキルTU減少",
+                "SkillDescription": "毒状態の敵が2体以上いる時、スキルTU10%減少。"
+            }
+        ]
+    },
+    "OdinDarkSpear02": {
+        "Name": "ヴァルファズル",
+        "FullName": "ヴァルファズル",
+        "Family": "OdinDarkSpear",
+        "Profile": "世界樹の力を宿す神槍。その一撃を受けた魂は、抗うことなく世界樹のもとへと還る。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "槍",
+        "Cost": 17,
+        "Atk_Base": 572,
+        "Hp_Base": 3640,
+        "Speed": 0,
+        "Power": 39000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp5PoisonedEnemy2",
+                "SkillTitle": "スキルTU減少",
+                "SkillDescription": "毒状態の敵が2体以上いる時、スキルTU15%減少。"
+            }
+        ],
+        "ExtraEvoInitialCount": 1
+    },
+    "OdinDarkSpear03": {
+        "Name": "ヴァルファズル",
+        "FullName": "ヴァルファズル",
+        "Family": "OdinDarkSpear",
+        "Profile": "世界樹の力を宿す神槍。その一撃を受けた魂は、抗うことなく世界樹のもとへと還る。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "Spear",
+        "WeaponType": "槍",
+        "Cost": 23,
+        "Atk_Base": 603,
+        "Hp_Base": 3985,
+        "Speed": 0,
+        "Power": 42000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "HasteUp6PoisonedEnemy2",
+                "SkillTitle": "スキルTU減少",
+                "SkillDescription": "毒状態の敵が2体以上いる時、スキルTU20%減少。"
+            }
+        ],
+        "ExtraEvoInitialCount": 2
+    },
+    "FafnirGreatAxe01": {
+        "Name": "グニタヘイズ",
+        "FullName": "グニタヘイズ",
+        "Family": "FafnirGreatAxe",
+        "Profile": "この魔斧を手にした者は、世界のすべてを渇望する――その果てに、己のすべてを喰らい尽くされるとも知らずに。",
+        "Rarity": "SSR",
+        "Stars": "★★★★☆☆",
+        "Stars_Curr": 4,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "大斧",
+        "Cost": 11,
+        "Atk_Base": 524,
+        "Hp_Base": 2755,
+        "Speed": 0,
+        "Power": 32250,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp4TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "攻撃力アップ",
+                "SkillDescription": "攻撃対象が毒状態またはHPが50%以下ならば攻撃力7%増加。"
+            }
+        ]
+    },
+    "FafnirGreatAxe02": {
+        "Name": "グニタヘイズ",
+        "FullName": "グニタヘイズ",
+        "Family": "FafnirGreatAxe",
+        "Profile": "この魔斧を手にした者は、世界のすべてを渇望する――その果てに、己のすべてを喰らい尽くされるとも知らずに。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "大斧",
+        "Cost": 17,
+        "Atk_Base": 629,
+        "Hp_Base": 3355,
+        "Speed": 0,
+        "Power": 39000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp5TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "攻撃力アップ",
+                "SkillDescription": "攻撃対象が毒状態またはHPが50%以下ならば攻撃力10%増加。"
+            }
+        ],
+        "ExtraEvoInitialCount": 1
+    },
+    "FafnirGreatAxe03": {
+        "Name": "グニタヘイズ",
+        "FullName": "グニタヘイズ",
+        "Family": "FafnirGreatAxe",
+        "Profile": "この魔斧を手にした者は、世界のすべてを渇望する――その果てに、己のすべてを喰らい尽くされるとも知らずに。",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "forFilter_WeaponType": "GreatAxe",
+        "WeaponType": "大斧",
+        "Cost": 23,
+        "Atk_Base": 687,
+        "Hp_Base": 3565,
+        "Speed": 0,
+        "Power": 42000,
+        "Visible": false,
+        "WeaponSkill": [
+            {
+                "SkillCodename": "AttackUp6TargetPoisonedOrHPBelow50Percent",
+                "SkillTitle": "攻撃力アップ",
+                "SkillDescription": "攻撃対象が毒状態またはHPが50%以下ならば攻撃力15%増加。"
             }
         ],
         "ExtraEvoInitialCount": 2

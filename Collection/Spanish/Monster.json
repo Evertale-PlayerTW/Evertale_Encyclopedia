@@ -11590,6 +11590,17 @@
                     "TwoFaceDemon01"
                 ],
                 "RelationshipBuff": "ATQ+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -11939,6 +11950,17 @@
                     "TwoFaceDemon01"
                 ],
                 "RelationshipBuff": "ATQ+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -13888,6 +13910,17 @@
                     "MartialArtistGirl01"
                 ],
                 "RelationshipBuff": "ATQ+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -14252,6 +14285,17 @@
                     "MartialArtistGirl01"
                 ],
                 "RelationshipBuff": "ATQ+2%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -61990,6 +62034,17 @@
                     "HighAngelSoldier01"
                 ],
                 "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     },
@@ -62244,6 +62299,17 @@
                     "SpearGirlWarrior01",
                     "PinkHairWitch01",
                     "HighAngelSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
+            },
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
                 ],
                 "RelationshipBuff": "HP+3%"
             }
@@ -149246,7 +149312,7 @@
         "Hp_Base": 5485,
         "Speed": 605,
         "Power": 134520,
-        "Visible": false,
+        "Visible": true,
         "GachaIntro": "¡Acudiste a una auténtica genio, ya sabes!\nSupongo que un genio reconoce a otro ♪",
         "LeaderSkill": {
             "SkillCodename": "AttackAndHPUp6Fire",
@@ -149619,6 +149685,794 @@
                     "RoseElf01"
                 ],
                 "RelationshipBuff": "ATQ+2%"
+            }
+        }
+    },
+    "OdinDark01": {
+        "Name": "Odín",
+        "Name2": "Eclipsada, pero omnipotente",
+        "FullName": "Odín - Eclipsada, pero omnipotente",
+        "Family": "OdinDark",
+        "Profile": "La mirada de Odín siempre estaba fija en un futuro lejano. Para preservar el orden en el mundo que gobernaba, no tenía tiempo que perder en el pasado. O eso es lo que se decía a sí misma. La verdad es que ni siquiera lo había intentado.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Lanza",
+        "forFilter_Element": "Death",
+        "Element": "Oscuridad",
+        "Cost": 28,
+        "Atk_Base": 1153,
+        "Hp_Base": 5445,
+        "Speed": 610,
+        "Power": 134520,
+        "Visible": false,
+        "GachaIntro": "Nunca más volveré a abandonar a nadie.\nEstaré contigo hasta el final.",
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpDeathD",
+            "SkillTitle": "Sube Ataque Oscuro",
+            "SkillDescription": "Las unidades Oscuras aliadas aumentarán su Ataque un 15%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDark",
+                "SkillTitle": "Ataque del Cuervo",
+                "SkillDescription": "200% de daño a un enemigo, más 200% adicional por cada vez que el usuario haya impactado a un enemigo envenenado con un ataque en el campo de batalla (hasta un máximo de 1000% en total tras impactar a cuatro enemigos envenenados con ataques).\n\nAdemás, roba hasta 1 Espíritu del equipo enemigo por cada enemigo Envenenado en el campo de batalla que no sea el objetivo.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDark",
+                "SkillTitle": "Borrasca Hipnótica",
+                "SkillDescription": "250% de daño a todos los enemigos, más 250% por cada vez que esta habilidad ya se haya usado en el campo de batalla (máximo de 1000% de daño total).\n\nSi no había enemigos Hipnotizados en el campo de batalla al comienzo del turno, todos los enemigos envenenados impactados son Hipnotizados. Un enemigo Hipnotizado usará su siguiente turno para otorgar el turno y Purificar al hipnotizador (el turno se perderá como si estuviera durmiendo), y luego la hipnosis de esa unidad terminará. La Hipnosis no es un efecto de estado y no puede ser eliminada por habilidades de purificación, pero se cancelará si el hipnotizador es derrotado o abandona el campo de batalla. La Hipnosis fallará contra unidades de jefe.\n\nUtilizable si 2+ enemigos en el campo de batalla están Envenenados. Esta habilidad se bloquea durante 50TU después de su uso.",
+                "TU": 50,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDark",
+                "SkillTitle": "Plumas Corruptoras",
+                "SkillDescription": "Elimina todos los Guardas Veneno y los estados de Quemado (incluido Mega Quemado Sanador) de las unidades enemigas en el campo de batalla.\n\nLuego, otorga a todos los enemigos el efecto de estado Mega Veneno durante 200TU. Esto sobrescribe cualquier otro efecto de estado en dichas unidades. Mega Veneno inflige 20 veces el daño del Veneno normal y no puede ser sobrescrito por Veneno normal ni por Súper Veneno.\n\nEsta habilidad se bloquea durante 25TU después de su uso.",
+                "TU": 1,
+                "Spirit": "-1"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDark",
+                "SkillTitle": "Odín Eclipsada",
+                "SkillDescription": "Si esta unidad fuera derrotada por un ataque enemigo o un efecto de estado mientras tiene más de 1 HP, en su lugar sobrevive con 1 HP.\n\nEsta unidad no puede ser enviada a los refuerzos desde el campo de batalla. Esta unidad no puede ser Aturdida si hay otro aliado en el campo de batalla.\n\nDespués del final de cada turno, si menos de 2 enemigos en el campo de batalla están Envenenados, esta unidad otorga a un enemigo aleatorio no envenenado en el campo de batalla el efecto de estado Mega Veneno por 200TU.\n\nLos ataques de esta unidad la curan por el 100% del daño total infligido, ignoran los efectos de reducción de daño y cualquier efecto de enemigos que no sean jefes que impediría que los objetivos sean derrotados.\n\nCuando esta unidad derrota a cualquier número de enemigos con un ataque mientras está en el campo de batalla, todos los enemigos no envenenados en el campo de batalla obtienen una Contraemboscada. Cuando una unidad con una Contraemboscada toma un turno y sobrevive hasta después del final del turno, 2 unidades aleatorias en su equipo contrario recibirán los siguientes turnos reduciendo sus TU actuales, luego se elimina la Contraemboscada. Estas reducciones de TU pueden activarse antes o después de otros efectos que modifican el orden de turno. Los contadores de emboscada no son un efecto de estado. Los contadores de emboscada no se acumulan, no se aplican a las unidades de jefe y no se pueden purificar. Una Contraemboscada se elimina de una unidad que sea derrotada o abandone el campo de batalla."
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDark",
+                "SkillTitle": "Sabiduría Cósmica",
+                "SkillDescription": "Esta unidad entra en batalla con un Guarda Sueño, Guarda Quemado y Guarda Veneno. Cada Guarda impide que su efecto nombrado se aplique una vez, luego se elimina. Los Guardas idénticos no se pueden acumular.\n\nEsta unidad ganará una Carga y se curará por el 50% de sus HP máximo cada vez que un enemigo envenenado tenga el turno. Ciertas habilidades se ven afectadas por y pueden consumir cargas. Una unidad puede almacenar un máximo de 3 cargas, y todas las cargas se eliminan de una unidad que abandona el campo de batalla.\n\nDespués de entrar en batalla, por 50TU, esta unidad:\n- no puede ser derrotada inmediatamente sin daño por un enemigo que no sea un jefe.\n- tiene una reducción de daño del 50% de los ataques.\n\nSiempre que un enemigo tenga el turno mientras haya 2+ enemigos envenenados, después del final de ese turno, esta unidad tiene un 20% de probabilidad, más un 20% por Despertar (hasta un 100% de probabilidad si esta unidad tiene 4 Despertares) de que su TU se reduzca a 0, y luego terminarán todos los efectos enemigos que estén desactivando sus Habilidades Activas. Esto no puede finalizar los efectos de Detener Tiempo. Si esta reducción de TU se activa 3 veces en 10TU, no podrá activarse de nuevo durante 50TU. Esta reducción de TU puede activarse antes o después de otros efectos que modifiquen el orden de los turnos."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Niv3",
+                "SkillDescription": "Añade 1200 al HP máx. de esta unidad."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Ataque+ Niv3",
+                "SkillDescription": "Añade 300 al Ataque de esta unidad."
+            },
+            {
+                "SkillCodename": "FireMinusDamageLv3",
+                "SkillTitle": "Resistir Fuego Niv3",
+                "SkillDescription": "10% menos de daño en ataques procedentes de unidades de Fuego."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefGreatSword",
+                "SkillTitle": "Dominio Espada Larga",
+                "SkillDescription": "Puede usar habilidades de arma de Espadas Largas además del tipo de arma preferido originalmente."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "Mandoble"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Soy yo, la antigua Diosa Suprema, Odín.\n¿Te preocupa este poder oscuro que emana de mí? En resumen, fue una oferta que no pude rechazar.\n\nEn cuanto al futuro, sigo siendo capaz de verlo. Pero jamás lo antepondré al \"ahora\".\n\nVen, descubramos juntos qué nos ofrece el presente."
+            ],
+            "Login": [
+                "Bienvenido de nuevo. He visto distintos desenlaces para el día de hoy. La elección depende de ti. Bien, pongámonos en marcha."
+            ],
+            "Tap": [
+                "¿Este poder oscuro? Me lo prestó Thor. Ella dijo que ahora llevábamos \"atuendos coordinados\", pero... ¿no te parece que esto es muy distinto a lo que... a lo poco que ella suele llevar puesto?",
+                "¿Acaso conocer el futuro se vuelve aburrido? En el pasado, sin duda habría dicho que sí. Pero ya no. Aunque haya visto el futuro, el camino para llegar a él variará según quién me acompañe.",
+                "¿Te gusta la torta de manzana? Una vez probé la torta de manzana de Brunhilda, y su sabor se quedó grabado en mi memoria. Ella aceptó preparar otra para celebrar nuestra amistad."
+            ],
+            "Idle": [
+                "¿Te quedaste dormido? Entonces deberías descansar. El futuro puede esperar. A veces, escoger no hacer nada no está tan mal."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "2EnemiesPoisonedAlt": 1.05,
+                "AllEnemiesPoisonedAlt": 1.1,
+                "Has5GoodGirlBuff": 1.1,
+                "Has4GoodGirlBuffExactly": 1.1
+            },
+            "SkillUse": {
+                "Ataque del Cuervo": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Borrasca Hipnótica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Plumas Corruptoras": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
+            }
+        }
+    },
+    "OdinDark02": {
+        "Name": "Odín",
+        "Name2": "Eclipsada, pero omnipotente",
+        "FullName": "Odín - Eclipsada, pero omnipotente",
+        "Family": "OdinDark",
+        "Profile": "Odín podía ver todos los desenlaces posibles, por lo que siempre conocía la respuesta \"correcta\". Un futuro en el que moría una persona en lugar de dos. Un futuro en el que una nación entera se salvaba a costa de mil vidas. Y tomaba esas decisiones sin dudarlo.",
+        "AscendedId": "OdinDark03",
+        "Profile_Ascended": "En una ocasión, Odín abandonó a una Valquiria para salvar a muchas otras. Fue la decisión \"correcta\". Pero, al reencontrarse en el más allá, Odín juró que jamás volvería a abandonar a aquella subordinada. Aunque significara hacer añicos su propia alma hasta el olvido, esta vez salvaría a alguien a quien ella misma deseaba salvar, sin importar si resultaba ser la decisión \"correcta\" o no.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "Lanza",
+        "forFilter_Element": "Death",
+        "Element": "Oscuridad",
+        "Cost": 34,
+        "Atk_Base": 1472,
+        "Hp_Base": 7060,
+        "Speed": 610,
+        "Power": 173040,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackUpDeathD",
+            "SkillTitle": "Sube Ataque Oscuro",
+            "SkillDescription": "Las unidades Oscuras aliadas aumentarán su Ataque un 15%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAOdinDark",
+                "SkillTitle": "Ataque del Cuervo",
+                "SkillDescription": "200% de daño a un enemigo, más 200% adicional por cada vez que el usuario haya impactado a un enemigo envenenado con un ataque en el campo de batalla (hasta un máximo de 1000% en total tras impactar a cuatro enemigos envenenados con ataques).\n\nAdemás, roba hasta 1 Espíritu del equipo enemigo por cada enemigo Envenenado en el campo de batalla que no sea el objetivo.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "SpecialAttackAOdinDark",
+                "SkillTitle": "Borrasca Hipnótica",
+                "SkillDescription": "250% de daño a todos los enemigos, más 250% por cada vez que esta habilidad ya se haya usado en el campo de batalla (máximo de 1000% de daño total).\n\nSi no había enemigos Hipnotizados en el campo de batalla al comienzo del turno, todos los enemigos envenenados impactados son Hipnotizados. Un enemigo Hipnotizado usará su siguiente turno para otorgar el turno y Purificar al hipnotizador (el turno se perderá como si estuviera durmiendo), y luego la hipnosis de esa unidad terminará. La Hipnosis no es un efecto de estado y no puede ser eliminada por habilidades de purificación, pero se cancelará si el hipnotizador es derrotado o abandona el campo de batalla. La Hipnosis fallará contra unidades de jefe.\n\nUtilizable si 2+ enemigos en el campo de batalla están Envenenados. Esta habilidad se bloquea durante 50TU después de su uso.",
+                "TU": 50,
+                "Spirit": "+0"
+            },
+            {
+                "SkillCodename": "EnemyBuffAOdinDark",
+                "SkillTitle": "Plumas Corruptoras",
+                "SkillDescription": "Elimina todos los Guardas Veneno y los estados de Quemado (incluido Mega Quemado Sanador) de las unidades enemigas en el campo de batalla.\n\nLuego, otorga a todos los enemigos el efecto de estado Mega Veneno durante 200TU. Esto sobrescribe cualquier otro efecto de estado en dichas unidades. Mega Veneno inflige 20 veces el daño del Veneno normal y no puede ser sobrescrito por Veneno normal ni por Súper Veneno.\n\nEsta habilidad se bloquea durante 25TU después de su uso.",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "StrongBuffAOdinDark",
+                "SkillTitle": "Final Predestinado",
+                "SkillDescription": "Ataca 1 un enemigo aleatorio que no sea jefe ni Efímero en el campo de batalla. A ese enemigo se le eliminan todos los Guardas Muerte Instantánea y es derrotado inmediatamente (se considera que el usuario lo ha derrotado con un ataque). Este efecto ignora las habilidades pasivas de Venganza, las habilidades pasivas de Resurrección y cualquier habilidad pasiva o efecto de habilidades activas que impidan la derrota del enemigo aleatorio.\n\nSólo se puede utilizar si el usuario tiene 3 cargas almacenadas y existe un objetivo válido. Se puede usar una vez por batalla.",
+                "TU": 10,
+                "Spirit": "-2"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "OdinDarkAsNightPassiveAOdinDark",
+                "SkillTitle": "Odín Eclipsada",
+                "SkillDescription": "Si esta unidad fuera derrotada por un ataque enemigo o un efecto de estado mientras tiene más de 1 HP, en su lugar sobrevive con 1 HP.\n\nEsta unidad no puede ser enviada a los refuerzos desde el campo de batalla. Esta unidad no puede ser Aturdida si hay otro aliado en el campo de batalla.\n\nDespués del final de cada turno, si menos de 2 enemigos en el campo de batalla están Envenenados, esta unidad otorga a un enemigo aleatorio no envenenado en el campo de batalla el efecto de estado Mega Veneno por 200TU.\n\nLos ataques de esta unidad la curan por el 100% del daño total infligido, ignoran los efectos de reducción de daño y cualquier efecto de enemigos que no sean jefes que impediría que los objetivos sean derrotados.\n\nCuando esta unidad derrota a cualquier número de enemigos con un ataque mientras está en el campo de batalla, todos los enemigos no envenenados en el campo de batalla obtienen una Contraemboscada. Cuando una unidad con una Contraemboscada toma un turno y sobrevive hasta después del final del turno, 2 unidades aleatorias en su equipo contrario recibirán los siguientes turnos reduciendo sus TU actuales, luego se elimina la Contraemboscada. Estas reducciones de TU pueden activarse antes o después de otros efectos que modifican el orden de turno. Los contadores de emboscada no son un efecto de estado. Los contadores de emboscada no se acumulan, no se aplican a las unidades de jefe y no se pueden purificar. Una Contraemboscada se elimina de una unidad que sea derrotada o abandone el campo de batalla."
+            },
+            {
+                "SkillCodename": "ThatIsSoRavenPassiveAOdinDark",
+                "SkillTitle": "Sabiduría Cósmica",
+                "SkillDescription": "Esta unidad entra en batalla con un Guarda Sueño, Guarda Quemado y Guarda Veneno. Cada Guarda impide que su efecto nombrado se aplique una vez, luego se elimina. Los Guardas idénticos no se pueden acumular.\n\nEsta unidad ganará una Carga y se curará por el 50% de sus HP máximo cada vez que un enemigo envenenado tenga el turno. Ciertas habilidades se ven afectadas por y pueden consumir cargas. Una unidad puede almacenar un máximo de 3 cargas, y todas las cargas se eliminan de una unidad que abandona el campo de batalla.\n\nDespués de entrar en batalla, por 50TU, esta unidad:\n- no puede ser derrotada inmediatamente sin daño por un enemigo que no sea un jefe.\n- tiene una reducción de daño del 50% de los ataques.\n\nSiempre que un enemigo tenga el turno mientras haya 2+ enemigos envenenados, después del final de ese turno, esta unidad tiene un 20% de probabilidad, más un 20% por Despertar (hasta un 100% de probabilidad si esta unidad tiene 4 Despertares) de que su TU se reduzca a 0, y luego terminarán todos los efectos enemigos que estén desactivando sus Habilidades Activas. Esto no puede finalizar los efectos de Detener Tiempo. Si esta reducción de TU se activa 3 veces en 10TU, no podrá activarse de nuevo durante 50TU. Esta reducción de TU puede activarse antes o después de otros efectos que modifiquen el orden de los turnos."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Niv3",
+                "SkillDescription": "Añade 1200 al HP máx. de esta unidad."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Ataque+ Niv3",
+                "SkillDescription": "Añade 300 al Ataque de esta unidad."
+            },
+            {
+                "SkillCodename": "FireMinusDamageLv3",
+                "SkillTitle": "Resistir Fuego Niv3",
+                "SkillDescription": "10% menos de daño en ataques procedentes de unidades de Fuego."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefGreatSword",
+                "SkillTitle": "Dominio Espada Larga",
+                "SkillDescription": "Puede usar habilidades de arma de Espadas Largas además del tipo de arma preferido originalmente."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "MaxHP": 1200
+            },
+            "2": {
+                "Attack": 300
+            },
+            "4": {
+                "weaponPref": "Mandoble"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Soy yo, la antigua Diosa Suprema, Odín.\n¿Te preocupa este poder oscuro que emana de mí? En resumen, fue una oferta que no pude rechazar.\n\nEn cuanto al futuro, sigo siendo capaz de verlo. Pero jamás lo antepondré al \"ahora\".\n\nVen, descubramos juntos qué nos ofrece el presente."
+            ],
+            "Login": [
+                "Bienvenido de nuevo. He visto distintos desenlaces para el día de hoy. La elección depende de ti. Bien, pongámonos en marcha."
+            ],
+            "Tap": [
+                "¿Este poder oscuro? Me lo prestó Thor. Ella dijo que ahora llevábamos \"atuendos coordinados\", pero... ¿no te parece que esto es muy distinto a lo que... a lo poco que ella suele llevar puesto?",
+                "¿Acaso conocer el futuro se vuelve aburrido? En el pasado, sin duda habría dicho que sí. Pero ya no. Aunque haya visto el futuro, el camino para llegar a él variará según quién me acompañe.",
+                "¿Te gusta la torta de manzana? Una vez probé la torta de manzana de Brunhilda, y su sabor se quedó grabado en mi memoria. Ella aceptó preparar otra para celebrar nuestra amistad."
+            ],
+            "Idle": [
+                "¿Te quedaste dormido? Entonces deberías descansar. El futuro puede esperar. A veces, escoger no hacer nada no está tan mal."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "2EnemiesPoisonedAlt": 1.05,
+                "AllEnemiesPoisonedAlt": 1.1,
+                "Has5GoodGirlBuff": 1.1,
+                "Has4GoodGirlBuffExactly": 1.1
+            },
+            "SkillUse": {
+                "Ataque del Cuervo": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 0.85
+                    }
+                },
+                "Borrasca Hipnótica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0,
+                        "AllEnemiesImpostersAlt": 0,
+                        "AllEnemiesIsStealth": 0,
+                        "AllEnemiesIsStealthAlt": 0,
+                        "1EnemyIsPloyed": 0
+                    },
+                    "Target": {
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1
+                    }
+                },
+                "Plumas Corruptoras": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsMegaHealingBurn": 125,
+                        "1EnemyNotPoisonImmune": 125
+                    }
+                },
+                "Final Predestinado": {
+                    "BaseWeight": 0.95,
+                    "Source": {
+                        "1EnemyIsNotInstantKillImmuneOrMirage": 100,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
+            }
+        }
+    },
+    "FafnirRegular01": {
+        "Name": "Fafnir",
+        "Name2": "Dragona Mortal del Purgatorio",
+        "FullName": "Fafnir - Dragona Mortal del Purgatorio",
+        "Family": "FafnirRegular",
+        "Profile": "Desde muy pequeña, Fafnir admiraba a Odín, de quien su padre hablaba con tanto orgullo. La Diosa Suprema que todo lo ve, aquella a quien le importaba el futuro de Asgard más que a nadie, y por cuya protección su padre estaba dispuesto a dar su propia vida. Fafnir esperaba que, algún día, ella también pudiera servir a la señora Odín.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★☆",
+        "Stars_Curr": 5,
+        "Stars_Max": 6,
+        "PreferredWeapon": "G. Hacha",
+        "forFilter_Element": "Death",
+        "Element": "Oscuridad",
+        "Cost": 28,
+        "Atk_Base": 660,
+        "Hp_Base": 10829,
+        "Speed": 235,
+        "Power": 169548,
+        "Visible": false,
+        "GachaIntro": "¡Ja! ¿Crees que me atrapaste?\n¡Soy yo quien te atrapó a ti, perdedor!",
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Death",
+            "SkillTitle": "Sube ATT & HP Oscuro",
+            "SkillDescription": "Las unidades Oscuras aliadas aumentarán su Ataque un 10% y su HP máx. un 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegular",
+                "SkillTitle": "Filo Hambriento",
+                "SkillDescription": "500% de daño a 1 enemigo. Cura al usuario por el 100% del daño total infligido. Este ataque ignora cualquier efecto de enemigos que no sean jefes que impidan que el objetivo sea derrotado.\n\nCuando este ataque impacta a un enemigo envenenado, hay un 20% de probabilidad, más un 20% de probabilidad por Despertar (hasta un 100% de probabilidad si el usuario tiene 4 Despertares) de otorgar inmediatamente los siguientes turnos a todos los demás aliados reduciendo sus TU actuales, y de que finalicen los efectos enemigos que actualmente estén desactivando sus Habilidades Activas. El usuario sólo puede activar este efecto con éxito 3 veces desde que entre al campo de batalla. Las habilidades activas que otorgan turnos no pueden ser usadas por ningún aliado afectado hasta después de que hayan tenido el turno, esta habilidad puede usarse en tales turnos.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegular",
+                "SkillTitle": "Égida Mortal",
+                "SkillDescription": "Todos los aliados en el campo de batalla reciben un Guarda Muerte Instantánea, Súper sigilo y un Escudo Sigilo.\n\nLuego, todos los aliados en el campo de batalla que hayan derrotado a 1+ enemigos con ataques serán Fortificados.\n\nSe puede usar si 2+ aliados en el campo de batalla no tienen el efecto de estado Sigilo o si 2+ aliados en el campo de batalla no tienen un Guarda Muerte Instantánea. Se puede usar 5 veces por batalla.\n\nUn Guarda Muerte Instantánea evita que esta unidad sea derrotada inmediatamente sin daño por un enemigo que no sea un jefe una vez, luego se elimina. Los Guarda Muerte Instantánea no se pueden ignorar y no se pueden acumular. Súper Sigilo sobrescribirá otros efectos de estado. Las unidades con Súper Sigilo ignoran los ataques enemigos que dañarían a más de 1 objetivo. Súper Sigilo se eliminará después de ignorar 3 ataques enemigos desde que se aplicó, y puede ser sobrescrito por otros efectos de estado, excepto el Sigilo normal. El daño no eliminará Súper Sigilo. Los Escudos Sigilo evitan que se aplique el siguiente efecto de estado que no sea sigilo que una unidad obtendría mientras está en Sigilo.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegular",
+                "SkillTitle": "Luna Tóxica",
+                "SkillDescription": "Inflige 1000% de daño a 2 enemigos aleatorios.\n\nLos enemigos dañados por este ataque perderán su efecto de Quemado (incluido Mega Quemado Sanador) y recibirán el efecto de estado Mega Veneno durante 200TU. Este efecto sobrescribirá otros efectos de estado en esas unidades. Mega Veneno inflige 20 veces el daño del Veneno normal y no puede ser sobrescrito por Veneno normal ni por Súper Veneno. Se puede usar si 2 o más enemigos en el campo de batalla no están envenenados. Si esta habilidad se usa 3 veces en 10TU, se bloquea durante 50TU.",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "EnemyBuffAFafnirRegular",
+                "SkillTitle": "Abismo Rugiente",
+                "SkillDescription": "Derrota inmediatamente a un enemigo aleatorio que no sea jefe ni invocado en el campo de batalla. Este efecto se activa 4 veces. Todas estas activaciones ocurrirán antes de que los refuerzos enemigos puedan reemplazar a las unidades derrotadas por esta habilidad.\n\nEstos efectos ignoran las habilidades pasivas de Venganza, las habilidades pasivas de Resurrección, cualquier habilidad pasiva o efectos de habilidades activas que impidan que sus objetivos sean derrotados, y no pueden ser redirigidos por los Guardianes. Se considera que el usuario ha derrotado con ataques a tantas unidades como sean derrotadas por cualquiera de estos efectos.\n\nSe desbloquea después de que 3 o más unidades no invocadas en el campo de batalla sean derrotadas o sacrificadas por cualquier causa mientras esta unidad está en el campo de batalla. Se puede usar una vez por batalla.",
+                "TU": 50,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegular",
+                "SkillTitle": "Dragón Purgatorio",
+                "SkillDescription": "Esta unidad no puede ser Aturdida y no puede ser enviada a los refuerzos desde el campo de batalla.\n\nLos ataques de esta unidad ignoran los efectos de reducción de daño, no pueden ser redirigidos por los Guardianes y pueden impactar objetivos que tengan el Efecto de Estado Sigilo o un efecto pasivo que ignore los ataques de múltiples objetivos.\n\nDespués del final de cualquier turno, si no hay ningún Guardián aliado en el campo de batalla, esta unidad se convertirá en un Guardián hasta que sea derrotada. Para cualquier ataque enemigo que impactaría a 1 o 2 otros aliados mientras esta unidad es un Guardián, esta unidad tiene un 100% de probabilidad de redirigir 1 golpe hacia sí misma en su lugar. Esta unidad no redirigirá habilidades que no infligen daño.\n\nDespués de entrar en batalla:\n- esta unidad, por 50TU, no puede ser quemada y no puede ser derrotada inmediatamente sin daño por un enemigo que no sea un jefe.\n- Al final de cada uno de los primeros 3 turnos que esta unidad obtiene en el campo de batalla, esta unidad es Fortificada.\nUna unidad Fortificada tiene un 50% de reducción de daño de los ataques. Esta reducción no puede ser ignorada por ataques que no ignoren específicamente Fortificar. Fortificar se eliminará tras reducir el daño tres veces desde su aplicación, y se restablecerá si se vuelve a aplicar. Esto no es un efecto de estado."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Ataque+ Niv3",
+                "SkillDescription": "Añade 300 al Ataque de esta unidad."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Niv3",
+                "SkillDescription": "Añade 1200 al HP máx. de esta unidad."
+            },
+            {
+                "SkillCodename": "AxeMinusDamageLv3",
+                "SkillTitle": "Resistir Hacha Niv3",
+                "SkillDescription": "10% menos de daño en ataques procedentes de unidades equipadas con Hachas."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefHammer",
+                "SkillTitle": "Dominio Martillo",
+                "SkillDescription": "Puede usar habilidades de arma de Martillos además del tipo de arma preferido originalmente."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Martillo"
+            }
+        },
+        "Dialog": {
+            "Gacha": [
+                "Soy Fafnir, la última Dragona de la Muerte.\nMi papá era el dragón más fuerte que haya existido.\nY que quede claro, ¡yo no recibo órdenes de nadie!\n...Pero, si no tengo nada mejor que hacer, tal vez considere acompañarte.\nOtra cosa: ¡ni se te ocurra ponerle un dedo encima a mis tesoros, o te arrepentirás!\n...Ah, y una última cosa... Nunca me olvides, ¿de acuerdo?"
+            ],
+            "Login": [
+                "¡Llegas tarde! Pero no es como si te hubiera estado esperando, así que no te hagas ideas equivocadas. ...¿A dónde vas hoy?\nSi parece divertido, quizás te acompañe."
+            ],
+            "Tap": [
+                "A mi papá le encantaban las flores azules. Era tan fuerte y gentil... Cada vez que estaba a punto de pisar una de sus flores, se enfadaba muchísimo conmigo. Bastante raro para ser un dragón, ¿verdad?",
+                "Los \"tesoros\" pueden ser mucho más que simple oro o plata. Nombres, voces, recuerdos... Todo eso es valioso. ...Así que ni se te ocurra olvidar tus propios tesoros, o te daré una paliza.",
+                "¿Odín? Sigo odiándola. No pienso dejar pasar por alto todo lo que ha hecho.\nPero... dijo que realmente quería escucharme hablar de mi papá. Así que, por ahora, me limitaré a vigilarla."
+            ],
+            "Idle": [
+                "¿Estás dormido? ...Hmm. Supongo que puedo acompañarte hasta que despiertes.\nEstar completamente sola es, bueno... un poco aburrido."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "AlwaysTrue": 1.01,
+                "1EnemyPoisonedNotFafnirRegularEnemyMarked3": 1.05
+            },
+            "SkillUse": {
+                "Filo Hambriento": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Égida Mortal": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125,
+                        "NoAlliesIsInstantKillImmunityOnce": 125
+                    }
+                },
+                "Luna Tóxica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                },
+                "Abismo Rugiente": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "1EnemyIsNotSummonedAndNotBoss": 150,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
+            }
+        }
+    },
+    "FafnirRegular02": {
+        "Name": "Fafnir",
+        "Name2": "Dragona Mortal del Purgatorio",
+        "FullName": "Fafnir - Dragona Mortal del Purgatorio",
+        "Family": "FafnirRegular",
+        "Profile": "A su padre le encantaban las flores azules, así como los frutos dorados que crecían en las ramas más altas. Y, a decir verdad, disfrutaba mucho más pasando tiempo con su hija que luchando. Ese es el padre al que Fafnir jamás ha olvidado, ni siquiera por un instante.",
+        "AscendedId": "FafnirRegular03",
+        "Profile_Ascended": "...Es mejor atarlos a ella para siempre que arriesgarse a perderlos por completo. Aunque, sin duda, se trata de una forma de afecto muy distorsionada, Fafnir creía sinceramente que la única manera de demostrar su amor por aquellos a quienes el mundo había olvidado era \"no olvidarlos nunca\", algo que lograba obligándolos a permanecer a su lado por toda la eternidad.",
+        "Rarity": "SSR",
+        "Stars": "★★★★★★",
+        "Stars_Curr": 6,
+        "Stars_Max": 6,
+        "PreferredWeapon": "G. Hacha",
+        "forFilter_Element": "Death",
+        "Element": "Oscuridad",
+        "Cost": 34,
+        "Atk_Base": 774,
+        "Hp_Base": 14173,
+        "Speed": 235,
+        "Power": 216516,
+        "Visible": false,
+        "LeaderSkill": {
+            "SkillCodename": "AttackAndHPUp6Death",
+            "SkillTitle": "Sube ATT & HP Oscuro",
+            "SkillDescription": "Las unidades Oscuras aliadas aumentarán su Ataque un 10% y su HP máx. un 7%."
+        },
+        "ActiveSkill": [
+            {
+                "SkillCodename": "SingleAttackAFafnirRegular",
+                "SkillTitle": "Filo Hambriento",
+                "SkillDescription": "500% de daño a 1 enemigo. Cura al usuario por el 100% del daño total infligido. Este ataque ignora cualquier efecto de enemigos que no sean jefes que impidan que el objetivo sea derrotado.\n\nCuando este ataque impacta a un enemigo envenenado, hay un 20% de probabilidad, más un 20% de probabilidad por Despertar (hasta un 100% de probabilidad si el usuario tiene 4 Despertares) de otorgar inmediatamente los siguientes turnos a todos los demás aliados reduciendo sus TU actuales, y de que finalicen los efectos enemigos que actualmente estén desactivando sus Habilidades Activas. El usuario sólo puede activar este efecto con éxito 3 veces desde que entre al campo de batalla. Las habilidades activas que otorgan turnos no pueden ser usadas por ningún aliado afectado hasta después de que hayan tenido el turno, esta habilidad puede usarse en tales turnos.",
+                "TU": 50,
+                "Spirit": "+1"
+            },
+            {
+                "SkillCodename": "AllyBuffAFafnirRegular",
+                "SkillTitle": "Égida Mortal",
+                "SkillDescription": "Todos los aliados en el campo de batalla reciben un Guarda Muerte Instantánea, Súper sigilo y un Escudo Sigilo.\n\nLuego, todos los aliados en el campo de batalla que hayan derrotado a 1+ enemigos con ataques serán Fortificados.\n\nSe puede usar si 2+ aliados en el campo de batalla no tienen el efecto de estado Sigilo o si 2+ aliados en el campo de batalla no tienen un Guarda Muerte Instantánea. Se puede usar 5 veces por batalla.\n\nUn Guarda Muerte Instantánea evita que esta unidad sea derrotada inmediatamente sin daño por un enemigo que no sea un jefe una vez, luego se elimina. Los Guarda Muerte Instantánea no se pueden ignorar y no se pueden acumular. Súper Sigilo sobrescribirá otros efectos de estado. Las unidades con Súper Sigilo ignoran los ataques enemigos que dañarían a más de 1 objetivo. Súper Sigilo se eliminará después de ignorar 3 ataques enemigos desde que se aplicó, y puede ser sobrescrito por otros efectos de estado, excepto el Sigilo normal. El daño no eliminará Súper Sigilo. Los Escudos Sigilo evitan que se aplique el siguiente efecto de estado que no sea sigilo que una unidad obtendría mientras está en Sigilo.",
+                "TU": 1,
+                "Spirit": "+2"
+            },
+            {
+                "SkillCodename": "SpecialAttackAFafnirRegular",
+                "SkillTitle": "Luna Tóxica",
+                "SkillDescription": "Inflige 1000% de daño a 2 enemigos aleatorios.\n\nLos enemigos dañados por este ataque perderán su efecto de Quemado (incluido Mega Quemado Sanador) y recibirán el efecto de estado Mega Veneno durante 200TU. Este efecto sobrescribirá otros efectos de estado en esas unidades. Mega Veneno inflige 20 veces el daño del Veneno normal y no puede ser sobrescrito por Veneno normal ni por Súper Veneno. Se puede usar si 2 o más enemigos en el campo de batalla no están envenenados. Si esta habilidad se usa 3 veces en 10TU, se bloquea durante 50TU.",
+                "TU": 1,
+                "Spirit": "-1"
+            },
+            {
+                "SkillCodename": "EnemyBuffAFafnirRegular",
+                "SkillTitle": "Abismo Rugiente",
+                "SkillDescription": "Derrota inmediatamente a un enemigo aleatorio que no sea jefe ni invocado en el campo de batalla. Este efecto se activa 4 veces. Todas estas activaciones ocurrirán antes de que los refuerzos enemigos puedan reemplazar a las unidades derrotadas por esta habilidad.\n\nEstos efectos ignoran las habilidades pasivas de Venganza, las habilidades pasivas de Resurrección, cualquier habilidad pasiva o efectos de habilidades activas que impidan que sus objetivos sean derrotados, y no pueden ser redirigidos por los Guardianes. Se considera que el usuario ha derrotado con ataques a tantas unidades como sean derrotadas por cualquiera de estos efectos.\n\nSe desbloquea después de que 3 o más unidades no invocadas en el campo de batalla sean derrotadas o sacrificadas por cualquier causa mientras esta unidad está en el campo de batalla. Se puede usar una vez por batalla.",
+                "TU": 50,
+                "Spirit": "-3"
+            }
+        ],
+        "PassiveSkill": [
+            {
+                "SkillCodename": "DragonUsDownPassiveAFafnirRegular",
+                "SkillTitle": "Dragón Purgatorio",
+                "SkillDescription": "Esta unidad no puede ser Aturdida y no puede ser enviada a los refuerzos desde el campo de batalla.\n\nLos ataques de esta unidad ignoran los efectos de reducción de daño, no pueden ser redirigidos por los Guardianes y pueden impactar objetivos que tengan el Efecto de Estado Sigilo o un efecto pasivo que ignore los ataques de múltiples objetivos.\n\nDespués del final de cualquier turno, si no hay ningún Guardián aliado en el campo de batalla, esta unidad se convertirá en un Guardián hasta que sea derrotada. Para cualquier ataque enemigo que impactaría a 1 o 2 otros aliados mientras esta unidad es un Guardián, esta unidad tiene un 100% de probabilidad de redirigir 1 golpe hacia sí misma en su lugar. Esta unidad no redirigirá habilidades que no infligen daño.\n\nDespués de entrar en batalla:\n- esta unidad, por 50TU, no puede ser quemada y no puede ser derrotada inmediatamente sin daño por un enemigo que no sea un jefe.\n- Al final de cada uno de los primeros 3 turnos que esta unidad obtiene en el campo de batalla, esta unidad es Fortificada.\nUna unidad Fortificada tiene un 50% de reducción de daño de los ataques. Esta reducción no puede ser ignorada por ataques que no ignoren específicamente Fortificar. Fortificar se eliminará tras reducir el daño tres veces desde su aplicación, y se restablecerá si se vuelve a aplicar. Esto no es un efecto de estado."
+            },
+            {
+                "SkillCodename": "NorseToYouPassiveAFafnirRegular",
+                "SkillTitle": "Dominio del Dragón",
+                "SkillDescription": "Si esta unidad fuera derrotada por un ataque enemigo o un efecto de estado mientras tiene más de 1 HP, en su lugar sobrevive con 1 HP.\n\nMientras esta unidad no sea un Guardián, su Ataque aumenta a 1.5x. Este aumento de Ataque no se acumula con los efectos de Enfurecer.\n\nSi esta unidad recibe daño de un ataque y sobrevive hasta después del final del turno, se curará un 50% de su HP máximo y obtendrá Súper Sigilo.\n\nSiempre que un enemigo golpee a un aliado que no sea Guardián con un ataque, será Mega Envenenado por 200TU y Debilitado. Esto se activa una vez por cada aliado que no sea Guardián impactado. Las unidades Debilitadas ven su Ataque reducido a 0.75x hasta el final de su siguiente turno. El efecto de Debilitar puede disminuir si el Ataque de la unidad afectada aumenta por otros efectos y puede ser sobrescrito por efectos de Enfurecer.\n\nCuando esta unidad entra en batalla:\n- Si hay al menos 5 unidades no invocadas en el equipo aliado (incluidos los refuerzos), esta unidad añade otra Fafnir al final de los refuerzos aliados. El nivel, los límites, los despertares, los pluses, el potencial, la maestría, el arma y el accesorio de esta Fafnir coincidirán con los de esta unidad.\n- Si hay al menos 5 unidades no invocadas en el equipo enemigo (incluidos los refuerzos), esta unidad añade 1 Impostor a un lugar aleatorio en los refuerzos enemigos por cada aliado de Oscuridad o Tierra en el campo de batalla."
+            },
+            {
+                "SkillCodename": "PlusAttackBoostLv3",
+                "SkillTitle": "Ataque+ Niv3",
+                "SkillDescription": "Añade 300 al Ataque de esta unidad."
+            },
+            {
+                "SkillCodename": "PlusHPBoostLv3",
+                "SkillTitle": "HP+ Niv3",
+                "SkillDescription": "Añade 1200 al HP máx. de esta unidad."
+            },
+            {
+                "SkillCodename": "AxeMinusDamageLv3",
+                "SkillTitle": "Resistir Hacha Niv3",
+                "SkillDescription": "10% menos de daño en ataques procedentes de unidades equipadas con Hachas."
+            },
+            {
+                "SkillCodename": "AddWeaponPrefHammer",
+                "SkillTitle": "Dominio Martillo",
+                "SkillDescription": "Puede usar habilidades de arma de Martillos además del tipo de arma preferido originalmente."
+            }
+        ],
+        "PassiveBonusVisible": {
+            "1": {
+                "Attack": 300
+            },
+            "2": {
+                "MaxHP": 1200
+            },
+            "4": {
+                "weaponPref": "Martillo"
+            }
+        },
+        "Conjures": [
+            "FafnirRegular02",
+            "Imposter01"
+        ],
+        "Dialog": {
+            "Gacha": [
+                "Soy Fafnir, la última Dragona de la Muerte.\nMi papá era el dragón más fuerte que haya existido.\nY que quede claro, ¡yo no recibo órdenes de nadie!\n...Pero, si no tengo nada mejor que hacer, tal vez considere acompañarte.\nOtra cosa: ¡ni se te ocurra ponerle un dedo encima a mis tesoros, o te arrepentirás!\n...Ah, y una última cosa... Nunca me olvides, ¿de acuerdo?"
+            ],
+            "Login": [
+                "¡Llegas tarde! Pero no es como si te hubiera estado esperando, así que no te hagas ideas equivocadas. ...¿A dónde vas hoy?\nSi parece divertido, quizás te acompañe."
+            ],
+            "Tap": [
+                "A mi papá le encantaban las flores azules. Era tan fuerte y gentil... Cada vez que estaba a punto de pisar una de sus flores, se enfadaba muchísimo conmigo. Bastante raro para ser un dragón, ¿verdad?",
+                "Los \"tesoros\" pueden ser mucho más que simple oro o plata. Nombres, voces, recuerdos... Todo eso es valioso. ...Así que ni se te ocurra olvidar tus propios tesoros, o te daré una paliza.",
+                "¿Odín? Sigo odiándola. No pienso dejar pasar por alto todo lo que ha hecho.\nPero... dijo que realmente quería escucharme hablar de mi papá. Así que, por ahora, me limitaré a vigilarla."
+            ],
+            "Idle": [
+                "¿Estás dormido? ...Hmm. Supongo que puedo acompañarte hasta que despiertes.\nEstar completamente sola es, bueno... un poco aburrido."
+            ]
+        },
+        "AiLogic": {
+            "PickWeight": 1,
+            "Threat": {
+                "AlwaysTrue": 1.01,
+                "1EnemyPoisonedNotFafnirRegularEnemyMarked3": 1.05
+            },
+            "SkillUse": {
+                "Filo Hambriento": {
+                    "BaseWeight": 1,
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisoned": 1.1,
+                        "IsPleaseDefeatMeBuffFafnirRegular": 30
+                    }
+                },
+                "Égida Mortal": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "IsNotMoveJustUsed": 125,
+                        "NoAlliesIsInstantKillImmunityOnce": 125
+                    }
+                },
+                "Luna Tóxica": {
+                    "BaseWeight": 5,
+                    "Source": {
+                        "AllEnemiesImposters": 0.0001,
+                        "AllEnemiesImpostersAlt": 0.0001,
+                        "IsAlone": 30
+                    },
+                    "Target": {
+                        "IsOdinRaven": 0.1,
+                        "IsBadFriend": 0.1,
+                        "IsImposter": 0.25,
+                        "IsMirage": 0.25,
+                        "RarityLessThan3": 0.8,
+                        "IsUnicornRegularAndAtLeast1GokuDarkAllyAndNotProtected": 1.1,
+                        "IsPloyed": 0.7,
+                        "IsStealth": 1,
+                        "On1HPNotProtected": 2.5,
+                        "On1HPIsProtecting": 2.5,
+                        "HPBelow50Percent": 1,
+                        "HPBelow25Percent": 1,
+                        "IsProtector": 0.5,
+                        "IsProtecting": 0.5,
+                        "IsProtectingAndNotAlone": 0.5,
+                        "IsBlockTurn": 0.75,
+                        "IsFrostbitten": 0.75,
+                        "IsSleeping": 0.89,
+                        "IsAmbushCounter": 0.5,
+                        "IsPoisonImmune": 0.8
+                    }
+                },
+                "Abismo Rugiente": {
+                    "BaseWeight": 0.9,
+                    "Source": {
+                        "1EnemyIsNotSummonedAndNotBoss": 150,
+                        "AllEnemiesInstantKillImmune": 0,
+                        "AllEnemiesInstantKillImmuneAlt": 0
+                    }
+                }
+            }
+        },
+        "ExtraEvoInitialCount": 1,
+        "Relationship": {
+            "RelationshipPercentHPA46": {
+                "RelationshipName": "Divinidad Draconiana",
+                "RelationshipFamily": [
+                    "OdinDark01",
+                    "FafnirRegular01",
+                    "SpearGirlWarrior01",
+                    "MartialArtistGirl01",
+                    "BeastSoldier01"
+                ],
+                "RelationshipBuff": "HP+3%"
             }
         }
     }
