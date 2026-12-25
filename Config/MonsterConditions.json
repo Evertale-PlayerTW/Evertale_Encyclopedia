@@ -1,6 +1,6 @@
 {
 	"Version": 23,
-    "Time": 1798006744,
+    "Time": 1798188955,
 	"MonsterConditions": {
 	"IsFire": {
 		"class": "MonsterConditions",
@@ -31896,7 +31896,7 @@
 		"not":{
 			"class": "MonsterConditions",
 			"myTeamMonsterConditionMatchesNeeded": {
-				"InstantKillImmunityOnce": 1
+				"IsInstantKillImmunityOnce": 1
 			}
 		}
 	},
@@ -31906,7 +31906,7 @@
 			"class": "MonsterConditions",
 			"checkEnemyTeamOfMonster": true,
 			"enemyTeamMonsterConditionMatchesNeeded": {
-				"InstantKillImmunityOnce": 1
+				"IsInstantKillImmunityOnce": 1
 			}
 		}
 	},
